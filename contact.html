@@ -1,1 +1,870 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Us | Digital Depth</title>
+  <meta name="description" content="Contact Digital Depth for professional digital marketing, website design, SEO and business growth services.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #0a1020;
+      --navy-light: #111c32;
+      --gold: #d6b77a;
+      --gold-light: #f2d9a2;
+      --white: #ffffff;
+      --muted: #aab4c5;
+      --border: rgba(214, 183, 122, 0.22);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: var(--navy);
+      color: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input, textarea, select {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    /* NAVBAR */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(10, 16, 32, 0.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: var(--white);
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #d6dce7;
+      font-size: 13px;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      background: var(--gold);
+      color: var(--navy) !important;
+      padding: 12px 20px;
+      border-radius: 5px;
+      font-weight: 800 !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 0;
+      color: white;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: 440px;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      background: var(--navy);
+    }
+
+    .hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(5, 12, 27, 0.94),
+        rgba(8, 19, 40, 0.82),
+        rgba(5, 12, 27, 0.92)
+      );
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 90px 0;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold-light);
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      padding: 8px 18px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 65px);
+      line-height: 1.12;
+      letter-spacing: -2px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: #c3cada;
+      max-width: 650px;
+      margin: auto;
+      font-size: 16px;
+    }
+
+    /* CONTACT SECTION */
+
+    .contact-section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 55px;
+    }
+
+    .section-heading .small-title {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.2;
+      margin: 12px 0;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    /* CONTACT INFO */
+
+    .contact-info {
+      background: linear-gradient(145deg, #15223a, #0e172a);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 40px 32px;
+    }
+
+    .contact-info h3 {
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    .contact-info > p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 17px;
+      align-items: flex-start;
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .info-icon {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(214,183,122,0.12);
+      color: var(--gold-light);
+      font-size: 21px;
+    }
+
+    .info-item h4 {
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .info-item p,
+    .info-item a {
+      color: var(--muted);
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .info-item a:hover {
+      color: var(--gold);
+    }
+
+    .whatsapp-btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      margin-top: 30px;
+      padding: 15px;
+      background: #20b96b;
+      color: white;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 800;
+      transition: 0.3s;
+    }
+
+    .whatsapp-btn:hover {
+      background: #159957;
+      transform: translateY(-3px);
+    }
+
+    /* CONTACT FORM */
+
+    .contact-form {
+      background: #111c32;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 40px;
+    }
+
+    .contact-form h3 {
+      font-size: 25px;
+      margin-bottom: 8px;
+    }
+
+    .contact-form > p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #e4e8ef;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 14px 15px;
+      background: #0a1428;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 6px;
+      outline: none;
+      color: white;
+      font-size: 13px;
+      transition: 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--gold);
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: #78869c;
+    }
+
+    .form-group select option {
+      background: #0a1428;
+      color: white;
+    }
+
+    .form-group textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(100deg, var(--gold), var(--gold-light));
+      color: var(--navy);
+      border: 0;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .submit-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(214,183,122,0.2);
+    }
+
+    /* CTA */
+
+    .cta-section {
+      padding: 75px 0;
+      text-align: center;
+      background: linear-gradient(120deg, #14233d, #0d172b);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cta-section h2 {
+      font-size: clamp(28px, 4vw, 40px);
+      margin-bottom: 15px;
+    }
+
+    .cta-section h2 span {
+      color: var(--gold);
+    }
+
+    .cta-section p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 14px 27px;
+      background: var(--gold);
+      color: var(--navy);
+      border-radius: 5px;
+      font-weight: 800;
+      font-size: 13px;
+      transition: 0.3s;
+    }
+
+    .cta-btn:hover {
+      background: var(--gold-light);
+      transform: translateY(-3px);
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 35px 0;
+      background: #070d19;
+      text-align: center;
+    }
+
+    .footer-logo {
+      font-size: 23px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .footer-logo span {
+      color: var(--gold);
+    }
+
+    footer p {
+      color: #8f9bae;
+      font-size: 12px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 22px;
+      margin: 20px 0;
+    }
+
+    .footer-links a {
+      font-size: 12px;
+      color: #b8c1d0;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .nav-links {
+        gap: 17px;
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 700px) {
+      .nav-inner {
+        min-height: 72px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        padding: 25px 5%;
+        background: #0a1020;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .hero {
+        min-height: 390px;
+      }
+
+      .hero-content {
+        padding: 75px 0;
+      }
+
+      .contact-section {
+        padding: 70px 0;
+      }
+
+      .contact-info,
+      .contact-form {
+        padding: 28px 22px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .hero-video {
+        display: none;
+      }
+
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <header class="navbar">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">
+        DIGITAL<span>DEPTH.</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="process.html">Our Process</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Let's Talk</a></li>
+      </ul>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <!-- Keep the video file inside the videos folder -->
+    <video class="hero-video"
+      autoplay muted loop playsinline
+      preload="metadata"
+      aria-hidden="true">
+      <source src="videos/digital-marketing-bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="container hero-content">
+
+      <span class="eyebrow">GET IN TOUCH</span>
+
+      <h1>Let's Build Something<br>
+        <span>Great Together.</span>
+      </h1>
+
+      <p>
+        Have a business idea or want to grow your brand online?
+        Let's discuss your goals and create a digital strategy
+        that moves your business forward.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+
+  <section class="contact-section">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="small-title">CONTACT DIGITAL DEPTH</span>
+        <h2>Let's Start a Conversation</h2>
+        <p>
+          Tell me about your business, your goals and what you want
+          to achieve. I'll be happy to discuss how I can help.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+          <h3>Contact Information</h3>
+
+          <p>
+            Reach out directly using any of the contact details below.
+            I'm ready to discuss your next digital project.
+          </p>
+
+          <div class="info-item">
+            <div class="info-icon">☎</div>
+            <div>
+              <h4>Phone Number</h4>
+              <a href="tel:+917016988220">+91 7016988220</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">✉</div>
+            <div>
+              <h4>Email Address</h4>
+              <a href="mailto:arsalankhandarwin@gmail.com">
+                arsalankhandarwin@gmail.com
+              </a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">◉</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/917016988220" target="_blank"
+                rel="noopener noreferrer">
+                +91 7016988220
+              </a>
+            </div>
+          </div>
+
+          <a class="whatsapp-btn"
+            href="https://wa.me/917016988220?text=Hello%20Digital%20Depth%2C%20I%20want%20to%20discuss%20a%20project."
+            target="_blank"
+            rel="noopener noreferrer">
+            <span>✆</span> Chat on WhatsApp
+          </a>
+
+        </div>
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form">
+
+          <h3>Send Me a Message</h3>
+
+          <p>
+            Fill out the form below to start your project enquiry.
+          </p>
+
+          <form id="contactForm">
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name"
+                  placeholder="Enter your name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email *</label>
+                <input type="email" id="email" name="email"
+                  placeholder="Enter your email" required>
+              </div>
+
+            </div>
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                  placeholder="Enter your phone number">
+              </div>
+
+              <div class="form-group">
+                <label for="service">Select a Service *</label>
+                <select id="service" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option value="Website Design">Website Design</option>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="SEO">Search Engine Optimization (SEO)</option>
+                  <option value="Social Media Marketing">Social Media Marketing</option>
+                  <option value="Content Creation">Content Creation</option>
+                  <option value="Other">Other Enquiry</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message *</label>
+              <textarea id="message" name="message"
+                placeholder="Tell me about your project..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              Send Your Enquiry →
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+
+  <section class="cta-section">
+    <div class="container">
+
+      <h2>Ready to Grow Your <span>Business?</span></h2>
+
+      <p>
+        Let's take your business beyond digital and turn your
+        ideas into opportunities.
+      </p>
+
+      <a href="https://wa.me/917016988220"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="cta-btn">
+        Let's Connect on WhatsApp →
+      </a>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="footer-logo">
+        DIGITAL<span>DEPTH.</span>
+      </div>
+
+      <p>Go Beyond Digital. Grow Your Business.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="process.html">Our Process</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <p>
+        © <span id="year"></span> Digital Depth. All Rights Reserved.
+      </p>
+
+      <p style="margin-top:8px;">
+        Created by Arsalan Khan
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("show");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+      );
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Close menu after clicking a navigation link
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // Contact form: opens the visitor's email app
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value;
+      const message = document.getElementById("message").value.trim();
+
+      const subject = "New Project Enquiry - Digital Depth";
+
+      const body =
+        "Hello Digital Depth,%0D%0A%0D%0A" +
+        "Name: " + encodeURIComponent(name) + "%0D%0A" +
+        "Email: " + encodeURIComponent(email) + "%0D%0A" +
+        "Phone: " + encodeURIComponent(phone) + "%0D%0A" +
+        "Service: " + encodeURIComponent(service) + "%0D%0A%0D%0A" +
+        "Message:%0D%0A" + encodeURIComponent(message);
+
+      const mailtoLink =
+        "mailto:arsalankhandarwin@gmail.com?subject=" +
+        encodeURIComponent(subject) + "&body=" + body;
+
+      window.location.href = mailtoLink;
+    });
+
+    // Dynamic footer year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
