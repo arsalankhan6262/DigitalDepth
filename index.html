@@ -1,0 +1,653 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Digital Depth helps businesses grow with strategic digital marketing, Meta Ads, Google Ads, SEO, lead generation and website development.">
+<title>Digital Depth | Grow Beyond Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #101827;
+  --navy2: #17243a;
+  --blue: #2563eb;
+  --cyan: #06b6d4;
+  --white: #ffffff;
+  --muted: #64748b;
+  --light: #f5f8ff;
+  --border: #e5eaf3;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:85px; }
+body {
+  font-family:'Inter',sans-serif;
+  color:#172033;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+a { text-decoration:none; color:inherit; }
+button { font:inherit; }
+.container { width:min(1140px,90%); margin:auto; }
+.section { padding:100px 0; }
+.section-heading { max-width:650px; margin:0 auto 48px; text-align:center; }
+.eyebrow {
+  color:var(--blue); font-size:12px; font-weight:800;
+  letter-spacing:2px; text-transform:uppercase;
+}
+.section-heading h2 {
+  font-size:clamp(30px,4vw,43px);
+  line-height:1.2; margin:13px 0;
+  letter-spacing:-1.5px;
+}
+.section-heading p { color:var(--muted); }
+.btn {
+  display:inline-flex; align-items:center; justify-content:center;
+  gap:9px; padding:14px 23px; border-radius:8px;
+  font-size:14px; font-weight:700; transition:.25s;
+  border:1px solid transparent; cursor:pointer;
+}
+.btn-primary {
+  background:var(--blue); color:white;
+  box-shadow:0 8px 25px #2563eb35;
+}
+.btn-primary:hover { background:#1d4ed8; transform:translateY(-3px); }
+.btn-outline { border-color:#ffffff55; color:white; }
+.btn-outline:hover { background:white; color:var(--navy); }
+
+/* NAVIGATION */
+header {
+  position:sticky; top:0; z-index:1000;
+  background:#101827f5; backdrop-filter:blur(15px);
+  border-bottom:1px solid #ffffff12;
+}
+.nav {
+  height:76px; display:flex; justify-content:space-between;
+  align-items:center;
+}
+.logo { display:flex; align-items:center; gap:11px; color:white; }
+.logo-mark {
+  width:39px; height:39px; border-radius:10px;
+  display:grid; place-items:center; font-weight:900;
+  font-size:21px; color:white;
+  background:linear-gradient(135deg,var(--blue),var(--cyan));
+}
+.logo strong { font-size:19px; letter-spacing:-.6px; }
+.logo small { display:block; font-size:9px; color:#9eafc8; letter-spacing:2px; }
+.nav-links { display:flex; align-items:center; gap:29px; color:#d4dced; font-size:13px; }
+.nav-links a:hover { color:var(--cyan); }
+.menu-toggle {
+  display:none; background:none; border:0;
+  color:white; font-size:28px; cursor:pointer;
+}
+
+/* HERO */
+.hero {
+  background:radial-gradient(ellipse at 80% 45%,#1d3c68 0%,transparent 45%),var(--navy);
+  color:white; padding:105px 0 110px; position:relative;
+  overflow:hidden;
+}
+.hero::before {
+  content:""; position:absolute; width:450px; height:450px;
+  border:1px solid #ffffff0d; border-radius:50%;
+  right:-120px; top:-150px;
+}
+.hero-grid {
+  display:grid; grid-template-columns:1.05fr .95fr;
+  align-items:center; gap:65px; position:relative;
+}
+.hero-tag {
+  display:inline-flex; gap:9px; align-items:center;
+  padding:7px 13px; border:1px solid #ffffff25;
+  border-radius:30px; font-size:11px; color:#c5d9ff;
+  margin-bottom:25px;
+}
+.hero-tag span { width:7px; height:7px; background:#22d3ee; border-radius:50%; }
+.hero h1 {
+  font-size:clamp(40px,5.2vw,63px); line-height:1.12;
+  letter-spacing:-2.7px; margin-bottom:22px;
+}
+.hero h1 span {
+  background:linear-gradient(90deg,#60a5fa,#22d3ee);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.hero-copy { color:#b9c7dc; font-size:15px; max-width:540px; margin-bottom:30px; }
+.hero-buttons { display:flex; gap:13px; flex-wrap:wrap; }
+.hero-note { color:#91a4c0; font-size:11px; margin-top:24px; }
+
+/* DASHBOARD VISUAL */
+.dashboard {
+  background:linear-gradient(145deg,#ffffff14,#ffffff08);
+  border:1px solid #ffffff25; padding:22px;
+  border-radius:18px; box-shadow:0 30px 80px #0005;
+  transform:rotate(-1deg);
+}
+.dash-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; }
+.dash-top strong { font-size:14px; }
+.dash-top small { color:#a9bbd3; font-size:10px; }
+.live { color:#67e8b5; font-size:10px; }
+.metric-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+.metric {
+  padding:16px; background:#ffffff0d;
+  border:1px solid #ffffff13; border-radius:11px;
+}
+.metric small { display:block; color:#a9bbd3; font-size:10px; }
+.metric strong { display:block; font-size:25px; margin:6px 0; }
+.metric em { color:#67e8b5; font-size:10px; font-style:normal; }
+.chart-box {
+  margin-top:13px; padding:17px; border-radius:11px;
+  background:#ffffff0d; border:1px solid #ffffff13;
+}
+.chart-title { display:flex; justify-content:space-between; font-size:11px; margin-bottom:18px; }
+.chart-title span { color:#9eb1ce; }
+.chart {
+  height:105px; display:flex; align-items:end;
+  gap:9px; border-bottom:1px solid #ffffff25;
+}
+.chart i {
+  flex:1; border-radius:5px 5px 0 0;
+  background:linear-gradient(to top,#2563eb,#22d3ee);
+  min-height:12px; opacity:.9;
+}
+.dash-footer { display:flex; gap:12px; margin-top:16px; }
+.dash-chip {
+  flex:1; padding:10px; background:#ffffff0c;
+  border-radius:8px; font-size:10px; color:#c8d6ea;
+}
+.dash-chip b { display:block; color:white; font-size:14px; }
+
+/* VALUE */
+.value-section { background:white; }
+.value-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.value-card {
+  padding:24px 19px; border:1px solid var(--border);
+  border-radius:12px; transition:.25s;
+}
+.value-card:hover { transform:translateY(-6px); box-shadow:0 15px 35px #14284c12; }
+.value-icon {
+  width:45px; height:45px; border-radius:11px;
+  display:grid; place-items:center; font-size:21px;
+  background:#eff6ff; margin-bottom:17px;
+}
+.value-card h3 { font-size:15px; margin-bottom:7px; }
+.value-card p { color:var(--muted); font-size:12px; }
+
+/* SERVICES */
+.services-section { background:var(--light); }
+.services-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.service-card {
+  background:white; padding:28px; border:1px solid var(--border);
+  border-radius:13px; transition:.25s;
+}
+.service-card:hover {
+  border-color:#93b4fa; transform:translateY(-5px);
+  box-shadow:0 16px 35px #1e3a8a12;
+}
+.service-icon {
+  width:49px; height:49px; display:grid; place-items:center;
+  border-radius:12px; color:var(--blue);
+  background:#eff6ff; font-size:23px; margin-bottom:20px;
+}
+.service-card h3 { font-size:17px; margin-bottom:9px; }
+.service-card p { font-size:13px; color:var(--muted); min-height:65px; }
+.learn {
+  display:inline-block; margin-top:17px; color:var(--blue);
+  font-size:12px; font-weight:800;
+}
+
+/* WHY CHOOSE US */
+.why-section { background:white; }
+.why-grid { display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:center; }
+.why-copy h2 { font-size:clamp(30px,4vw,42px); line-height:1.2; letter-spacing:-1.4px; margin:14px 0; }
+.why-copy>p { color:var(--muted); font-size:14px; margin-bottom:25px; }
+.why-list { display:grid; grid-template-columns:1fr 1fr; gap:17px; }
+.why-item { display:flex; gap:10px; font-size:12px; font-weight:600; }
+.check {
+  flex-shrink:0; width:22px; height:22px; border-radius:50%;
+  background:#e0f2fe; color:#0284c7;
+  display:grid; place-items:center; font-size:12px;
+}
+.why-visual {
+  background:var(--navy); padding:30px;
+  border-radius:17px; color:white;
+}
+.why-visual h3 { font-size:18px; margin-bottom:5px; }
+.why-visual>p { color:#9db0cb; font-size:12px; margin-bottom:22px; }
+.progress-row { margin:17px 0; }
+.progress-label { display:flex; justify-content:space-between; font-size:11px; margin-bottom:8px; }
+.progress-label span:last-child { color:#67d9e9; }
+.progress { height:7px; background:#ffffff1c; border-radius:10px; overflow:hidden; }
+.progress span { display:block; height:100%; background:linear-gradient(90deg,var(--blue),var(--cyan)); border-radius:10px; }
+.visual-note { padding:13px; margin-top:20px; border:1px solid #ffffff20; border-radius:9px; font-size:11px; color:#c1d1e5; }
+
+/* PROCESS */
+.process-section { background:var(--light); }
+.process-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+.process-card { padding:25px 21px; background:white; border:1px solid var(--border); border-radius:12px; }
+.process-number { color:#b9d2ff; font-size:35px; font-weight:800; letter-spacing:-2px; }
+.process-card h3 { font-size:17px; margin:9px 0; }
+.process-card p { color:var(--muted); font-size:12px; }
+
+/* PORTFOLIO */
+.portfolio-section { background:white; }
+.portfolio-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.portfolio-card { border:1px solid var(--border); border-radius:13px; overflow:hidden; }
+.portfolio-art {
+  min-height:185px; padding:24px; display:flex;
+  align-items:center; justify-content:center; text-align:center;
+  background:linear-gradient(135deg,#10274a,#2563eb);
+  color:white;
+}
+.portfolio-art:nth-child(2) { background:linear-gradient(135deg,#102c39,#0891b2); }
+.portfolio-card:nth-child(2) .portfolio-art { background:linear-gradient(135deg,#102c39,#0891b2); }
+.portfolio-card:nth-child(3) .portfolio-art { background:linear-gradient(135deg,#32205c,#7c3aed); }
+.portfolio-art strong { font-size:23px; display:block; }
+.portfolio-art small { color:#c9e1ff; font-size:11px; }
+.portfolio-info { padding:20px; }
+.portfolio-info h3 { font-size:16px; margin-bottom:7px; }
+.portfolio-info p { color:var(--muted); font-size:12px; }
+
+/* ABOUT */
+.about-section { background:var(--navy); color:white; }
+.about-grid { display:grid; grid-template-columns:.8fr 1.2fr; gap:65px; align-items:center; }
+.about-mark {
+  min-height:270px; border-radius:18px;
+  background:radial-gradient(circle at center,#2563eb80,transparent 60%),#172b49;
+  display:grid; place-items:center;
+}
+.about-mark div { font-size:80px; font-weight:900; letter-spacing:-8px; color:#c5eaff; }
+.about-copy h2 { font-size:37px; line-height:1.2; margin:12px 0 17px; }
+.about-copy p { color:#aebed4; font-size:14px; margin-bottom:16px; }
+
+/* CTA */
+.cta-section { padding:75px 0; background:linear-gradient(110deg,#1d4ed8,#0891b2); color:white; }
+.cta-inner { display:flex; justify-content:space-between; align-items:center; gap:25px; }
+.cta-inner h2 { font-size:clamp(25px,4vw,36px); line-height:1.2; }
+.cta-inner p { font-size:13px; color:#dbeafe; margin-top:9px; }
+.btn-white { background:white; color:#1d4ed8; white-space:nowrap; }
+.btn-white:hover { background:#eaf4ff; transform:translateY(-3px); }
+
+/* CONTACT */
+.contact-section { background:var(--light); }
+.contact-grid { display:grid; grid-template-columns:.8fr 1.2fr; gap:50px; }
+.contact-copy h2 { font-size:36px; line-height:1.2; margin:12px 0; }
+.contact-copy>p { color:var(--muted); font-size:13px; }
+.contact-detail { margin-top:27px; display:flex; gap:13px; align-items:center; }
+.contact-symbol {
+  width:43px; height:43px; display:grid; place-items:center;
+  background:#e8f1ff; color:var(--blue); border-radius:10px;
+}
+.contact-detail small { color:var(--muted); display:block; font-size:10px; }
+.contact-detail strong { font-size:13px; }
+.contact-form {
+  padding:30px; background:white; border:1px solid var(--border);
+  border-radius:14px; box-shadow:0 12px 35px #10274a0a;
+}
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:15px; }
+.field { margin-bottom:16px; }
+.field label { display:block; font-size:11px; font-weight:700; margin-bottom:7px; }
+.field input,.field textarea,.field select {
+  width:100%; border:1px solid #dce3ef; border-radius:7px;
+  padding:12px; outline:none; font:inherit; font-size:12px;
+  background:#fff; color:#172033;
+}
+.field input:focus,.field textarea:focus,.field select:focus { border-color:var(--blue); }
+.field textarea { min-height:105px; resize:vertical; }
+.contact-form button { width:100%; }
+
+/* FOOTER */
+footer { background:#0b1220; color:white; padding:55px 0 20px; }
+.footer-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:40px; padding-bottom:38px; }
+.footer-about p { max-width:310px; color:#94a3b8; font-size:12px; margin-top:17px; }
+.footer-col h4 { font-size:13px; margin-bottom:15px; }
+.footer-col a { display:block; color:#9eacc1; font-size:12px; margin:9px 0; }
+.footer-col a:hover { color:#67d9e9; }
+.footer-bottom {
+  border-top:1px solid #ffffff18; padding-top:20px;
+  display:flex; justify-content:space-between; color:#8090a8; font-size:11px;
+}
+
+/* ANIMATION */
+.reveal { opacity:0; transform:translateY(20px); transition:.65s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+/* RESPONSIVE */
+@media(max-width:900px) {
+  .nav-links { gap:15px; }
+  .hero-grid { gap:30px; }
+  .value-grid { grid-template-columns:repeat(2,1fr); }
+  .services-grid { grid-template-columns:repeat(2,1fr); }
+  .process-grid { grid-template-columns:repeat(2,1fr); }
+  .why-grid { gap:35px; }
+}
+@media(max-width:680px) {
+  .section { padding:72px 0; }
+  .nav { height:68px; }
+  .menu-toggle { display:block; }
+  .nav-links {
+    display:none; position:absolute; top:68px; left:0; right:0;
+    background:#101827; padding:22px 5%; flex-direction:column;
+    align-items:stretch; gap:0; border-top:1px solid #ffffff18;
+  }
+  .nav-links.active { display:flex; }
+  .nav-links a { padding:12px 0; border-bottom:1px solid #ffffff12; }
+  .nav-links .btn { margin-top:12px; }
+  .hero { padding:75px 0; }
+  .hero-grid,.why-grid,.about-grid,.contact-grid { grid-template-columns:1fr; }
+  .hero-grid { gap:45px; }
+  .hero h1 { letter-spacing:-1.8px; }
+  .dashboard { transform:none; }
+  .services-grid,.portfolio-grid { grid-template-columns:1fr; }
+  .process-grid { grid-template-columns:1fr 1fr; }
+  .why-list { grid-template-columns:1fr; }
+  .about-grid { gap:30px; }
+  .about-mark { min-height:200px; }
+  .cta-inner { flex-direction:column; align-items:flex-start; }
+  .form-row { grid-template-columns:1fr; gap:0; }
+  .footer-grid { grid-template-columns:1fr 1fr; gap:28px; }
+  .footer-about { grid-column:1/-1; }
+  .footer-bottom { flex-direction:column; gap:8px; }
+}
+@media(max-width:390px) {
+  .hero-buttons { flex-direction:column; align-items:stretch; }
+  .metric strong { font-size:21px; }
+  .process-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="logo">
+      <div class="logo-mark">D</div>
+      <div><strong>Digital Depth</strong><small>GROW BEYOND DIGITAL</small></div>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#process">Our Process</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-primary">Let's Talk ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <div class="hero-tag"><span></span> SMART STRATEGIES. REAL GROWTH.</div>
+      <h1>Grow Your Business With <span>Smarter Digital Marketing.</span></h1>
+      <p class="hero-copy">Stop guessing your marketing strategy. Digital Depth helps businesses attract the right audience, generate quality leads, and build a stronger digital presence through result-oriented marketing.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Get a Free Consultation ↗</a>
+        <a href="#services" class="btn btn-outline">Explore Our Services →</a>
+      </div>
+      <p class="hero-note">Personalized digital marketing • Strategic thinking • Business-focused solutions</p>
+    </div>
+
+    <div class="dashboard reveal">
+      <div class="dash-top">
+        <div><strong>Marketing Overview</strong><br><small>Illustrative dashboard concept</small></div>
+        <span class="live">● LIVE PREVIEW</span>
+      </div>
+      <div class="metric-grid">
+        <div class="metric"><small>Audience Reach</small><strong>Growth</strong><em>↑ Visibility focused</em></div>
+        <div class="metric"><small>Lead Strategy</small><strong>Leads</strong><em>✓ Enquiry focused</em></div>
+        <div class="metric"><small>Campaigns</small><strong>Ads</strong><em>Targeted approach</em></div>
+        <div class="metric"><small>Optimization</small><strong>Data</strong><em>Continuous improvement</em></div>
+      </div>
+      <div class="chart-box">
+        <div class="chart-title"><strong>Campaign Growth Concept</strong><span>Illustrative visual</span></div>
+        <div class="chart">
+          <i style="height:30%"></i><i style="height:45%"></i>
+          <i style="height:39%"></i><i style="height:60%"></i>
+          <i style="height:53%"></i><i style="height:77%"></i>
+          <i style="height:68%"></i><i style="height:94%"></i>
+        </div>
+      </div>
+      <div class="dash-footer">
+        <div class="dash-chip"><b>01</b>Strategy</div>
+        <div class="dash-chip"><b>02</b>Execution</div>
+        <div class="dash-chip"><b>03</b>Growth</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section value-section">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="eyebrow">THE DIGITAL DEPTH APPROACH</span>
+      <h2>Your Business Deserves More Than Just Marketing.</h2>
+      <p>Marketing should do more than create visibility. It should help move your business towards meaningful opportunities.</p>
+    </div>
+    <div class="value-grid">
+      <div class="value-card reveal"><div class="value-icon">◎</div><h3>Right Audience</h3><p>Reach people who are more relevant to your products and services.</p></div>
+      <div class="value-card reveal"><div class="value-icon">↗</div><h3>Quality Enquiries</h3><p>Build strategies that encourage genuine customer interest.</p></div>
+      <div class="value-card reveal"><div class="value-icon">◈</div><h3>Better Performance</h3><p>Use campaign insights to make more informed marketing decisions.</p></div>
+      <div class="value-card reveal"><div class="value-icon">✦</div><h3>Long-Term Growth</h3><p>Build a stronger digital presence for sustainable business growth.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section services-section" id="services">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="eyebrow">WHAT WE DO</span>
+      <h2>Digital Marketing Solutions That Drive Growth.</h2>
+      <p>Practical digital solutions designed around your business goals and audience.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card reveal"><div class="service-icon">◉</div><h3>Meta Ads</h3><p>Facebook and Instagram advertising campaigns designed to reach potential customers and generate enquiries.</p><a class="learn" href="#contact">Learn More ↗</a></article>
+      <article class="service-card reveal"><div class="service-icon">⌕</div><h3>Google Ads</h3><p>Search and performance advertising to connect your business with people actively looking for your services.</p><a class="learn" href="#contact">Learn More ↗</a></article>
+      <article class="service-card reveal"><div class="service-icon">▤</div><h3>Social Media Marketing</h3><p>Strategic content planning, social media management, and brand positioning to build your online presence.</p><a class="learn" href="#contact">Learn More ↗</a></article>
+      <article class="service-card reveal"><div class="service-icon">♧</div><h3>Lead Generation</h3><p>Marketing strategies designed to attract potential customers and generate qualified business enquiries.</p><a class="learn" href="#contact">Learn More ↗</a></article>
+      <article class="service-card reveal"><div class="service-icon">⌘</div><h3>Website Development</h3><p>Modern, responsive websites designed to establish credibility and turn visitors into potential leads.</p><a class="learn" href="#contact">Learn More ↗</a></article>
+      <article class="service-card reveal"><div class="service-icon">⌗</div><h3>SEO</h3><p>Search engine optimization to improve organic visibility and attract relevant traffic to your website.</p><a class="learn" href="#contact">Learn More ↗</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="section why-section">
+  <div class="container why-grid">
+    <div class="why-copy reveal">
+      <span class="eyebrow">WHY DIGITAL DEPTH?</span>
+      <h2>Not Just More Traffic. Better Business Opportunities.</h2>
+      <p>Your business is unique. Your marketing strategy should be too. Get focused attention, thoughtful planning, and marketing decisions based on your objectives.</p>
+      <div class="why-list">
+        <div class="why-item"><span class="check">✓</span>Customized strategies</div>
+        <div class="why-item"><span class="check">✓</span>Business-focused goals</div>
+        <div class="why-item"><span class="check">✓</span>Transparent communication</div>
+        <div class="why-item"><span class="check">✓</span>Data-driven decisions</div>
+        <div class="why-item"><span class="check">✓</span>Personalized attention</div>
+        <div class="why-item"><span class="check">✓</span>Continuous optimization</div>
+      </div>
+    </div>
+    <div class="why-visual reveal">
+      <h3>A Strategy Built Around Your Business</h3>
+      <p>An illustrative view of our marketing priorities.</p>
+      <div class="progress-row"><div class="progress-label"><span>Audience Research</span><span>01</span></div><div class="progress"><span style="width:90%"></span></div></div>
+      <div class="progress-row"><div class="progress-label"><span>Campaign Strategy</span><span>02</span></div><div class="progress"><span style="width:80%"></span></div></div>
+      <div class="progress-row"><div class="progress-label"><span>Performance Analysis</span><span>03</span></div><div class="progress"><span style="width:85%"></span></div></div>
+      <div class="visual-note">Our focus: understand first, strategize carefully, execute thoughtfully, and keep improving.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section process-section" id="process">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="eyebrow">HOW WE WORK</span>
+      <h2>Simple Process. Strategic Execution.</h2>
+      <p>A clear and collaborative process that keeps your business objectives at the centre.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-card reveal"><div class="process-number">01</div><h3>Discover</h3><p>Understand your business, goals, audience, and challenges.</p></div>
+      <div class="process-card reveal"><div class="process-number">02</div><h3>Strategize</h3><p>Build a customized digital marketing strategy for your objectives.</p></div>
+      <div class="process-card reveal"><div class="process-number">03</div><h3>Execute</h3><p>Launch campaigns and implement the agreed marketing activities.</p></div>
+      <div class="process-card reveal"><div class="process-number">04</div><h3>Optimize</h3><p>Monitor performance, analyze results, and improve campaigns.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section portfolio-section" id="portfolio">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="eyebrow">OUR WORK</span>
+      <h2>Ideas, Strategy & Digital Experiences.</h2>
+      <p>Explore the types of projects and marketing solutions Digital Depth can help create.</p>
+    </div>
+    <div class="portfolio-grid">
+      <article class="portfolio-card reveal">
+        <div class="portfolio-art"><div><strong>AD CAMPAIGNS</strong><small>Meta & Google Advertising</small></div></div>
+        <div class="portfolio-info"><h3>Advertising Strategy</h3><p>Campaign planning, audience targeting, and advertising concepts.</p></div>
+      </article>
+      <article class="portfolio-card reveal">
+        <div class="portfolio-art"><div><strong>SOCIAL PRESENCE</strong><small>Content & Brand Strategy</small></div></div>
+        <div class="portfolio-info"><h3>Social Media Marketing</h3><p>Content planning and digital brand communication.</p></div>
+      </article>
+      <article class="portfolio-card reveal">
+        <div class="portfolio-art"><div><strong>WEB EXPERIENCE</strong><small>Design & Development</small></div></div>
+        <div class="portfolio-info"><h3>Website Development</h3><p>Modern website concepts focused on usability and conversions.</p></div>
+      </article>
+    </div>
+    <p style="text-align:center;color:#64748b;font-size:11px;margin-top:20px;">Portfolio categories shown as service concepts, not completed client case studies or measured results.</p>
+  </div>
+</section>
+
+<section class="section about-section" id="about">
+  <div class="container about-grid">
+    <div class="about-mark reveal"><div>DD.</div></div>
+    <div class="about-copy reveal">
+      <span class="eyebrow" style="color:#67d9e9">ABOUT DIGITAL DEPTH</span>
+      <h2>We Believe Every Business Has Room to Grow.</h2>
+      <p>Digital Depth is a freelancer-led digital marketing brand focused on helping businesses build a stronger presence online.</p>
+      <p>From advertising and social media to website development and SEO, the goal is to connect the right digital solutions with your business needs.</p>
+      <p>We believe in personalized attention, clear communication, and strategies that start with understanding your business.</p>
+      <a href="#contact" class="btn btn-primary">Let's Discuss Your Business ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="container cta-inner">
+    <div><h2>Ready to Take Your Business Further?</h2><p>Let's build a smarter digital growth strategy together.</p></div>
+    <a href="#contact" class="btn btn-white">Start a Conversation ↗</a>
+  </div>
+</section>
+
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-heading reveal">
+      <span class="eyebrow">GET IN TOUCH</span>
+      <h2>Let's Talk About Your Business Growth.</h2>
+      <p>Tell us what you're building. Let's explore how digital marketing can help.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-copy reveal">
+        <h2>Have a Project in Mind?</h2>
+        <p>Whether you need advertising, a website, SEO, or a stronger social media presence, let's start with a conversation.</p>
+        <div class="contact-detail"><div class="contact-symbol">✉</div><div><small>Email</small><strong>your-email@example.com</strong></div></div>
+        <div class="contact-detail"><div class="contact-symbol">↗</div><div><small>Business</small><strong>Digital Depth</strong></div></div>
+        <div class="contact-detail"><div class="contact-symbol">◎</div><div><small>Consultation</small><strong>Let's discuss your goals</strong></div></div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <div class="field"><label for="name">Your Name *</label><input id="name" name="name" required placeholder="Enter your name"></div>
+          <div class="field"><label for="phone">Phone Number *</label><input id="phone" name="phone" required type="tel" placeholder="Enter your phone"></div>
+        </div>
+        <div class="field"><label for="email">Email Address *</label><input id="email" name="email" type="email" required placeholder="Enter your email"></div>
+        <div class="field"><label for="service">Service You're Interested In</label>
+          <select id="service" name="service">
+            <option>Meta Ads</option><option>Google Ads</option>
+            <option>Social Media Marketing</option><option>Lead Generation</option>
+            <option>Website Development</option><option>SEO</option><option>Other</option>
+          </select>
+        </div>
+        <div class="field"><label for="message">Tell Us About Your Project</label><textarea id="message" name="message" placeholder="How can Digital Depth help your business?"></textarea></div>
+        <button class="btn btn-primary" type="submit">Send Your Enquiry ↗</button>
+        <p style="font-size:10px;color:#64748b;margin-top:12px;">Your email app will open with your enquiry ready to send.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="#home" class="logo"><div class="logo-mark">D</div><div><strong>Digital Depth</strong><small>GROW BEYOND DIGITAL</small></div></a>
+        <p>Helping businesses grow with smarter digital marketing, meaningful strategies, and modern digital experiences.</p>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Our Process</a><a href="#portfolio">Portfolio</a></div>
+      <div class="footer-col"><h4>Our Services</h4><a href="#services">Meta Ads</a><a href="#services">Google Ads</a><a href="#services">Social Media</a><a href="#services">Website Development</a><a href="#services">SEO</a><a href="#contact">Contact</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Digital Depth. All rights reserved.</span><span>Go Beyond Digital. Grow Your Business.</span></div>
+  </div>
+</footer>
+
+<script>
+// Mobile navigation
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('active');
+  menuToggle.textContent = open ? '×' : '☰';
+  menuToggle.setAttribute('aria-expanded', open);
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('active');
+    menuToggle.textContent = '☰';
+    menuToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// Reveal animations
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Contact form: opens an email draft
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  // Replace this with your actual business email address.
+  const businessEmail = 'your-email@example.com';
+
+  const data = new FormData(this);
+  const subject = encodeURIComponent('New Enquiry - Digital Depth');
+  const body = encodeURIComponent(
+    'Name: ' + data.get('name') +
+    '\nPhone: ' + data.get('phone') +
+    '\nEmail: ' + data.get('email') +
+    '\nService: ' + data.get('service') +
+    '\nMessage: ' + data.get('message')
+  );
+
+  window.location.href = 'mailto:' + businessEmail +
+    '?subject=' + subject + '&body=' + body;
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
