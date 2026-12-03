@@ -18,6 +18,74 @@
 
 <style>
 
+/* PREMIUM VIDEO BACKGROUND */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: #0a1020;
+}
+
+/* Background video */
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+    pointer-events: none;
+}
+
+/* Dark overlay */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 12, 27, 0.95),
+            rgba(8, 19, 40, 0.78),
+            rgba(5, 12, 27, 0.70)
+        );
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Keep hero content above video */
+
+.hero > .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Premium video background fallback */
+
+@media (max-width: 700px) {
+    .hero-video {
+        object-position: center;
+    }
+
+    .hero::before {
+        background: rgba(5, 12, 27, 0.82);
+    }
+}
+
+/* Accessibility: stop motion if requested */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-video {
+        display: none;
+    }
+}
+
+
+   
+
 /* =========================
    GLOBAL STYLES
 ========================= */
