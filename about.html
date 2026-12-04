@@ -2,1348 +2,1382 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WFWP4N4N"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-    
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>About Us | Digital Depth - Arsalan Khan</title>
-<meta name="description" content="Meet Arsalan Khan, founder of Digital Depth. Discover our vision, values and approach to digital marketing and business growth.">
+    <title>About Us | Digital Depth</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Discover Digital Depth, founded by Arsalan Khan. Learn about our story, mission, vision and approach to digital marketing and website design.">
 
-<style>
-.brand-logo {
-    display: flex;
-    align-items: center;
-    flex-shrink: 0;
-    width: 190px;
-    max-width: 55%;
-}
+    <meta name="theme-color" content="#0A1020">
 
-.brand-logo img {
-    display: block;
-    width: 100%;
-    height: 65px;
-    object-fit: contain;
-    object-position: left center;
-}
+    <!-- GOOGLE ANALYTICS -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLCLWMZMRZ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-NLCLWMZMRZ');
+    </script>
 
-@media (max-width: 768px) {
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+    /* =========================
+       GLOBAL SETTINGS
+    ========================= */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: 'Manrope', sans-serif;
+        background: #0A1020;
+        color: #FFFFFF;
+        line-height: 1.7;
+        overflow-x: hidden;
+    }
+
+    :root {
+        --navy: #0A1020;
+        --navy-light: #101827;
+        --gold: #D6B77A;
+        --gold-light: #F2D9A2;
+        --muted: #AAB4C5;
+        --white: #FFFFFF;
+        --blue: #2563EB;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .section {
+        padding: 95px 0;
+    }
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    .site-header {
+        width: 100%;
+        background: rgba(10, 16, 32, 0.97);
+        border-bottom: 1px solid rgba(214, 183, 122, 0.2);
+        position: sticky;
+        top: 0;
+        z-index: 9999;
+        backdrop-filter: blur(12px);
+    }
+
+    .header-container {
+        width: 90%;
+        max-width: 1250px;
+        min-height: 78px;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
     .brand-logo {
-        display: flex !important;
-        width: 145px;
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+        width: 220px;
         max-width: 55%;
     }
 
     .brand-logo img {
-        display: block !important;
-        height: 52px;
-    }
-}
-  
-.brand-logo {
-    display: flex;
-    align-items: center;
-    text-decoration: none;
-}
-
-.brand-logo img {
-    display: block;
-    width: 220px;
-    height: 65px;
-    object-fit: contain;
-    object-position: left center;
-}
-
-@media (max-width: 768px) {
-    .brand-logo img {
-        width: 165px;
-        height: 55px;
-    }
-}
-    
-
-/* PREMIUM VIDEO BACKGROUND */
-
-.hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    background: #0a1020;
-}
-
-/* Background video */
-
-.hero-video {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: -2;
-    pointer-events: none;
-}
-
-/* Dark overlay */
-
-.hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(5, 12, 27, 0.95),
-            rgba(8, 19, 40, 0.78),
-            rgba(5, 12, 27, 0.70)
-        );
-    z-index: -1;
-    pointer-events: none;
-}
-
-/* Keep hero content above video */
-
-.hero > .container {
-    position: relative;
-    z-index: 1;
-}
-
-/* Premium video background fallback */
-
-@media (max-width: 700px) {
-    .hero-video {
-        object-position: center;
+        display: block;
+        width: 100%;
+        height: 65px;
+        object-fit: contain;
+        object-position: left center;
     }
 
-    .hero::before {
-        background: rgba(5, 12, 27, 0.82);
-    }
-}
-
-/* Accessibility: stop motion if requested */
-
-@media (prefers-reduced-motion: reduce) {
-    .hero-video {
+    .logo-fallback {
         display: none;
+        color: #FFFFFF;
+        font-size: 23px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        white-space: nowrap;
     }
-}
-
-
-  
-:root {
-  --bg: #0a1020;
-  --bg2: #101a30;
-  --card: #14213a;
-  --gold: #d6b77a;
-  --gold2: #f2d9a2;
-  --white: #ffffff;
-  --muted: #a2aec3;
-  --line: rgba(255,255,255,.12);
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 90px;
-}
-
-body {
-  background: var(--bg);
-  color: var(--white);
-  font-family: 'Manrope', sans-serif;
-  line-height: 1.7;
-  overflow-x: hidden;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-img {
-  display: block;
-  max-width: 100%;
-}
-
-.container {
-  width: min(1160px, 90%);
-  margin: auto;
-}
-
-.gold {
-  color: var(--gold);
-}
-
-.eyebrow {
-  color: var(--gold);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-}
-
-.btn {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 23px;
-  border-radius: 5px;
-  font-size: 12px;
-  font-weight: 800;
-  transition: .3s;
-}
-
-.btn-gold {
-  color: #101827;
-  background: linear-gradient(120deg,#b99557,#f2d9a2);
-}
-
-.btn-gold:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 30px #d6b77a40;
-}
-
-.btn-outline {
-  border: 1px solid #ffffff45;
-  color: white;
-}
-
-.btn-outline:hover {
-  border-color: var(--gold);
-  color: var(--gold);
-}
-
-/* NAVIGATION */
-
-.header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: rgba(10,16,32,.96);
-  backdrop-filter: blur(18px);
-  border-bottom: 1px solid var(--line);
-}
-
-.nav {
-  height: 80px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.brand-icon {
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  border-radius: 9px;
-  background: linear-gradient(135deg,#f2d9a2,#b99557);
-  color: #101827;
-  font-size: 24px;
-  font-weight: 800;
-}
-
-.brand-name {
-  font-size: 19px;
-  font-weight: 800;
-  letter-spacing: -.5px;
-}
-
-.brand-tag {
-  display: block;
-  font-size: 9px;
-  color: #a2aec3;
-  letter-spacing: 2.4px;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 27px;
-}
-
-.nav-links a:not(.btn) {
-  font-size: 12px;
-  color: #d1d8e4;
-  transition: .3s;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-  color: var(--gold);
-}
-
-.menu-toggle {
-  display: none;
-  background: none;
-  border: none;
-  color: white;
-  font-size: 28px;
-  cursor: pointer;
-}
-
-/* HERO */
-
-.hero {
-  padding: 95px 0 85px;
-  background:
-    radial-gradient(ellipse at 80% 20%,#24436b70,transparent 45%),
-    linear-gradient(120deg,#0a1020,#101a30);
-  border-bottom: 1px solid var(--line);
-}
-
-.hero h1 {
-  font-size: clamp(40px,6vw,66px);
-  max-width: 850px;
-  line-height: 1.13;
-  letter-spacing: -2.5px;
-  margin: 17px 0 20px;
-}
-
-.hero p {
-  color: var(--muted);
-  font-size: 14px;
-  max-width: 680px;
-}
-
-.breadcrumb {
-  margin-top: 25px;
-  color: #91a0b7;
-  font-size: 11px;
-}
-
-.breadcrumb a {
-  color: var(--gold);
-}
-
-/* FOUNDER SECTION */
-
-.founder {
-  padding: 100px 0;
-}
-
-.founder-grid {
-  display: grid;
-  grid-template-columns: .9fr 1.1fr;
-  align-items: center;
-  gap: 75px;
-}
-
-.founder-image {
-  position: relative;
-  max-width: 440px;
-  margin: auto;
-}
-
-.founder-image img {
-  width: 100%;
-  height: 530px;
-  object-fit: cover;
-  object-position: center 25%;
-  border-radius: 12px;
-  border: 1px solid #d6b77a65;
-  box-shadow: 20px 20px 0 #d6b77a12;
-}
-
-.founder-label {
-  position: absolute;
-  bottom: 22px;
-  left: -20px;
-  background: linear-gradient(120deg,#b99557,#f2d9a2);
-  color: #101827;
-  padding: 15px 22px;
-  border-radius: 6px;
-  box-shadow: 0 10px 30px #0005;
-}
-
-.founder-label strong {
-  display: block;
-  font-size: 15px;
-}
-
-.founder-label span {
-  font-size: 9px;
-  letter-spacing: 1.5px;
-  font-weight: 700;
-}
-
-.founder-content h2 {
-  font-size: clamp(31px,4vw,46px);
-  line-height: 1.2;
-  letter-spacing: -1.5px;
-  margin: 15px 0 20px;
-}
-
-.founder-content p {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 17px;
-}
-
-.founder-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 13px;
-  margin-top: 28px;
-}
-
-/* STORY SECTION */
-
-.story {
-  padding: 95px 0;
-  background: #0d1628;
-}
-
-.story-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 60px;
-  align-items: center;
-}
-
-.story-content h2 {
-  font-size: clamp(30px,4vw,44px);
-  line-height: 1.2;
-  margin: 15px 0 20px;
-}
-
-.story-content p {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 16px;
-}
-
-.story-image {
-  position: relative;
-  overflow: hidden;
-  border-radius: 12px;
-  border: 1px solid var(--line);
-}
-
-.story-image img {
-  width: 100%;
-  height: 390px;
-  object-fit: cover;
-  transition: .5s;
-}
-
-.story-image:hover img {
-  transform: scale(1.05);
-}
-
-/* MISSION AND VISION */
-
-.mission {
-  padding: 95px 0;
-}
-
-.section-heading {
-  text-align: center;
-  max-width: 700px;
-  margin: 0 auto 50px;
-}
-
-.section-heading h2 {
-  font-size: clamp(31px,4vw,46px);
-  line-height: 1.2;
-  margin: 12px 0;
-}
-
-.section-heading p {
-  font-size: 13px;
-  color: var(--muted);
-}
-
-.mission-grid {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 24px;
-}
-
-.mission-card {
-  padding: 38px;
-  background: linear-gradient(145deg,#172641,#101a2d);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  transition: .3s;
-}
-
-.mission-card:hover {
-  transform: translateY(-7px);
-  border-color: #d6b77a80;
-}
-
-.mission-icon {
-  width: 54px;
-  height: 54px;
-  display: grid;
-  place-items: center;
-  border-radius: 10px;
-  background: #d6b77a15;
-  border: 1px solid #d6b77a65;
-  color: var(--gold);
-  font-size: 24px;
-  margin-bottom: 20px;
-}
-
-.mission-card h3 {
-  font-size: 21px;
-  margin-bottom: 12px;
-}
-
-.mission-card p {
-  font-size: 12px;
-  color: var(--muted);
-}
-
-/* VALUES */
-
-.values {
-  padding: 95px 0;
-  background: #0d1628;
-}
-
-.value-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
-}
-
-.value-card {
-  padding: 30px;
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  background: linear-gradient(145deg,#172641,#101a2d);
-  transition: .3s;
-}
-
-.value-card:hover {
-  transform: translateY(-6px);
-  border-color: var(--gold);
-}
-
-.value-number {
-  color: var(--gold);
-  font-size: 34px;
-  font-weight: 800;
-}
-
-.value-card h3 {
-  font-size: 17px;
-  margin: 12px 0;
-}
-
-.value-card p {
-  color: var(--muted);
-  font-size: 12px;
-}
-
-/* RELATED IMAGES */
-
-.gallery {
-  padding: 95px 0;
-}
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr 1fr;
-  gap: 18px;
-}
-
-.gallery-item {
-  overflow: hidden;
-  position: relative;
-  border-radius: 9px;
-  border: 1px solid var(--line);
-  min-height: 250px;
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 100%;
-  min-height: 250px;
-  object-fit: cover;
-  transition: .5s;
-}
-
-.gallery-item:hover img {
-  transform: scale(1.06);
-}
-
-.gallery-caption {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  padding: 40px 18px 18px;
-  background: linear-gradient(transparent,#080e1ddd);
-}
-
-.gallery-caption h3 {
-  font-size: 14px;
-}
-
-.gallery-caption p {
-  font-size: 10px;
-  color: #d0d7e4;
-}
-
-/* CTA */
-
-.cta {
-  padding: 75px 0;
-  background: linear-gradient(110deg,#172b49,#1a3559);
-  border-top: 1px solid #d6b77a55;
-  border-bottom: 1px solid #d6b77a55;
-}
-
-.cta-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 25px;
-}
-
-.cta h2 {
-  font-size: clamp(27px,4vw,40px);
-  line-height: 1.2;
-}
-
-.cta p {
-  color: #b7c6dc;
-  font-size: 13px;
-  margin-top: 9px;
-}
-
-/* FOOTER */
-
-.footer {
-  background: #070c17;
-  padding: 48px 0 20px;
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: 35px;
-  padding-bottom: 35px;
-}
-
-.footer-about p {
-  color: #8e9bb0;
-  font-size: 12px;
-  margin-top: 15px;
-  max-width: 330px;
-}
-
-.footer h4 {
-  color: var(--gold);
-  font-size: 12px;
-  margin-bottom: 15px;
-}
-
-.footer-links a {
-  display: block;
-  color: #a5b1c3;
-  font-size: 11px;
-  margin: 9px 0;
-}
-
-.footer-links a:hover {
-  color: var(--gold);
-}
-
-.copyright {
-  border-top: 1px solid var(--line);
-  padding-top: 18px;
-  text-align: center;
-  color: #7f8ba0;
-  font-size: 10px;
-}
-
-/* ANIMATION */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: .7s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* RESPONSIVE */
-
-@media(max-width:900px) {
-  .founder-grid {
-    gap: 40px;
-  }
-
-  .value-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
-  .gallery-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .gallery-item:first-child {
-    grid-column: 1/-1;
-  }
-}
-
-@media(max-width:700px) {
-
-  .nav {
-    height: 72px;
-  }
-
-  .menu-toggle {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 72px;
-    left: 0;
-    right: 0;
-    padding: 20px 5%;
-    background: #0b1426;
-    border-bottom: 1px solid var(--line);
-    flex-direction: column;
-    align-items: stretch;
-    gap: 17px;
-  }
-
-  .nav-links.open {
-    display: flex;
-  }
-
-  .hero {
-    padding: 70px 0;
-  }
-
-  .founder-grid,
-  .story-grid,
-  .mission-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .founder-grid {
-    gap: 50px;
-  }
-
-  .founder-image {
-    max-width: 380px;
-  }
-
-  .founder-image img {
-    height: 450px;
-  }
-
-  .founder-label {
-    left: -5px;
-  }
-
-  .story-grid {
-    gap: 35px;
-  }
-
-  .value-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .gallery-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .gallery-item:first-child {
-    grid-column: auto;
-  }
-
-  .gallery-item,
-  .gallery-item img {
-    min-height: 240px;
-  }
-
-  .cta-inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .footer-about {
-    grid-column: 1/-1;
-  }
-}
-
-@media(max-width:420px) {
-  .hero h1 {
-    font-size: 37px;
-  }
-
-  .founder-image img {
-    height: 390px;
-  }
-
-  .founder-buttons {
-    flex-direction: column;
-  }
-
-  .btn {
-    width: 100%;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-about {
-    grid-column: auto;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  *, *::before, *::after {
-    scroll-behavior: auto !important;
-    transition: none !important;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
-}
-</style>
+
+    .logo-fallback span {
+        color: var(--gold);
+    }
+
+    .navigation {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .navigation a {
+        color: #FFFFFF;
+        font-size: 14px;
+        font-weight: 700;
+        transition: 0.3s;
+    }
+
+    .navigation a:hover,
+    .navigation a.active {
+        color: var(--gold);
+    }
+
+    .navigation .header-btn {
+        border: 1px solid var(--gold);
+        border-radius: 30px;
+        padding: 12px 22px;
+        color: var(--gold-light);
+    }
+
+    .navigation .header-btn:hover {
+        background: var(--gold);
+        color: var(--navy);
+    }
+
+    .menu-toggle {
+        display: none;
+        border: 1px solid var(--gold);
+        background: transparent;
+        color: var(--gold);
+        font-size: 25px;
+        padding: 4px 12px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    /* =========================
+       ABOUT HERO
+    ========================= */
+
+    .about-hero {
+        position: relative;
+        isolation: isolate;
+        min-height: 390px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        overflow: hidden;
+        background: linear-gradient(135deg, #14294B, #0A1020);
+    }
+
+    .hero-video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    .about-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(5, 12, 27, 0.84);
+        z-index: 1;
+        pointer-events: none;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        width: 90%;
+        max-width: 850px;
+        padding: 75px 0;
+    }
+
+    .hero-label {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(38px, 6vw, 62px);
+        line-height: 1.2;
+        margin: 18px 0;
+    }
+
+    .about-hero h1 span {
+        color: var(--gold);
+    }
+
+    .about-hero p {
+        color: #D0D7E4;
+        font-size: 16px;
+        max-width: 680px;
+        margin: auto;
+    }
+
+    /* =========================
+       OUR STORY
+    ========================= */
+
+    .story-section {
+        background: var(--navy);
+    }
+
+    .story-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 65px;
+    }
+
+    .story-visual {
+        min-height: 430px;
+        border-radius: 22px;
+        border: 1px solid rgba(214, 183, 122, 0.25);
+        background:
+            radial-gradient(circle at 30% 25%, rgba(37, 99, 235, 0.35), transparent 45%),
+            linear-gradient(135deg, #172641, #0A1020);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 30px;
+        overflow: hidden;
+    }
+
+    .story-visual-content {
+        text-align: center;
+    }
+
+    .story-visual-content strong {
+        display: block;
+        font-size: 85px;
+        line-height: 1.2;
+        color: var(--gold);
+        font-weight: 800;
+    }
+
+    .story-visual-content span {
+        font-size: 16px;
+        letter-spacing: 4px;
+        color: #FFFFFF;
+    }
+
+    .eyebrow {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    }
+
+    .story-content h2 {
+        font-size: clamp(30px, 4vw, 43px);
+        line-height: 1.2;
+        margin: 18px 0;
+    }
+
+    .story-content h2 span {
+        color: var(--gold);
+    }
+
+    .story-content p {
+        color: var(--muted);
+        font-size: 15px;
+        margin-bottom: 19px;
+    }
+
+    /* =========================
+       FOUNDER SECTION
+    ========================= */
+
+    .founder-section {
+        background: var(--navy-light);
+    }
+
+    .founder-grid {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        align-items: center;
+        gap: 60px;
+    }
+
+    .founder-image {
+        min-height: 450px;
+        border-radius: 20px;
+        border: 1px solid rgba(214, 183, 122, 0.3);
+        overflow: hidden;
+        background: linear-gradient(135deg, #172641, #0A1020);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .founder-image img {
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .founder-placeholder {
+        text-align: center;
+        padding: 30px;
+    }
+
+    .founder-placeholder strong {
+        display: block;
+        font-size: 70px;
+        color: var(--gold);
+    }
+
+    .founder-placeholder span {
+        color: #FFFFFF;
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+
+    .founder-content h2 {
+        font-size: clamp(30px, 4vw, 43px);
+        line-height: 1.2;
+        margin: 18px 0;
+    }
+
+    .founder-content h2 span {
+        color: var(--gold);
+    }
+
+    .founder-content h3 {
+        color: var(--gold-light);
+        font-size: 17px;
+        margin-bottom: 18px;
+    }
+
+    .founder-content p {
+        color: var(--muted);
+        font-size: 15px;
+        margin-bottom: 18px;
+    }
+
+    .founder-signature {
+        margin-top: 25px;
+        border-left: 3px solid var(--gold);
+        padding-left: 17px;
+    }
+
+    .founder-signature strong {
+        display: block;
+        color: var(--gold);
+        font-size: 18px;
+    }
+
+    .founder-signature span {
+        color: var(--muted);
+        font-size: 13px;
+    }
+
+    /* =========================
+       MISSION AND VISION
+    ========================= */
+
+    .mission-section {
+        background: var(--navy);
+    }
+
+    .section-heading {
+        text-align: center;
+        max-width: 750px;
+        margin: 0 auto 55px;
+    }
+
+    .section-heading span {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(30px, 4vw, 43px);
+        line-height: 1.2;
+        margin: 15px 0;
+    }
+
+    .section-heading p {
+        color: var(--muted);
+        font-size: 15px;
+    }
+
+    .mission-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .mission-card {
+        padding: 40px;
+        background: var(--navy-light);
+        border: 1px solid rgba(214, 183, 122, 0.2);
+        border-radius: 18px;
+        transition: 0.3s;
+    }
+
+    .mission-card:hover {
+        border-color: var(--gold);
+        transform: translateY(-6px);
+    }
+
+    .mission-icon {
+        width: 58px;
+        height: 58px;
+        display: grid;
+        place-items: center;
+        border-radius: 14px;
+        background: rgba(214, 183, 122, 0.12);
+        color: var(--gold);
+        font-size: 26px;
+        margin-bottom: 22px;
+    }
+
+    .mission-card h3 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .mission-card p {
+        color: var(--muted);
+        font-size: 14px;
+    }
+
+    /* =========================
+       OUR VALUES
+    ========================= */
+
+    .values-section {
+        background: var(--navy-light);
+    }
+
+    .values-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .value-card {
+        padding: 30px 23px;
+        background: var(--navy);
+        border: 1px solid rgba(214, 183, 122, 0.15);
+        border-radius: 15px;
+        transition: 0.3s;
+    }
+
+    .value-card:hover {
+        border-color: var(--gold);
+        transform: translateY(-7px);
+    }
+
+    .value-number {
+        color: var(--gold);
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 15px;
+    }
+
+    .value-card h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .value-card p {
+        color: var(--muted);
+        font-size: 13px;
+    }
+
+    /* =========================
+       WHY DIGITAL DEPTH
+    ========================= */
+
+    .why-section {
+        background: var(--navy);
+    }
+
+    .why-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+    }
+
+    .why-card {
+        padding: 30px;
+        background: #101827;
+        border-radius: 15px;
+        border: 1px solid rgba(214, 183, 122, 0.15);
+    }
+
+    .why-card h3 {
+        color: var(--gold-light);
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .why-card p {
+        color: var(--muted);
+        font-size: 14px;
+    }
+
+    /* =========================
+       CTA SECTION
+    ========================= */
+
+    .about-cta {
+        padding: 85px 0;
+        text-align: center;
+        background: linear-gradient(120deg, #13294B, #101827);
+    }
+
+    .about-cta h2 {
+        font-size: clamp(30px, 4vw, 43px);
+        line-height: 1.2;
+        margin-bottom: 18px;
+    }
+
+    .about-cta h2 span {
+        color: var(--gold);
+    }
+
+    .about-cta p {
+        max-width: 650px;
+        margin: 0 auto 30px;
+        color: var(--muted);
+        font-size: 15px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 15px 27px;
+        border-radius: 35px;
+        background: var(--gold);
+        color: var(--navy);
+        font-size: 14px;
+        font-weight: 800;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: var(--gold-light);
+        transform: translateY(-3px);
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer {
+        background: #070D19;
+        padding: 65px 0 25px;
+        border-top: 1px solid rgba(214, 183, 122, 0.15);
+    }
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 45px;
+        margin-bottom: 45px;
+    }
+
+    .footer-brand h3 {
+        font-size: 24px;
+        color: var(--gold);
+        margin-bottom: 12px;
+    }
+
+    .footer-brand p {
+        color: var(--muted);
+        max-width: 350px;
+        font-size: 14px;
+    }
+
+    .footer h4 {
+        color: #FFFFFF;
+        margin-bottom: 18px;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-links a {
+        color: var(--muted);
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-links a:hover {
+        color: var(--gold);
+    }
+
+    .footer-bottom {
+        border-top: 1px solid rgba(255,255,255,0.1);
+        padding-top: 22px;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        flex-wrap: wrap;
+        color: #8792A5;
+        font-size: 12px;
+    }
+
+    /* =========================
+       RESPONSIVE DESIGN
+    ========================= */
+
+    @media (max-width: 950px) {
+
+        .values-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .why-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+    }
+
+    @media (max-width: 768px) {
+
+        .header-container {
+            width: 92%;
+            min-height: 70px;
+        }
+
+        .brand-logo {
+            display: flex !important;
+            width: 165px;
+            max-width: 65%;
+        }
+
+        .brand-logo img {
+            height: 55px;
+        }
+
+        .menu-toggle {
+            display: block;
+        }
+
+        .navigation {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            padding: 25px 5%;
+            background: #0A1020;
+            border-top: 1px solid rgba(214, 183, 122, 0.2);
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 22px;
+        }
+
+        .navigation.active {
+            display: flex;
+        }
+
+        .story-grid,
+        .founder-grid {
+            grid-template-columns: 1fr;
+            gap: 35px;
+        }
+
+        .story-visual {
+            min-height: 300px;
+        }
+
+        .founder-image,
+        .founder-image img {
+            min-height: 350px;
+            height: 350px;
+        }
+
+        .mission-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .footer-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+
+    }
+
+    @media (max-width: 550px) {
+
+        .section {
+            padding: 65px 0;
+        }
+
+        .about-hero {
+            min-height: 320px;
+        }
+
+        .about-hero h1 {
+            font-size: 37px;
+        }
+
+        .story-visual-content strong {
+            font-size: 65px;
+        }
+
+        .values-grid,
+        .why-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .mission-card {
+            padding: 28px;
+        }
+
+        .footer-grid {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .footer-bottom {
+            flex-direction: column;
+        }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        html {
+            scroll-behavior: auto;
+        }
+
+        .hero-video {
+            display: none;
+        }
+
+        * {
+            transition-duration: 0.01ms !important;
+        }
+
+    }
+
+    </style>
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-
-<header class="header">
-<div class="container nav">
+    <!-- =========================
+         HEADER
+    ========================= -->
 
-<a href="index.html" class="brand">
-<div class="brand-icon">D</div>
-<div>
-<div class="brand-name">Digital Depth</div>
-<span class="brand-tag">GROW BEYOND DIGITAL</span>
-</div>
-</a>
-
-<button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-
-<nav class="nav-links">
-<a href="index.html">Home</a>
-<a href="services.html">Services</a>
-<a href="about.html" class="active">About</a>
-<a href="process.html">Our Process</a>
-<a href="contact.html" class="btn btn-gold">Let's Talk ↗</a>
-</nav>
-
-</div>
-</header>
-<a href="index.html" class="brand-logo">
-    <img src="images/digital-depth-logo.png"
-         alt="Digital Depth Logo">
-</a>
-  
+    <header class="site-header">
 
-<main>
+        <div class="header-container">
 
-<!-- HERO -->
+            <a href="index.html" class="brand-logo">
 
-<section class="hero">
-<div class="container">
+                <img
+                    src="./images/digital-depth-logo.png"
+                    alt="Digital Depth Logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                >
 
-<span class="eyebrow">ABOUT DIGITAL DEPTH</span>
+                <span class="logo-fallback">
+                    DIGITAL <span>DEPTH</span>
+                </span>
 
-<h1>
-Beyond Marketing.
-<br>
-Building <span class="gold">Digital Growth.</span>
-</h1>
-
-<p>
-We believe every business deserves a powerful digital presence.
-Digital Depth combines strategic thinking, creativity and
-technology to help businesses move forward.
-</p>
-
-<div class="breadcrumb">
-<a href="index.html">Home</a> / About Us
-</div>
-
-</div>
-</section>
-
-<!-- FOUNDER -->
-
-<section class="founder">
-<div class="container founder-grid">
-
-<div class="founder-image reveal">
-
-<!-- YOUR PERSONAL PHOTO -->
-
-<img
-src="images/arsalan-khan.webp"
-alt="Arsalan Khan, founder of Digital Depth"
-loading="eager"
->
-
-<div class="founder-label">
-<strong>Arsalan Khan</strong>
-<span>FOUNDER & DIGITAL MARKETER</span>
-</div>
-
-</div>
-
-<div class="founder-content reveal">
-
-<span class="eyebrow">MEET THE FOUNDER</span>
-
-<h2>
-Hello, I'm <span class="gold">Arsalan Khan.</span>
-</h2>
-
-<p>
-I'm the founder of Digital Depth, a freelancer-led digital
-marketing brand built around creativity, strategy and
-technology.
-</p>
-
-<p>
-My passion is understanding how businesses work and
-how digital marketing can help them connect with the
-right audience, build credibility and develop a stronger
-online presence.
-</p>
-
-<p>
-I work with a business-focused mindset, combining
-marketing ideas with practical digital solutions.
-I believe that good marketing starts with understanding
-people, not simply promoting products.
-</p>
+            </a>
 
-<div class="founder-buttons">
-<a href="services.html" class="btn btn-gold">
-Explore My Services ↗
-</a>
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
 
-<a href="contact.html" class="btn btn-outline">
-Contact Me
-</a>
-</div>
+            <nav class="navigation" id="navLinks">
 
-</div>
-</div>
-</section>
+                <a href="index.html">Home</a>
 
-<!-- OUR STORY -->
+                <a href="services.html">Services</a>
 
-<section class="story">
-<div class="container story-grid">
+                <a href="about.html" class="active">About</a>
 
-<div class="story-content reveal">
+                <a href="process.html">Process</a>
 
-<span class="eyebrow">OUR STORY</span>
+                <a href="contact.html" class="header-btn">
+                    Let's Talk ↗
+                </a>
 
-<h2>
-The idea behind
-<span class="gold">Digital Depth.</span>
-</h2>
+            </nav>
 
-<p>
-Digital marketing is more than running advertisements
-or posting on social media. It is about understanding
-a business, its customers and the opportunities that
-technology can create.
-</p>
+        </div>
 
-<p>
-Digital Depth was created with a simple purpose:
-to make digital marketing more strategic, meaningful
-and accessible for businesses.
-</p>
+    </header>
 
-<p>
-From websites and social media to advertising,
-lead generation and search visibility, the focus is
-on choosing solutions that make sense for each
-business and its objectives.
-</p>
 
-</div>
+    <!-- =========================
+         HERO SECTION
+    ========================= -->
 
-<div class="story-image reveal">
-<img
-src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85"
-alt="Creative digital workspace with laptop and technology"
-loading="lazy"
->
-</div>
+    <section class="about-hero">
 
-</div>
-</section>
+        <video class="hero-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               preload="metadata"
+               aria-hidden="true">
 
-<!-- MISSION AND VISION -->
+            <source src="videos/digital-marketing-bg.mp4" type="video/mp4">
 
-<section class="mission">
-<div class="container">
+        </video>
 
-<div class="section-heading reveal">
-<span class="eyebrow">OUR PURPOSE</span>
-
-<h2>
-What drives
-<span class="gold">Digital Depth.</span>
-</h2>
-
-<p>
-Our mission and vision guide the way we approach
-every business, project and digital opportunity.
-</p>
-</div>
-
-<div class="mission-grid">
-
-<div class="mission-card reveal">
-
-<div class="mission-icon">✦</div>
-
-<h3>Our Mission</h3>
-
-<p>
-To help businesses build a stronger digital presence
-through thoughtful marketing strategies, modern
-websites and practical digital solutions.
-</p>
-
-</div>
-
-<div class="mission-card reveal">
-
-<div class="mission-icon">◎</div>
-
-<h3>Our Vision</h3>
-
-<p>
-To become a trusted digital marketing partner for
-businesses that want to grow with clarity, creativity,
-technology and a customer-focused approach.
-</p>
-
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- CORE VALUES -->
-
-<section class="values">
-<div class="container">
-
-<div class="section-heading reveal">
-
-<span class="eyebrow">WHAT WE BELIEVE IN</span>
-
-<h2>
-Our Core
-<span class="gold">Values.</span>
-</h2>
-
-<p>
-The principles that shape our thinking and
-the way we work with businesses.
-</p>
-
-</div>
-
-<div class="value-grid">
-
-<div class="value-card reveal">
-<div class="value-number">01</div>
-<h3>Creativity</h3>
-<p>
-Fresh ideas and thoughtful execution help brands
-communicate their value in memorable ways.
-</p>
-</div>
-
-<div class="value-card reveal">
-<div class="value-number">02</div>
-<h3>Transparency</h3>
-<p>
-Clear communication, realistic expectations
-and honest discussions at every stage.
-</p>
-</div>
-
-<div class="value-card reveal">
-<div class="value-number">03</div>
-<h3>Strategy</h3>
-<p>
-Every marketing activity should have a purpose
-and connect with meaningful business objectives.
-</p>
-</div>
-
-<div class="value-card reveal">
-<div class="value-number">04</div>
-<h3>Innovation</h3>
-<p>
-Explore modern technologies and digital tools
-to find better ways to solve business challenges.
-</p>
-</div>
-
-<div class="value-card reveal">
-<div class="value-number">05</div>
-<h3>Commitment</h3>
-<p>
-Give every project focused attention and
-work towards the agreed objectives.
-</p>
-</div>
-
-<div class="value-card reveal">
-<div class="value-number">06</div>
-<h3>Continuous Learning</h3>
-<p>
-Digital platforms evolve. Staying curious
-and learning helps us adapt and improve.
-</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- DIGITAL WORLD GALLERY -->
-
-<section class="gallery">
-<div class="container">
-
-<div class="section-heading reveal">
-
-<span class="eyebrow">OUR DIGITAL WORLD</span>
-
-<h2>
-Ideas Meet
-<span class="gold">Technology.</span>
-</h2>
-
-<p>
-A glimpse into the creative, analytical and
-technology-driven world behind digital marketing.
-</p>
-
-</div>
-
-<div class="gallery-grid">
-
-<div class="gallery-item reveal">
-<img
-src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85"
-alt="Digital marketing analytics dashboard"
-loading="lazy"
->
-<div class="gallery-caption">
-<h3>Digital Analytics</h3>
-<p>Understand data. Make smarter decisions.</p>
-</div>
-</div>
-
-<div class="gallery-item reveal">
-<img
-src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=85"
-alt="Professional strategy discussion"
-loading="lazy"
->
-<div class="gallery-caption">
-<h3>Strategic Thinking</h3>
-<p>Ideas that move businesses forward.</p>
-</div>
-</div>
-
-<div class="gallery-item reveal">
-<img
-src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=85"
-alt="People working with digital technology"
-loading="lazy"
->
-<div class="gallery-caption">
-<h3>Technology & Innovation</h3>
-<p>Creating possibilities through technology.</p>
-</div>
-</div>
-
-</div>
-</div>
-</section>
-
-</main>
-
-<!-- CTA -->
-
-<section class="cta">
-<div class="container cta-inner">
-
-<div>
-<span class="eyebrow">LET'S GROW TOGETHER</span>
-
-<h2>
-Your Business.
-<span class="gold">Our Digital Strategy.</span>
-</h2>
-
-<p>
-Have an idea or business goal? Let's discuss
-how digital marketing can support your journey.
-</p>
-</div>
-
-<a href="contact.html" class="btn btn-gold">
-Let's Talk ↗
-</a>
-
-</div>
-</section>
-
-<!-- FOOTER -->
-
-<footer class="footer">
-<div class="container">
-
-<div class="footer-grid">
-
-<div class="footer-about">
-
-<a href="index.html" class="brand">
-<div class="brand-icon">D</div>
-<div>
-<div class="brand-name">Digital Depth</div>
-<span class="brand-tag">GROW BEYOND DIGITAL</span>
-</div>
-</a>
-
-<p>
-Digital Depth helps businesses build a stronger
-online presence through strategy, creativity
-and digital technology.
-</p>
-
-<p>Founded by Arsalan Khan.</p>
-
-</div>
-
-<div class="footer-links">
-<h4>EXPLORE</h4>
-<a href="index.html">Home</a>
-<a href="services.html">Services</a>
-<a href="about.html">About</a>
-<a href="process.html">Our Process</a>
-<a href="contact.html">Contact</a>
-</div>
-
-<div class="footer-links">
-<h4>OUR SERVICES</h4>
-<a href="services.html#meta-ads">Meta Ads</a>
-<a href="services.html#google-ads">Google Ads</a>
-<a href="services.html#social-media">Social Media</a>
-<a href="services.html#websites">Website Development</a>
-<a href="services.html#seo">SEO</a>
-</div>
-
-</div>
-
-<div class="copyright">
-© <span id="year"></span> Digital Depth.
-Created by Arsalan Khan. All Rights Reserved.
-</div>
-
-</div>
-</footer>
-
-<!-- JAVASCRIPT -->
-
-<script>
-
-// MOBILE MENU
-
-const menuButton = document.querySelector('.menu-toggle');
-const navLinks = document.querySelector('.nav-links');
-
-menuButton.addEventListener('click', () => {
-  const isOpen = navLinks.classList.toggle('open');
-
-  menuButton.textContent = isOpen ? '×' : '☰';
-
-  menuButton.setAttribute(
-    'aria-expanded',
-    String(isOpen)
-  );
-});
-
-navLinks.querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    menuButton.textContent = '☰';
-    menuButton.setAttribute('aria-expanded','false');
-  });
-});
-
-// FOOTER YEAR
-
-document.getElementById('year').textContent =
-  new Date().getFullYear();
-
-// SCROLL ANIMATION
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-
-document.querySelectorAll('.reveal').forEach(element => {
-  observer.observe(element);
-});
-
-</script>
+        <div class="hero-content">
+
+            <span class="hero-label">ABOUT DIGITAL DEPTH</span>
+
+            <h1>
+                Beyond Digital.
+                <span>Beyond Expectations.</span>
+            </h1>
+
+            <p>
+                We believe every business deserves a meaningful digital presence.
+                Our focus is on creative ideas, modern design and thoughtful
+                digital strategies.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         OUR STORY
+    ========================= -->
+
+    <section class="section story-section">
+
+        <div class="container">
+
+            <div class="story-grid">
+
+                <div class="story-visual">
+
+                    <div class="story-visual-content">
+                        <strong>DD</strong>
+                        <span>DIGITAL DEPTH</span>
+                    </div>
+
+                </div>
+
+                <div class="story-content">
+
+                    <span class="eyebrow">OUR STORY</span>
+
+                    <h2>
+                        We Go Beyond
+                        <span>Just Digital.</span>
+                    </h2>
+
+                    <p>
+                        Digital Depth is a freelancer-led digital marketing
+                        and web design brand founded by Arsalan Khan.
+                    </p>
+
+                    <p>
+                        The idea behind Digital Depth is simple:
+                        help businesses present themselves professionally
+                        online and explore the opportunities offered by
+                        digital platforms.
+                    </p>
+
+                    <p>
+                        From website design to social media marketing and
+                        search engine optimization, we focus on understanding
+                        business goals and developing practical digital solutions.
+                    </p>
+
+                    <p>
+                        We believe that a strong digital presence starts
+                        with a clear message, thoughtful strategy and
+                        consistent effort.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOUNDER SECTION
+    ========================= -->
+
+    <section class="section founder-section">
+
+        <div class="container">
+
+            <div class="founder-grid">
+
+                <div class="founder-image">
+
+                    <img
+                        src="./images/arsalan-khan.webp"
+                        alt="Arsalan Khan, Founder of Digital Depth"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                    >
+
+                    <div class="founder-placeholder" style="display:none;">
+                        <strong>AK</strong>
+                        <span>FOUNDER</span>
+                    </div>
+
+                </div>
+
+                <div class="founder-content">
+
+                    <span class="eyebrow">MEET THE FOUNDER</span>
+
+                    <h2>
+                        The Vision Behind
+                        <span>Digital Depth.</span>
+                    </h2>
+
+                    <h3>Arsalan Khan | Founder</h3>
+
+                    <p>
+                        Digital Depth was founded by Arsalan Khan with
+                        an interest in digital marketing, creative communication
+                        and modern website experiences.
+                    </p>
+
+                    <p>
+                        The goal is to help businesses understand how
+                        digital platforms can support their brand presence,
+                        customer communication and online growth.
+                    </p>
+
+                    <p>
+                        Through continuous learning, creative thinking
+                        and a practical approach, Digital Depth aims to
+                        turn business ideas into clear digital experiences.
+                    </p>
+
+                    <div class="founder-signature">
+                        <strong>Arsalan Khan</strong>
+                        <span>Founder, Digital Depth</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         MISSION AND VISION
+    ========================= -->
+
+    <section class="section mission-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>OUR DIRECTION</span>
+
+                <h2>What Drives Digital Depth</h2>
+
+                <p>
+                    Our mission and vision guide the way we approach
+                    every idea, project and digital opportunity.
+                </p>
+
+            </div>
+
+            <div class="mission-grid">
+
+                <div class="mission-card">
+
+                    <div class="mission-icon">◎</div>
+
+                    <h3>Our Mission</h3>
+
+                    <p>
+                        To help businesses establish a professional online
+                        presence through accessible website design,
+                        creative digital marketing and thoughtful strategies.
+                        We aim to make digital opportunities easier to
+                        understand and use.
+                    </p>
+
+                </div>
+
+                <div class="mission-card">
+
+                    <div class="mission-icon">↗</div>
+
+                    <h3>Our Vision</h3>
+
+                    <p>
+                        To build a trusted digital brand that encourages
+                        businesses to think bigger, communicate better
+                        and explore new possibilities in an increasingly
+                        connected world.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         OUR VALUES
+    ========================= -->
+
+    <section class="section values-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>OUR CORE VALUES</span>
+
+                <h2>The Principles Behind Our Work</h2>
+
+                <p>
+                    The values that shape our thinking,
+                    communication and approach to every project.
+                </p>
+
+            </div>
+
+            <div class="values-grid">
+
+                <div class="value-card">
+
+                    <div class="value-number">01</div>
+
+                    <h3>Creativity</h3>
+
+                    <p>
+                        We value fresh ideas and thoughtful approaches
+                        to digital communication and design.
+                    </p>
+
+                </div>
+
+                <div class="value-card">
+
+                    <div class="value-number">02</div>
+
+                    <h3>Clarity</h3>
+
+                    <p>
+                        We believe that clear communication and
+                        understandable strategies create better experiences.
+                    </p>
+
+                </div>
+
+                <div class="value-card">
+
+                    <div class="value-number">03</div>
+
+                    <h3>Consistency</h3>
+
+                    <p>
+                        We believe meaningful digital progress requires
+                        learning, patience and consistent effort.
+                    </p>
+
+                </div>
+
+                <div class="value-card">
+
+                    <div class="value-number">04</div>
+
+                    <h3>Growth Mindset</h3>
+
+                    <p>
+                        We stay curious, embrace new ideas and look
+                        for ways to improve our digital approach.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         WHY DIGITAL DEPTH
+    ========================= -->
+
+    <section class="section why-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span>WHY DIGITAL DEPTH</span>
+
+                <h2>A Thoughtful Approach to Digital</h2>
+
+                <p>
+                    We focus on understanding your business
+                    before recommending a digital direction.
+                </p>
+
+            </div>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+
+                    <h3>Business-Focused Thinking</h3>
+
+                    <p>
+                        Every project begins with understanding
+                        your business, audience and objectives.
+                    </p>
+
+                </div>
+
+                <div class="why-card">
+
+                    <h3>Modern Digital Design</h3>
+
+                    <p>
+                        We value clean layouts, responsive experiences
+                        and professional brand presentation.
+                    </p>
+
+                </div>
+
+                <div class="why-card">
+
+                    <h3>Clear Communication</h3>
+
+                    <p>
+                        We aim to keep project discussions,
+                        expectations and next steps straightforward.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CALL TO ACTION
+    ========================= -->
+
+    <section class="about-cta">
+
+        <div class="container">
+
+            <h2>
+                Let's Create Something
+                <span>Meaningful Together.</span>
+            </h2>
+
+            <p>
+                Have a business idea, website project or digital
+                marketing requirement? Let's discuss how we can
+                help you build your online presence.
+            </p>
+
+            <a href="contact.html" class="btn">
+                Start a Conversation ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+
+                    <h3>DIGITAL DEPTH</h3>
+
+                    <p>
+                        Go Beyond Digital. Grow Your Business.
+                        Creative digital marketing and website solutions
+                        for businesses looking to build their online presence.
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <h4>Quick Links</h4>
+
+                    <div class="footer-links">
+
+                        <a href="index.html">Home</a>
+
+                        <a href="services.html">Services</a>
+
+                        <a href="about.html">About Us</a>
+
+                        <a href="process.html">Our Process</a>
+
+                        <a href="contact.html">Contact</a>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <h4>Contact Details</h4>
+
+                    <div class="footer-links">
+
+                        <a href="tel:+917016988220">
+                            +91 7016988220
+                        </a>
+
+                        <a href="mailto:arsalankhandarwin@gmail.com">
+                            arsalankhandarwin@gmail.com
+                        </a>
+
+                        <a href="https://wa.me/917016988220"
+                           target="_blank"
+                           rel="noopener">
+                            WhatsApp Us ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span>
+                    Digital Depth. All Rights Reserved.
+                </p>
+
+                <p>
+                    Designed with purpose by Arsalan Khan.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        // MOBILE NAVIGATION
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        if (menuToggle && navLinks) {
+
+            menuToggle.addEventListener("click", function() {
+
+                navLinks.classList.toggle("active");
+
+                const isOpen = navLinks.classList.contains("active");
+
+                menuToggle.setAttribute("aria-expanded", isOpen);
+
+                menuToggle.innerHTML = isOpen ? "&times;" : "☰";
+
+            });
+
+            navLinks.querySelectorAll("a").forEach(function(link) {
+
+                link.addEventListener("click", function() {
+
+                    navLinks.classList.remove("active");
+
+                    menuToggle.setAttribute("aria-expanded", "false");
+
+                    menuToggle.innerHTML = "☰";
+
+                });
+
+            });
+
+        }
+
+
+        // COPYRIGHT YEAR
+
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+
+    </script>
 
 </body>
 </html>
