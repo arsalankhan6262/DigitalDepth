@@ -2,1046 +2,1144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Digital Depth helps businesses grow through digital marketing, website design, SEO, social media marketing and creative digital strategies.">
-  <meta name="theme-color" content="#0A1020">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Digital Depth | Go Beyond Digital. Grow Your Business.</title>
+    <title>Digital Depth | Digital Marketing & Web Design</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Digital Depth helps businesses grow online through digital marketing, website design, SEO, social media marketing and creative digital strategies.">
 
-  <style>
-.brand-logo {
-    display: flex;
-    align-items: center;
-    flex-shrink: 0;
-    width: 190px;
-    max-width: 55%;
-}
+    <meta name="theme-color" content="#0A1020">
 
-.brand-logo img {
-    display: block;
-    width: 100%;
-    height: 65px;
-    object-fit: contain;
-    object-position: left center;
-}
+    <!-- GOOGLE ANALYTICS -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLCLWMZMRZ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-NLCLWMZMRZ');
+    </script>
 
-@media (max-width: 768px) {
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+    /* =========================
+       GLOBAL SETTINGS
+    ========================= */
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: 'Manrope', sans-serif;
+        background: #0A1020;
+        color: #FFFFFF;
+        line-height: 1.7;
+        overflow-x: hidden;
+    }
+
+    :root {
+        --navy: #0A1020;
+        --navy-light: #101827;
+        --gold: #D6B77A;
+        --gold-light: #F2D9A2;
+        --blue: #2563EB;
+        --cyan: #06B6D4;
+        --white: #FFFFFF;
+        --muted: #AAB4C5;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .section {
+        padding: 100px 0;
+    }
+
+    .section-heading {
+        text-align: center;
+        max-width: 720px;
+        margin: 0 auto 55px;
+    }
+
+    .section-heading span {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(30px, 4vw, 45px);
+        line-height: 1.2;
+        margin: 15px 0;
+    }
+
+    .section-heading p {
+        color: var(--muted);
+        font-size: 15px;
+    }
+
+    .gold-text {
+        color: var(--gold);
+    }
+
+    /* =========================
+       HEADER AND LOGO
+    ========================= */
+
+    .site-header {
+        width: 100%;
+        background: rgba(10, 16, 32, 0.97);
+        border-bottom: 1px solid rgba(214, 183, 122, 0.2);
+        position: sticky;
+        top: 0;
+        z-index: 9999;
+        backdrop-filter: blur(12px);
+    }
+
+    .header-container {
+        width: 90%;
+        max-width: 1250px;
+        min-height: 78px;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
     .brand-logo {
-        display: flex !important;
-        width: 145px;
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+        width: 220px;
         max-width: 55%;
     }
 
     .brand-logo img {
-        display: block !important;
-        height: 52px;
-    }
-}
-    
-    :root {
-      --navy: #0A1020;
-      --navy-light: #101827;
-      --gold: #D6B77A;
-      --gold-light: #F2D9A2;
-      --white: #FFFFFF;
-      --muted: #AAB3C5;
-      --blue: #2563EB;
-      --border: rgba(214,183,122,.2);
+        display: block;
+        width: 100%;
+        height: 65px;
+        object-fit: contain;
+        object-position: left center;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    .logo-fallback {
+        display: none;
+        color: #FFFFFF;
+        font-size: 23px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        white-space: nowrap;
     }
 
-    html {
-      scroll-behavior: smooth;
+    .logo-fallback span {
+        color: var(--gold);
     }
 
-    body {
-      font-family: 'Manrope', sans-serif;
-      background: var(--navy);
-      color: var(--white);
-      line-height: 1.7;
-      overflow-x: hidden;
+    .navigation {
+        display: flex;
+        align-items: center;
+        gap: 30px;
     }
 
-    a {
-      text-decoration: none;
-      color: inherit;
+    .navigation a {
+        color: #FFFFFF;
+        font-size: 14px;
+        font-weight: 700;
+        transition: 0.3s;
     }
 
-    button {
-      font: inherit;
+    .navigation a:hover,
+    .navigation a.active {
+        color: var(--gold);
     }
 
-    .container {
-      width: min(1180px, 90%);
-      margin: auto;
+    .navigation .header-btn {
+        border: 1px solid var(--gold);
+        border-radius: 30px;
+        padding: 12px 22px;
+        color: var(--gold-light);
     }
 
-    /* NAVBAR */
-
-    .navbar {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background: rgba(10,16,32,.94);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-inner {
-      min-height: 88px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 25px;
-    }
-
-    .brand-logo {
-      display: flex;
-      align-items: center;
-      flex-shrink: 0;
-    }
-
-    .brand-logo img {
-      display: block;
-      width: 225px;
-      height: 72px;
-      object-fit: contain;
-      object-position: left center;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 30px;
-    }
-
-    .nav-links a {
-      color: #D9DFEA;
-      font-size: 13px;
-      font-weight: 700;
-      transition: .3s;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--gold-light);
-    }
-
-    .nav-contact {
-      padding: 11px 21px;
-      border: 1px solid var(--gold);
-      border-radius: 30px;
-      color: var(--gold-light) !important;
-    }
-
-    .nav-contact:hover {
-      background: var(--gold);
-      color: var(--navy) !important;
+    .navigation .header-btn:hover {
+        background: var(--gold);
+        color: var(--navy);
     }
 
     .menu-toggle {
-      display: none;
-      background: transparent;
-      color: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 8px 12px;
-      font-size: 24px;
-      cursor: pointer;
+        display: none;
+        border: 1px solid var(--gold);
+        background: transparent;
+        color: var(--gold);
+        font-size: 25px;
+        padding: 4px 12px;
+        border-radius: 6px;
+        cursor: pointer;
     }
 
-    /* HERO */
+    /* =========================
+       HERO SECTION
+    ========================= */
 
     .hero {
-      position: relative;
-      isolation: isolate;
-      overflow: hidden;
-      min-height: 690px;
-      display: flex;
-      align-items: center;
-      background:
-        radial-gradient(circle at 80% 30%, rgba(37,99,235,.2), transparent 35%),
-        linear-gradient(120deg, #080E1C, #101C35);
+        position: relative;
+        isolation: isolate;
+        min-height: 650px;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        background: #0A1020;
     }
 
     .hero-video {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      z-index: 0;
-      opacity: .42;
-      pointer-events: none;
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+        pointer-events: none;
     }
 
     .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      background: linear-gradient(
-        90deg,
-        rgba(5,12,27,.96),
-        rgba(8,19,40,.82),
-        rgba(5,12,27,.70)
-      );
-      pointer-events: none;
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            90deg,
+            rgba(5, 12, 27, 0.96),
+            rgba(8, 19, 40, 0.82),
+            rgba(5, 12, 27, 0.90)
+        );
+        z-index: 1;
+        pointer-events: none;
     }
 
     .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 780px;
-      padding: 100px 0;
+        position: relative;
+        z-index: 2;
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+        padding: 100px 0;
     }
 
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      color: var(--gold-light);
-      border: 1px solid var(--border);
-      background: rgba(214,183,122,.07);
-      padding: 9px 17px;
-      border-radius: 30px;
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 1.4px;
-      text-transform: uppercase;
-      margin-bottom: 25px;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 7px;
-      height: 7px;
-      background: var(--gold);
-      border-radius: 50%;
+    .hero-tag {
+        display: inline-block;
+        color: var(--gold-light);
+        border: 1px solid rgba(214, 183, 122, 0.5);
+        border-radius: 30px;
+        padding: 9px 18px;
+        font-size: 12px;
+        letter-spacing: 2px;
+        margin-bottom: 25px;
     }
 
     .hero h1 {
-      font-size: clamp(42px, 6vw, 76px);
-      line-height: 1.12;
-      letter-spacing: -3px;
-      font-weight: 800;
-      margin-bottom: 25px;
+        max-width: 850px;
+        font-size: clamp(38px, 6vw, 70px);
+        line-height: 1.12;
+        font-weight: 800;
+        margin-bottom: 25px;
     }
 
     .hero h1 span {
-      color: var(--gold-light);
+        color: var(--gold);
     }
 
     .hero p {
-      max-width: 640px;
-      color: #C1CAD9;
-      font-size: 17px;
-      margin-bottom: 35px;
+        color: #D0D7E4;
+        max-width: 650px;
+        font-size: 17px;
+        margin-bottom: 35px;
     }
 
     .hero-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 15px;
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
     }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 14px 27px;
-      border-radius: 6px;
-      font-size: 13px;
-      font-weight: 800;
-      transition: .3s;
+        display: inline-block;
+        padding: 15px 27px;
+        border-radius: 35px;
+        font-weight: 800;
+        font-size: 14px;
+        transition: 0.3s;
     }
 
-    .btn-gold {
-      color: #15120B;
-      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+    .btn-primary {
+        background: var(--gold);
+        color: var(--navy);
     }
 
-    .btn-gold:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 30px rgba(214,183,122,.2);
+    .btn-primary:hover {
+        background: var(--gold-light);
+        transform: translateY(-3px);
     }
 
     .btn-outline {
-      border: 1px solid rgba(255,255,255,.4);
-      color: var(--white);
+        border: 1px solid var(--gold);
+        color: var(--gold-light);
     }
 
     .btn-outline:hover {
-      border-color: var(--gold);
-      color: var(--gold-light);
+        background: var(--gold);
+        color: var(--navy);
     }
 
-    /* COMMON SECTIONS */
-
-    section {
-      padding: 100px 0;
-    }
-
-    .section-heading {
-      max-width: 700px;
-      margin: 0 auto 55px;
-      text-align: center;
-    }
-
-    .section-label {
-      color: var(--gold);
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    .section-heading h2 {
-      font-size: clamp(30px, 4vw, 46px);
-      line-height: 1.2;
-      margin: 14px 0;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    .gold-text {
-      color: var(--gold-light);
-    }
-
-    /* SERVICES */
+    /* =========================
+       SERVICES SECTION
+    ========================= */
 
     .services {
-      background: #0D1526;
+        background: var(--navy);
     }
 
-    .service-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
     }
 
     .service-card {
-      padding: 32px 27px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: linear-gradient(145deg, #121E32, #0C1424);
-      transition: .3s;
+        padding: 35px 28px;
+        background: #101827;
+        border: 1px solid rgba(214, 183, 122, 0.15);
+        border-radius: 16px;
+        transition: 0.3s;
     }
 
     .service-card:hover {
-      transform: translateY(-7px);
-      border-color: var(--gold);
+        transform: translateY(-8px);
+        border-color: var(--gold);
     }
 
     .service-icon {
-      width: 52px;
-      height: 52px;
-      display: grid;
-      place-items: center;
-      border-radius: 12px;
-      color: var(--gold-light);
-      background: rgba(214,183,122,.1);
-      font-size: 23px;
-      margin-bottom: 22px;
+        width: 55px;
+        height: 55px;
+        display: grid;
+        place-items: center;
+        border-radius: 14px;
+        background: rgba(214, 183, 122, 0.12);
+        color: var(--gold);
+        font-size: 25px;
+        margin-bottom: 23px;
     }
 
     .service-card h3 {
-      font-size: 19px;
-      margin-bottom: 12px;
+        font-size: 20px;
+        margin-bottom: 12px;
     }
 
     .service-card p {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 20px;
+        color: var(--muted);
+        font-size: 14px;
+        margin-bottom: 20px;
     }
 
     .service-card a {
-      color: var(--gold-light);
-      font-size: 13px;
-      font-weight: 800;
+        color: var(--gold);
+        font-weight: 700;
+        font-size: 13px;
     }
 
-    /* ABOUT */
+    /* =========================
+       ABOUT SECTION
+    ========================= */
+
+    .about {
+        background: #101827;
+    }
 
     .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 65px;
-      align-items: center;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
     }
 
     .about-visual {
-      min-height: 390px;
-      border-radius: 15px;
-      border: 1px solid var(--border);
-      background:
-        radial-gradient(circle at 70% 30%, rgba(37,99,235,.35), transparent 38%),
-        linear-gradient(145deg, #172A49, #0B1425);
-      display: grid;
-      place-items: center;
-      padding: 35px;
-      text-align: center;
+        min-height: 380px;
+        border: 1px solid rgba(214, 183, 122, 0.25);
+        border-radius: 22px;
+        background:
+            radial-gradient(circle at 30% 30%, rgba(37, 99, 235, 0.3), transparent 45%),
+            linear-gradient(135deg, #172641, #0A1020);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 35px;
     }
 
-    .about-visual .visual-mark {
-      font-size: 100px;
-      font-weight: 800;
-      line-height: 1;
-      color: var(--gold);
-      text-shadow: 0 12px 45px rgba(214,183,122,.2);
+    .about-visual-inner {
+        text-align: center;
     }
 
-    .about-visual p {
-      color: #D9DFEA;
-      margin-top: 20px;
-      letter-spacing: 2px;
-      font-size: 12px;
-      font-weight: 800;
+    .about-visual-inner strong {
+        display: block;
+        color: var(--gold);
+        font-size: 55px;
+        line-height: 1.2;
     }
 
-    .about-content .section-label {
-      display: block;
-      margin-bottom: 13px;
+    .about-visual-inner span {
+        color: #FFFFFF;
+        font-size: 16px;
+        letter-spacing: 3px;
+    }
+
+    .about-content .eyebrow {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
     }
 
     .about-content h2 {
-      font-size: clamp(30px, 4vw, 43px);
-      line-height: 1.2;
-      margin-bottom: 22px;
+        font-size: clamp(30px, 4vw, 43px);
+        line-height: 1.2;
+        margin: 18px 0;
     }
 
     .about-content p {
-      color: var(--muted);
-      margin-bottom: 18px;
-      font-size: 15px;
+        color: var(--muted);
+        font-size: 15px;
+        margin-bottom: 20px;
     }
 
-    .about-content .btn {
-      margin-top: 12px;
+    .about-points {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin: 28px 0;
     }
 
-    /* PROCESS */
+    .about-point {
+        color: var(--gold-light);
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    /* =========================
+       PROCESS SECTION
+    ========================= */
 
     .process {
-      background: #0D1526;
+        background: var(--navy);
     }
 
     .process-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
     }
 
     .process-card {
-      padding: 28px 23px;
-      border-top: 2px solid var(--gold);
-      background: #111D31;
-      border-radius: 0 0 10px 10px;
+        padding: 30px 23px;
+        border-top: 2px solid var(--gold);
+        background: #101827;
+        border-radius: 0 0 14px 14px;
     }
 
     .process-number {
-      font-size: 34px;
-      font-weight: 800;
-      color: var(--gold);
-      opacity: .8;
-      margin-bottom: 15px;
+        color: var(--gold);
+        font-size: 35px;
+        font-weight: 800;
+        margin-bottom: 20px;
     }
 
     .process-card h3 {
-      font-size: 18px;
-      margin-bottom: 10px;
+        font-size: 19px;
+        margin-bottom: 12px;
     }
 
     .process-card p {
-      font-size: 13px;
-      color: var(--muted);
+        color: var(--muted);
+        font-size: 13px;
     }
 
-    /* CTA */
+    /* =========================
+       CTA SECTION
+    ========================= */
 
-    .cta-section {
-      padding: 85px 0;
+    .cta {
+        padding: 85px 0;
+        background: linear-gradient(120deg, #13294B, #101827);
+        text-align: center;
     }
 
-    .cta-box {
-      text-align: center;
-      padding: 65px 30px;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      background:
-        radial-gradient(circle at 50% 0%, rgba(214,183,122,.13), transparent 55%),
-        #111C30;
+    .cta h2 {
+        font-size: clamp(30px, 4vw, 45px);
+        line-height: 1.2;
+        margin-bottom: 18px;
     }
 
-    .cta-box h2 {
-      font-size: clamp(30px, 4vw, 44px);
-      margin-bottom: 15px;
+    .cta p {
+        max-width: 650px;
+        margin: 0 auto 30px;
+        color: var(--muted);
+        font-size: 15px;
     }
 
-    .cta-box p {
-      max-width: 610px;
-      margin: 0 auto 27px;
-      color: var(--muted);
-    }
+    /* =========================
+       FOOTER
+    ========================= */
 
-    /* FOOTER */
-
-    footer {
-      padding: 55px 0 22px;
-      background: #070D19;
-      border-top: 1px solid var(--border);
+    .footer {
+        background: #070D19;
+        padding: 65px 0 25px;
+        border-top: 1px solid rgba(214, 183, 122, 0.15);
     }
 
     .footer-grid {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr;
-      gap: 45px;
-      margin-bottom: 40px;
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 45px;
+        margin-bottom: 45px;
     }
 
-    .footer-logo img {
-      width: 205px;
-      height: 75px;
-      object-fit: contain;
-      object-position: left center;
-      margin-bottom: 12px;
+    .footer-brand h3 {
+        font-size: 24px;
+        color: var(--gold);
+        margin-bottom: 12px;
     }
 
-    .footer-about p {
-      color: var(--muted);
-      max-width: 350px;
-      font-size: 13px;
+    .footer-brand p {
+        color: var(--muted);
+        max-width: 350px;
+        font-size: 14px;
     }
 
-    .footer-column h3 {
-      color: var(--gold-light);
-      font-size: 14px;
-      margin-bottom: 18px;
+    .footer h4 {
+        color: #FFFFFF;
+        margin-bottom: 18px;
     }
 
-    .footer-column a {
-      display: block;
-      color: var(--muted);
-      font-size: 13px;
-      margin: 10px 0;
-      transition: .3s;
-      overflow-wrap: anywhere;
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
     }
 
-    .footer-column a:hover {
-      color: var(--gold-light);
+    .footer-links a,
+    .footer-links p {
+        color: var(--muted);
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-links a:hover {
+        color: var(--gold);
     }
 
     .footer-bottom {
-      padding-top: 20px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
-      color: #8590A4;
-      font-size: 12px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        padding-top: 22px;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        flex-wrap: wrap;
+        color: #8792A5;
+        font-size: 12px;
     }
 
-    /* RESPONSIVE */
+    /* =========================
+       RESPONSIVE DESIGN
+    ========================= */
 
     @media (max-width: 900px) {
-      .nav-links {
-        gap: 17px;
-      }
 
-      .nav-links a {
-        font-size: 12px;
-      }
+        .services-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
 
-      .brand-logo img {
-        width: 180px;
-      }
+        .process-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
 
-      .process-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+        .about-grid {
+            gap: 35px;
+        }
+
     }
 
     @media (max-width: 768px) {
-      .nav-inner {
-        min-height: 75px;
-      }
 
-      .brand-logo img {
-        width: 175px;
-        height: 58px;
-      }
+        .header-container {
+            width: 92%;
+            min-height: 70px;
+        }
 
-      .menu-toggle {
-        display: block;
-      }
+        .brand-logo {
+            display: flex !important;
+            width: 165px;
+            max-width: 65%;
+        }
 
-      .nav-links {
-        position: absolute;
-        top: 75px;
-        left: 0;
-        right: 0;
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        padding: 12px 5% 22px;
-        background: #0A1020;
-        border-bottom: 1px solid var(--border);
-      }
+        .brand-logo img {
+            display: block;
+            height: 55px;
+        }
 
-      .nav-links.open {
-        display: flex;
-      }
+        .menu-toggle {
+            display: block;
+        }
 
-      .nav-links a {
-        padding: 13px 5px;
-        font-size: 14px;
-      }
+        .navigation {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            padding: 25px 5%;
+            background: #0A1020;
+            border-top: 1px solid rgba(214, 183, 122, 0.2);
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 22px;
+        }
 
-      .nav-contact {
-        text-align: center;
-        margin-top: 8px;
-      }
+        .navigation.active {
+            display: flex;
+        }
 
-      .hero {
-        min-height: 620px;
-      }
+        .hero {
+            min-height: 580px;
+        }
 
-      .hero-content {
-        padding: 80px 0;
-      }
+        .hero-content {
+            padding: 80px 0;
+        }
 
-      .hero h1 {
-        letter-spacing: -1.5px;
-      }
+        .hero p {
+            font-size: 15px;
+        }
 
-      .hero p {
-        font-size: 15px;
-      }
+        .about-grid {
+            grid-template-columns: 1fr;
+        }
 
-      section {
-        padding: 75px 0;
-      }
+        .about-visual {
+            min-height: 280px;
+        }
 
-      .service-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+        .footer-grid {
+            grid-template-columns: 1fr 1fr;
+        }
 
-      .about-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr 1fr;
-      }
     }
 
-    @media (max-width: 520px) {
-      .service-grid,
-      .process-grid,
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
+    @media (max-width: 550px) {
 
-      .hero-buttons {
-        flex-direction: column;
-        align-items: stretch;
-      }
+        .section {
+            padding: 70px 0;
+        }
 
-      .btn {
-        width: 100%;
-      }
+        .services-grid,
+        .process-grid {
+            grid-template-columns: 1fr;
+        }
 
-      .about-visual {
-        min-height: 280px;
-      }
+        .hero h1 {
+            font-size: 39px;
+        }
 
-      .footer-bottom {
-        flex-direction: column;
-      }
+        .hero-buttons {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .about-points {
+            grid-template-columns: 1fr;
+        }
+
+        .footer-grid {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .footer-bottom {
+            flex-direction: column;
+        }
+
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+        html {
+            scroll-behavior: auto;
+        }
 
-      .hero-video {
-        display: none;
-      }
+        .hero-video {
+            display: none;
+        }
 
-      *,
-      *::before,
-      *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-      }
+        * {
+            transition-duration: 0.01ms !important;
+        }
     }
-  </style>
-</head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WFWP4N4N"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 
-  
+    </style>
+</head>
 
 <body>
 
-  <!-- NAVBAR -->
-  <header class="navbar">
-    <div class="container nav-inner">
+    <!-- =========================
+         HEADER
+    ========================= -->
 
-      <a href="index.html" class="brand-logo" aria-label="Digital Depth Home">
-        <img src="images/digital-depth-logo.png"
-             alt="Digital Depth - Go Beyond Digital">
-      </a>
+    <header class="site-header">
+        <div class="header-container">
 
-      <button class="menu-toggle" id="menuToggle"
-              aria-label="Open navigation menu"
-              aria-expanded="false"
-              aria-controls="navLinks">
-        ☰
-      </button>
+            <a href="index.html" class="brand-logo">
+                <img
+                    src="./images/digital-depth-logo.png"
+                    alt="Digital Depth Logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                >
+                <span class="logo-fallback">
+                    DIGITAL <span>DEPTH</span>
+                </span>
+            </a>
 
-      <nav class="nav-links" id="navLinks">
-        <a href="index.html" class="active">Home</a>
-        <a href="services.html">Services</a>
-        <a href="about.html">About</a>
-        <a href="process.html">Process</a>
-        <a href="contact.html" class="nav-contact">Let's Talk</a>
-      </nav>
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
 
-    </div>
-  </header>
-<a href="index.html" class="brand-logo">
-    <img src="images/digital-depth-logo.png"
-         alt="Digital Depth Logo">
-</a>
-  
+            <nav class="navigation" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="process.html">Process</a>
+                <a href="contact.html" class="header-btn">
+                    Let's Talk ↗
+                </a>
+            </nav>
 
-  <main>
+        </div>
+    </header>
 
-    <!-- HERO SECTION -->
+
+    <!-- =========================
+         HERO
+    ========================= -->
+
     <section class="hero">
 
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
-        <source src="videos/digital-marketing-bg.mp4" type="video/mp4">
-      </video>
+        <video class="hero-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               preload="metadata"
+               aria-hidden="true">
+            <source src="videos/digital-marketing-bg.mp4" type="video/mp4">
+        </video>
 
-      <div class="container">
         <div class="hero-content">
 
-          <div class="eyebrow">Digital Marketing & Web Solutions</div>
+            <span class="hero-tag">
+                DIGITAL MARKETING • WEB DESIGN • GROWTH
+            </span>
 
-          <h1>
-            Go Beyond Digital.<br>
-            <span>Grow Your Business.</span>
-          </h1>
+            <h1>
+                Go Beyond Digital.
+                <span>Grow Your Business.</span>
+            </h1>
 
-          <p>
-            Your business deserves more than just an online presence.
-            Digital Depth helps you build a powerful digital identity
-            through creative websites, strategic marketing and modern
-            digital solutions.
-          </p>
+            <p>
+                We help businesses build a powerful online presence through
+                creative website design, strategic digital marketing,
+                search engine optimization and social media growth.
+            </p>
 
-          <div class="hero-buttons">
-            <a href="contact.html" class="btn btn-gold">Start Your Project →</a>
-            <a href="services.html" class="btn btn-outline">Explore Services</a>
-          </div>
+            <div class="hero-buttons">
+
+                <a href="contact.html" class="btn btn-primary">
+                    Start Your Project ↗
+                </a>
+
+                <a href="services.html" class="btn btn-outline">
+                    Explore Services
+                </a>
+
+            </div>
 
         </div>
-      </div>
     </section>
 
-    <!-- SERVICES SECTION -->
-    <section class="services">
-      <div class="container">
 
-        <div class="section-heading">
-          <span class="section-label">What We Do</span>
-          <h2>Digital Solutions That Help You <span class="gold-text">Grow</span></h2>
-          <p>
-            Practical digital services designed to help businesses
-            build visibility, connect with customers and grow online.
-          </p>
+    <!-- =========================
+         SERVICES
+    ========================= -->
+
+    <section class="section services" id="services">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>What We Do</span>
+                <h2>Digital Solutions That Move Your Business Forward</h2>
+                <p>
+                    From building your website to growing your online visibility,
+                    explore services designed to strengthen your digital presence.
+                </p>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-icon">✦</div>
+                    <h3>Website Design</h3>
+                    <p>
+                        Modern, responsive and professional websites
+                        that help your business create a strong first impression.
+                    </p>
+                    <a href="services.html">Explore Service →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">↗</div>
+                    <h3>Digital Marketing</h3>
+                    <p>
+                        Strategic digital marketing to improve your brand
+                        visibility and connect with potential customers.
+                    </p>
+                    <a href="services.html">Explore Service →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">◎</div>
+                    <h3>Social Media Marketing</h3>
+                    <p>
+                        Creative social media strategies and content
+                        to build an engaging online community.
+                    </p>
+                    <a href="services.html">Explore Service →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⌕</div>
+                    <h3>Search Engine Optimization</h3>
+                    <p>
+                        Improve your website's search visibility through
+                        SEO-focused content and optimization.
+                    </p>
+                    <a href="services.html">Explore Service →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">▣</div>
+                    <h3>Content Strategy</h3>
+                    <p>
+                        Plan meaningful and engaging content that communicates
+                        your brand's value to the right audience.
+                    </p>
+                    <a href="services.html">Explore Service →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">⌁</div>
+                    <h3>Brand Development</h3>
+                    <p>
+                        Build a consistent brand identity that makes
+                        your business more recognizable online.
+                    </p>
+                    <a href="services.html">Explore Service →</a>
+                </div>
+
+            </div>
+
         </div>
-
-        <div class="service-grid">
-
-          <article class="service-card">
-            <div class="service-icon">✦</div>
-            <h3>Website Design</h3>
-            <p>
-              Modern, responsive and professional websites that
-              present your business with confidence.
-            </p>
-            <a href="services.html">Explore Service →</a>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">↗</div>
-            <h3>SEO Optimization</h3>
-            <p>
-              Improve your website's search visibility with
-              structured and search-friendly optimization.
-            </p>
-            <a href="services.html">Explore Service →</a>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">◎</div>
-            <h3>Social Media Marketing</h3>
-            <p>
-              Build a consistent social presence and create
-              meaningful connections with your audience.
-            </p>
-            <a href="services.html">Explore Service →</a>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">▣</div>
-            <h3>Content Creation</h3>
-            <p>
-              Create engaging content that communicates your
-              brand message and captures attention.
-            </p>
-            <a href="services.html">Explore Service →</a>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">⌕</div>
-            <h3>Digital Strategy</h3>
-            <p>
-              Plan your online presence with clear goals,
-              audience insights and a focused strategy.
-            </p>
-            <a href="services.html">Explore Service →</a>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">◈</div>
-            <h3>Brand Development</h3>
-            <p>
-              Build a recognizable brand identity with
-              consistent visuals and communication.
-            </p>
-            <a href="services.html">Explore Service →</a>
-          </article>
-
-        </div>
-      </div>
     </section>
 
-    <!-- ABOUT SECTION -->
-    <section class="about">
-      <div class="container about-grid">
 
-        <div class="about-visual">
-          <div>
-            <div class="visual-mark">D</div>
-            <p>DIGITAL DEPTH</p>
-            <p>GO BEYOND DIGITAL</p>
-          </div>
+    <!-- =========================
+         ABOUT
+    ========================= -->
+
+    <section class="section about" id="about">
+
+        <div class="container">
+
+            <div class="about-grid">
+
+                <div class="about-visual">
+                    <div class="about-visual-inner">
+                        <strong>DD</strong>
+                        <span>DIGITAL DEPTH</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+
+                    <span class="eyebrow">ABOUT DIGITAL DEPTH</span>
+
+                    <h2>
+                        Your Vision.
+                        <span class="gold-text">Our Digital Strategy.</span>
+                    </h2>
+
+                    <p>
+                        Digital Depth is a freelancer-led digital marketing
+                        and web design brand founded by Arsalan Khan.
+                    </p>
+
+                    <p>
+                        Our goal is to help businesses create a professional
+                        online presence, communicate their value and explore
+                        new opportunities through digital platforms.
+                    </p>
+
+                    <div class="about-points">
+                        <div class="about-point">✓ Creative Thinking</div>
+                        <div class="about-point">✓ Modern Design</div>
+                        <div class="about-point">✓ Strategic Approach</div>
+                        <div class="about-point">✓ Growth Focused</div>
+                    </div>
+
+                    <a href="about.html" class="btn btn-primary">
+                        Discover Our Story →
+                    </a>
+
+                </div>
+
+            </div>
+
         </div>
-
-        <div class="about-content">
-          <span class="section-label">About Digital Depth</span>
-
-          <h2>
-            We Believe Every Business Deserves a
-            <span class="gold-text">Strong Digital Identity.</span>
-          </h2>
-
-          <p>
-            Digital Depth is a freelancer-led digital marketing
-            and web design brand founded by Arsalan Khan.
-          </p>
-
-          <p>
-            Our focus is to help businesses establish a professional
-            online presence through thoughtful website design,
-            digital marketing and creative solutions.
-          </p>
-
-          <p>
-            We believe in understanding your goals, creating the
-            right strategy and building digital experiences that
-            connect your business with its audience.
-          </p>
-
-          <a href="about.html" class="btn btn-gold">Discover Our Story →</a>
-        </div>
-
-      </div>
     </section>
 
-    <!-- PROCESS SECTION -->
-    <section class="process">
-      <div class="container">
 
-        <div class="section-heading">
-          <span class="section-label">How We Work</span>
-          <h2>A Simple Process. <span class="gold-text">A Clear Direction.</span></h2>
-          <p>
-            Every project starts with understanding your business
-            and ends with a solution built around your goals.
-          </p>
+    <!-- =========================
+         PROCESS
+    ========================= -->
+
+    <section class="section process" id="process">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span>How We Work</span>
+                <h2>A Clear Process. A Smarter Digital Direction.</h2>
+                <p>
+                    Every project starts with understanding your goals
+                    and creating a plan that supports your business.
+                </p>
+            </div>
+
+            <div class="process-grid">
+
+                <div class="process-card">
+                    <div class="process-number">01</div>
+                    <h3>Discover</h3>
+                    <p>
+                        Understand your business, audience, challenges
+                        and digital goals.
+                    </p>
+                </div>
+
+                <div class="process-card">
+                    <div class="process-number">02</div>
+                    <h3>Strategize</h3>
+                    <p>
+                        Develop a focused digital strategy based
+                        on your requirements.
+                    </p>
+                </div>
+
+                <div class="process-card">
+                    <div class="process-number">03</div>
+                    <h3>Execute</h3>
+                    <p>
+                        Bring the strategy to life through creative
+                        design and implementation.
+                    </p>
+                </div>
+
+                <div class="process-card">
+                    <div class="process-number">04</div>
+                    <h3>Optimize</h3>
+                    <p>
+                        Review performance and identify opportunities
+                        for continuous improvement.
+                    </p>
+                </div>
+
+            </div>
+
+            <div style="text-align:center; margin-top:40px;">
+                <a href="process.html" class="btn btn-outline">
+                    Explore Our Process →
+                </a>
+            </div>
+
         </div>
-
-        <div class="process-grid">
-
-          <article class="process-card">
-            <div class="process-number">01</div>
-            <h3>Discover</h3>
-            <p>We understand your business, audience, challenges and goals.</p>
-          </article>
-
-          <article class="process-card">
-            <div class="process-number">02</div>
-            <h3>Strategize</h3>
-            <p>We plan a clear digital direction based on your needs.</p>
-          </article>
-
-          <article class="process-card">
-            <div class="process-number">03</div>
-            <h3>Execute</h3>
-            <p>We bring the strategy to life through creative digital work.</p>
-          </article>
-
-          <article class="process-card">
-            <div class="process-number">04</div>
-            <h3>Optimize</h3>
-            <p>We review, refine and identify opportunities for improvement.</p>
-          </article>
-
-        </div>
-
-        <div style="text-align:center; margin-top:35px;">
-          <a href="process.html" class="btn btn-outline">Explore Our Process →</a>
-        </div>
-
-      </div>
     </section>
 
-    <!-- CONTACT CTA -->
-    <section class="cta-section">
-      <div class="container">
-        <div class="cta-box">
 
-          <span class="section-label">Let's Build Something Great</span>
+    <!-- =========================
+         CALL TO ACTION
+    ========================= -->
 
-          <h2>Ready to Take Your Business <span class="gold-text">Beyond Digital?</span></h2>
+    <section class="cta">
 
-          <p>
-            Let's discuss your business goals and explore how
-            digital marketing and website design can help you
-            build a stronger online presence.
-          </p>
+        <div class="container">
 
-          <a href="contact.html" class="btn btn-gold">Let's Talk About Your Project →</a>
+            <h2>
+                Ready to Take Your Business <span class="gold-text">Digital?</span>
+            </h2>
+
+            <p>
+                Let's discuss your business goals and create a digital
+                presence that represents your brand professionally.
+            </p>
+
+            <a href="contact.html" class="btn btn-primary">
+                Let's Work Together ↗
+            </a>
 
         </div>
-      </div>
     </section>
 
-  </main>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
+    <!-- =========================
+         FOOTER
+    ========================= -->
 
-      <div class="footer-grid">
+    <footer class="footer">
 
-        <div class="footer-about">
-          <a href="index.html" class="footer-logo">
-            <img src="images/digital-depth-logo.png"
-                 alt="Digital Depth Logo">
-          </a>
+        <div class="container">
 
-          <p>
-            Helping businesses build a stronger digital presence
-            through website design, digital marketing and creative
-            digital solutions.
-          </p>
+            <div class="footer-grid">
+
+                <div class="footer-brand">
+                    <h3>DIGITAL DEPTH</h3>
+                    <p>
+                        Go Beyond Digital. Grow Your Business.
+                        Creative digital marketing and website solutions
+                        for businesses looking to build their online presence.
+                    </p>
+                </div>
+
+                <div>
+                    <h4>Quick Links</h4>
+
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="services.html">Services</a>
+                        <a href="about.html">About Us</a>
+                        <a href="process.html">Our Process</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4>Contact Us</h4>
+
+                    <div class="footer-links">
+                        <a href="tel:+917016988220">+91 7016988220</a>
+
+                        <a href="mailto:arsalankhandarwin@gmail.com">
+                            arsalankhandarwin@gmail.com
+                        </a>
+
+                        <a href="https://wa.me/917016988220"
+                           target="_blank"
+                           rel="noopener">
+                            WhatsApp Us ↗
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    © <span id="currentYear"></span> Digital Depth.
+                    All Rights Reserved.
+                </p>
+
+                <p>Designed with purpose by Arsalan Khan.</p>
+            </div>
+
         </div>
+    </footer>
 
-        <div class="footer-column">
-          <h3>Quick Links</h3>
-          <a href="index.html">Home</a>
-          <a href="services.html">Services</a>
-          <a href="about.html">About Us</a>
-          <a href="process.html">Our Process</a>
-          <a href="contact.html">Contact</a>
-        </div>
 
-        <div class="footer-column">
-          <h3>Get In Touch</h3>
-          <a href="tel:+917016988220">+91 7016988220</a>
-          <a href="mailto:arsalankhandarwin@gmail.com">arsalankhandarwin@gmail.com</a>
-          <a href="https://wa.me/917016988220" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-        </div>
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
 
-      </div>
+    <script>
 
-      <div class="footer-bottom">
-        <p>© <span id="year"></span> Digital Depth. All Rights Reserved.</p>
-        <p>Go Beyond Digital. Grow Your Business.</p>
-      </div>
+        // MOBILE NAVIGATION
 
-    </div>
-  </footer>
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
 
-  <!-- JAVASCRIPT -->
-  <script>
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
+        if (menuToggle && navLinks) {
 
-    menuToggle.addEventListener("click", function () {
-      const isOpen = navLinks.classList.toggle("open");
+            menuToggle.addEventListener("click", function () {
 
-      menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute(
-        "aria-label",
-        isOpen ? "Close navigation menu" : "Open navigation menu"
-      );
-      menuToggle.textContent = isOpen ? "×" : "☰";
-    });
+                navLinks.classList.toggle("active");
 
-    // Close mobile menu after selecting a link
-    navLinks.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        navLinks.classList.remove("open");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Open navigation menu");
-        menuToggle.textContent = "☰";
-      });
-    });
+                const isOpen = navLinks.classList.contains("active");
 
-    // Automatically update copyright year
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+                menuToggle.setAttribute("aria-expanded", isOpen);
+
+                menuToggle.innerHTML = isOpen ? "&times;" : "☰";
+
+            });
+
+            // CLOSE MENU AFTER CLICKING A LINK
+
+            navLinks.querySelectorAll("a").forEach(function(link) {
+
+                link.addEventListener("click", function() {
+
+                    navLinks.classList.remove("active");
+
+                    menuToggle.setAttribute("aria-expanded", "false");
+
+                    menuToggle.innerHTML = "☰";
+
+                });
+
+            });
+
+        }
+
+        // DYNAMIC COPYRIGHT YEAR
+
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+
+    </script>
 
 </body>
 </html>
