@@ -2,1596 +2,1454 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WFWP4N4N"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-    
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Our Process | Digital Depth - Arsalan Khan</title>
+    <title>Our Process | Digital Depth</title>
 
-<meta name="description" content="Discover how Digital Depth, founded by Arsalan Khan, helps businesses grow through a strategic four-step digital marketing process.">
+    <meta name="description" content="Explore the Digital Depth process for website design and digital marketing, from discovery and strategy to execution and optimization.">
 
-<meta name="theme-color" content="#0a1020">
+    <meta name="theme-color" content="#0A1020">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- GOOGLE ANALYTICS -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLCLWMZMRZ"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-NLCLWMZMRZ');
+    </script>
 
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<style>
+    <style>
 
-/* PREMIUM VIDEO BACKGROUND */
+    /* =========================
+       GLOBAL SETTINGS
+    ========================= */
 
-.hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    background: #0a1020;
-}
-
-/* Background video */
-
-.hero-video {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    z-index: -2;
-    pointer-events: none;
-}
-
-/* Dark overlay */
-
-.hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(5, 12, 27, 0.95),
-            rgba(8, 19, 40, 0.78),
-            rgba(5, 12, 27, 0.70)
-        );
-    z-index: -1;
-    pointer-events: none;
-}
-
-/* Keep hero content above video */
-
-.hero > .container {
-    position: relative;
-    z-index: 1;
-}
-
-/* Premium video background fallback */
-
-@media (max-width: 700px) {
-    .hero-video {
-        object-position: center;
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
     }
 
-    .hero::before {
-        background: rgba(5, 12, 27, 0.82);
+    html {
+        scroll-behavior: smooth;
     }
-}
 
-/* Accessibility: stop motion if requested */
+    body {
+        font-family: 'Manrope', sans-serif;
+        background: #0A1020;
+        color: #FFFFFF;
+        line-height: 1.7;
+        overflow-x: hidden;
+    }
 
-@media (prefers-reduced-motion: reduce) {
-    .hero-video {
+    :root {
+        --navy: #0A1020;
+        --navy-light: #101827;
+        --gold: #D6B77A;
+        --gold-light: #F2D9A2;
+        --muted: #AAB4C5;
+        --white: #FFFFFF;
+        --blue: #2563EB;
+        --cyan: #06B6D4;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .section {
+        padding: 95px 0;
+    }
+
+    /* =========================
+       HEADER
+    ========================= */
+
+    .site-header {
+        width: 100%;
+        background: rgba(10, 16, 32, 0.97);
+        border-bottom: 1px solid rgba(214, 183, 122, 0.2);
+        position: sticky;
+        top: 0;
+        z-index: 9999;
+        backdrop-filter: blur(12px);
+    }
+
+    .header-container {
+        width: 90%;
+        max-width: 1250px;
+        min-height: 78px;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .brand-logo {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+        width: 220px;
+        max-width: 55%;
+    }
+
+    .brand-logo img {
+        display: block;
+        width: 100%;
+        height: 65px;
+        object-fit: contain;
+        object-position: left center;
+    }
+
+    .logo-fallback {
         display: none;
+        color: #FFFFFF;
+        font-size: 23px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        white-space: nowrap;
     }
-}
-
-
-   
-
-/* =========================
-   GLOBAL STYLES
-========================= */
-
-:root {
-  --bg: #0a1020;
-  --bg-light: #101a30;
-  --card: #14213a;
-  --gold: #d6b77a;
-  --gold-light: #f2d9a2;
-  --white: #ffffff;
-  --muted: #a2aec3;
-  --border: rgba(255,255,255,.12);
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 90px;
-}
-
-body {
-  background: var(--bg);
-  color: var(--white);
-  font-family: 'Manrope', sans-serif;
-  line-height: 1.7;
-  overflow-x: hidden;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-img {
-  max-width: 100%;
-  display: block;
-}
-
-button {
-  font-family: inherit;
-}
-
-.container {
-  width: min(1160px, 90%);
-  margin: auto;
-}
-
-.gold {
-  color: var(--gold);
-}
-
-.eyebrow {
-  color: var(--gold);
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-}
-
-.section-heading {
-  max-width: 720px;
-  margin: 0 auto 55px;
-  text-align: center;
-}
-
-.section-heading h2 {
-  font-size: clamp(30px, 4vw, 47px);
-  line-height: 1.2;
-  letter-spacing: -1.5px;
-  margin: 13px 0;
-}
-
-.section-heading p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* =========================
-   BUTTONS
-========================= */
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 9px;
-  padding: 14px 24px;
-  border-radius: 5px;
-  font-size: 12px;
-  font-weight: 800;
-  transition: .3s ease;
-}
-
-.btn-gold {
-  background: linear-gradient(
-    120deg,
-    #b99557,
-    #f2d9a2
-  );
-  color: #101827;
-}
-
-.btn-gold:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 30px #d6b77a40;
-}
-
-.btn-outline {
-  border: 1px solid #ffffff45;
-  color: white;
-}
-
-.btn-outline:hover {
-  border-color: var(--gold);
-  color: var(--gold);
-}
-
-/* =========================
-   NAVIGATION
-========================= */
-
-.header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: rgba(10,16,32,.96);
-  backdrop-filter: blur(18px);
-  border-bottom: 1px solid var(--border);
-}
-
-.nav {
-  height: 80px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.brand-icon {
-  width: 44px;
-  height: 44px;
-  display: grid;
-  place-items: center;
-  border-radius: 9px;
-  background: linear-gradient(
-    135deg,
-    #f2d9a2,
-    #b99557
-  );
-  color: #101827;
-  font-size: 24px;
-  font-weight: 800;
-}
-
-.brand-name {
-  font-size: 19px;
-  font-weight: 800;
-  letter-spacing: -.5px;
-}
-
-.brand-tag {
-  display: block;
-  font-size: 9px;
-  color: var(--muted);
-  letter-spacing: 2.4px;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 27px;
-}
-
-.nav-links a:not(.btn) {
-  font-size: 12px;
-  color: #d1d8e4;
-  transition: .3s;
-}
-
-.nav-links a:hover,
-.nav-links a.active {
-  color: var(--gold);
-}
-
-.menu-toggle {
-  display: none;
-  background: none;
-  border: none;
-  color: white;
-  font-size: 28px;
-  cursor: pointer;
-}
-
-/* =========================
-   HERO SECTION
-========================= */
-
-.hero {
-  padding: 100px 0 90px;
-  position: relative;
-  overflow: hidden;
-
-  background:
-    radial-gradient(
-      ellipse at 85% 25%,
-      #24436b75,
-      transparent 45%
-    ),
-    linear-gradient(
-      120deg,
-      #0a1020,
-      #101a30
-    );
-
-  border-bottom: 1px solid var(--border);
-}
-
-.hero-content {
-  max-width: 850px;
-}
-
-.hero h1 {
-  font-size: clamp(40px, 6vw, 68px);
-  line-height: 1.13;
-  letter-spacing: -2.5px;
-  margin: 17px 0 22px;
-}
-
-.hero p {
-  max-width: 690px;
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 30px;
-}
-
-.breadcrumb {
-  margin-top: 30px;
-  color: #91a0b7;
-  font-size: 11px;
-}
-
-.breadcrumb a {
-  color: var(--gold);
-}
-
-/* =========================
-   PROCESS INTRO
-========================= */
-
-.intro {
-  padding: 90px 0 45px;
-}
-
-.intro-box {
-  text-align: center;
-  max-width: 780px;
-  margin: auto;
-}
-
-.intro-box h2 {
-  font-size: clamp(29px, 4vw, 44px);
-  line-height: 1.25;
-  margin: 15px 0;
-}
-
-.intro-box p {
-  color: var(--muted);
-  font-size: 13px;
-}
-
-/* =========================
-   FOUR STEP PROCESS
-========================= */
-
-.process {
-  padding: 50px 0 100px;
-}
-
-.process-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 19px;
-  position: relative;
-}
-
-.process-card {
-  position: relative;
-  padding: 30px 24px;
-  background: linear-gradient(
-    145deg,
-    #172641,
-    #101a2d
-  );
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  transition: .35s;
-}
-
-.process-card:hover {
-  transform: translateY(-9px);
-  border-color: #d6b77a95;
-  box-shadow: 0 20px 40px #0005;
-}
-
-.step-number {
-  font-size: 42px;
-  font-weight: 800;
-  color: #d6b77a;
-  opacity: .9;
-  line-height: 1.2;
-}
-
-.step-icon {
-  width: 55px;
-  height: 55px;
-  display: grid;
-  place-items: center;
-  margin: 22px 0;
-  border: 1px solid #d6b77a70;
-  background: #d6b77a12;
-  color: var(--gold-light);
-  font-size: 25px;
-  border-radius: 10px;
-}
-
-.process-card h3 {
-  font-size: 19px;
-  margin-bottom: 12px;
-}
-
-.process-card p {
-  font-size: 12px;
-  color: var(--muted);
-  min-height: 105px;
-}
-
-.step-tag {
-  display: inline-block;
-  margin-top: 23px;
-  padding: 6px 11px;
-  border-radius: 3px;
-  color: var(--gold);
-  background: #d6b77a12;
-  font-size: 9px;
-  letter-spacing: 1px;
-  font-weight: 800;
-}
-
-/* =========================
-   PROCESS DETAIL
-========================= */
-
-.details {
-  padding: 95px 0;
-  background: #0d1628;
-}
-
-.detail-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 65px;
-  margin-bottom: 85px;
-}
-
-.detail-row:last-child {
-  margin-bottom: 0;
-}
-
-.detail-row.reverse .detail-image {
-  order: 2;
-}
-
-.detail-row.reverse .detail-content {
-  order: 1;
-}
-
-.detail-image {
-  overflow: hidden;
-  border-radius: 12px;
-  border: 1px solid #d6b77a55;
-}
-
-.detail-image img {
-  width: 100%;
-  height: 350px;
-  object-fit: cover;
-  transition: .5s;
-}
-
-.detail-image:hover img {
-  transform: scale(1.06);
-}
-
-.detail-content .step-label {
-  color: var(--gold);
-  font-size: 11px;
-  letter-spacing: 2px;
-  font-weight: 800;
-}
-
-.detail-content h3 {
-  font-size: clamp(28px, 4vw, 39px);
-  line-height: 1.2;
-  margin: 12px 0 18px;
-}
-
-.detail-content p {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 16px;
-}
-
-.detail-list {
-  list-style: none;
-  margin-top: 20px;
-}
-
-.detail-list li {
-  color: #dbe3ef;
-  font-size: 12px;
-  margin: 12px 0;
-}
-
-.detail-list li::before {
-  content: "✦";
-  color: var(--gold);
-  margin-right: 10px;
-}
-
-/* =========================
-   WHY OUR PROCESS
-========================= */
-
-.why {
-  padding: 100px 0;
-}
-
-.why-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: 60px;
-}
-
-.why-content h2 {
-  font-size: clamp(30px, 4vw, 45px);
-  line-height: 1.2;
-  margin: 15px 0 20px;
-}
-
-.why-content p {
-  font-size: 13px;
-  color: var(--muted);
-}
-
-.why-list {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
-  margin-top: 30px;
-}
-
-.why-item {
-  padding: 16px;
-  background: #14213a;
-  border: 1px solid var(--border);
-  border-radius: 7px;
-  font-size: 11px;
-  color: #e4eaf3;
-}
-
-.why-item span {
-  color: var(--gold);
-  margin-right: 7px;
-}
-
-.why-visual {
-  position: relative;
-  min-height: 370px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  overflow: hidden;
-  border-radius: 12px;
-  border: 1px solid #d6b77a50;
-  background:
-    radial-gradient(
-      circle at center,
-      #294c75,
-      transparent 70%
-    ),
-    #101a30;
-}
-
-.why-visual img {
-  width: 100%;
-  height: 370px;
-  object-fit: cover;
-  opacity: .8;
-}
-
-.visual-label {
-  position: absolute;
-  bottom: 22px;
-  left: 22px;
-  padding: 13px 18px;
-  background: rgba(10,16,32,.9);
-  border: 1px solid #d6b77a70;
-  border-radius: 5px;
-}
-
-.visual-label strong {
-  display: block;
-  color: var(--gold);
-  font-size: 14px;
-}
-
-.visual-label span {
-  font-size: 9px;
-  color: #c2ccdb;
-}
-
-/* =========================
-   CTA
-========================= */
-
-.cta {
-  padding: 80px 0;
-  background: linear-gradient(
-    110deg,
-    #172b49,
-    #1a3559
-  );
-  border-top: 1px solid #d6b77a55;
-  border-bottom: 1px solid #d6b77a55;
-}
-
-.cta-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
-}
-
-.cta h2 {
-  font-size: clamp(27px, 4vw, 40px);
-  line-height: 1.2;
-}
-
-.cta p {
-  color: #b7c6dc;
-  font-size: 13px;
-  margin-top: 10px;
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-.footer {
-  padding: 48px 0 20px;
-  background: #070c17;
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: 35px;
-  padding-bottom: 35px;
-}
-
-.footer-about p {
-  color: #8e9bb0;
-  font-size: 12px;
-  margin-top: 14px;
-  max-width: 330px;
-}
-
-.footer h4 {
-  color: var(--gold);
-  font-size: 12px;
-  margin-bottom: 15px;
-}
-
-.footer-links a {
-  display: block;
-  color: #a5b1c3;
-  font-size: 11px;
-  margin: 9px 0;
-  transition: .3s;
-}
-
-.footer-links a:hover {
-  color: var(--gold);
-}
-
-.copyright {
-  border-top: 1px solid var(--border);
-  padding-top: 18px;
-  text-align: center;
-  color: #7f8ba0;
-  font-size: 10px;
-}
-
-/* =========================
-   SCROLL ANIMATION
-========================= */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: opacity .7s ease, transform .7s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* =========================
-   TABLET
-========================= */
-
-@media(max-width:1000px) {
-
-  .process-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .process-card p {
-    min-height: auto;
-  }
-
-  .detail-row {
-    gap: 35px;
-  }
-
-  .why-grid {
-    gap: 35px;
-  }
-}
-
-/* =========================
-   MOBILE
-========================= */
-
-@media(max-width:700px) {
-
-  .nav {
-    height: 72px;
-  }
-
-  .menu-toggle {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 72px;
-    left: 0;
-    width: 100%;
-    padding: 22px 5%;
-    background: #0b1426;
-    border-bottom: 1px solid var(--border);
-    flex-direction: column;
-    align-items: stretch;
-    gap: 18px;
-  }
-
-  .nav-links.open {
-    display: flex;
-  }
-
-  .hero {
-    padding: 75px 0;
-  }
-
-  .hero h1 {
-    font-size: 42px;
-  }
-
-  .hero-buttons {
-    flex-direction: column;
-  }
-
-  .hero-buttons .btn {
-    width: 100%;
-  }
-
-  .process-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .process-card {
-    padding: 28px;
-  }
-
-  .detail-row,
-  .why-grid {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-
-  .detail-row.reverse .detail-image {
-    order: 1;
-  }
-
-  .detail-row.reverse .detail-content {
-    order: 2;
-  }
-
-  .detail-row {
-    margin-bottom: 65px;
-  }
-
-  .detail-image img {
-    height: 270px;
-  }
-
-  .why-visual,
-  .why-visual img {
-    min-height: 280px;
-    height: 280px;
-  }
-
-  .cta-inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .footer-about {
-    grid-column: 1/-1;
-  }
-}
-
-@media(max-width:420px) {
-
-  .hero h1 {
-    font-size: 36px;
-  }
-
-  .why-list {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .footer-about {
-    grid-column: auto;
-  }
-
-  .cta .btn {
-    width: 100%;
-  }
-}
-
-/* REDUCED MOTION */
-
-@media(prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition: none !important;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-</style>
+
+    .logo-fallback span {
+        color: var(--gold);
+    }
+
+    .navigation {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .navigation a {
+        color: #FFFFFF;
+        font-size: 14px;
+        font-weight: 700;
+        transition: 0.3s;
+    }
+
+    .navigation a:hover,
+    .navigation a.active {
+        color: var(--gold);
+    }
+
+    .navigation .header-btn {
+        border: 1px solid var(--gold);
+        border-radius: 30px;
+        padding: 12px 22px;
+        color: var(--gold-light);
+    }
+
+    .navigation .header-btn:hover {
+        background: var(--gold);
+        color: var(--navy);
+    }
+
+    .menu-toggle {
+        display: none;
+        border: 1px solid var(--gold);
+        background: transparent;
+        color: var(--gold);
+        font-size: 25px;
+        padding: 4px 12px;
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    /* =========================
+       HERO SECTION
+    ========================= */
+
+    .process-hero {
+        position: relative;
+        isolation: isolate;
+        min-height: 390px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        overflow: hidden;
+        background: linear-gradient(135deg, #14294B, #0A1020);
+    }
+
+    .hero-video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    .process-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(5, 12, 27, 0.84);
+        z-index: 1;
+        pointer-events: none;
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        width: 90%;
+        max-width: 850px;
+        padding: 75px 0;
+    }
+
+    .hero-label {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    }
+
+    .process-hero h1 {
+        font-size: clamp(38px, 6vw, 62px);
+        line-height: 1.2;
+        margin: 18px 0;
+    }
+
+    .process-hero h1 span {
+        color: var(--gold);
+    }
+
+    .process-hero p {
+        color: #D0D7E4;
+        font-size: 16px;
+        max-width: 680px;
+        margin: auto;
+    }
+
+    /* =========================
+       INTRO SECTION
+    ========================= */
+
+    .intro-section {
+        background: var(--navy);
+        text-align: center;
+    }
+
+    .eyebrow {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    }
+
+    .intro-section h2 {
+        font-size: clamp(30px, 4vw, 43px);
+        line-height: 1.2;
+        margin: 18px 0;
+    }
+
+    .intro-section h2 span {
+        color: var(--gold);
+    }
+
+    .intro-section p {
+        color: var(--muted);
+        max-width: 760px;
+        margin: auto;
+        font-size: 15px;
+    }
+
+    /* =========================
+       PROCESS STEPS
+    ========================= */
+
+    .steps-section {
+        background: var(--navy-light);
+    }
+
+    .section-heading {
+        text-align: center;
+        max-width: 760px;
+        margin: 0 auto 60px;
+    }
+
+    .section-heading span {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+    }
+
+    .section-heading h2 {
+        font-size: clamp(30px, 4vw, 43px);
+        line-height: 1.2;
+        margin: 15px 0;
+    }
+
+    .section-heading p {
+        color: var(--muted);
+        font-size: 15px;
+    }
+
+    .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        position: relative;
+    }
+
+    .step-card {
+        position: relative;
+        padding: 30px 24px;
+        background: #0A1020;
+        border: 1px solid rgba(214, 183, 122, 0.2);
+        border-radius: 16px;
+        transition: 0.3s;
+    }
+
+    .step-card:hover {
+        border-color: var(--gold);
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    }
+
+    .step-number {
+        color: var(--gold);
+        font-size: 42px;
+        font-weight: 800;
+        line-height: 1.2;
+        margin-bottom: 22px;
+    }
+
+    .step-icon {
+        width: 55px;
+        height: 55px;
+        display: grid;
+        place-items: center;
+        border-radius: 14px;
+        background: rgba(214, 183, 122, 0.12);
+        color: var(--gold);
+        font-size: 25px;
+        margin-bottom: 22px;
+    }
+
+    .step-card h3 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .step-card p {
+        color: var(--muted);
+        font-size: 13px;
+    }
+
+    .step-tag {
+        display: inline-block;
+        margin-top: 22px;
+        padding: 6px 12px;
+        border-radius: 20px;
+        background: rgba(214, 183, 122, 0.1);
+        color: var(--gold-light);
+        font-size: 11px;
+        font-weight: 800;
+    }
+
+    /* =========================
+       DETAILED PROCESS
+    ========================= */
+
+    .details-section {
+        background: var(--navy);
+    }
+
+    .detail-row {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 55px;
+        align-items: center;
+        padding: 45px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .detail-row:last-child {
+        border-bottom: none;
+    }
+
+    .detail-visual {
+        min-height: 260px;
+        border-radius: 18px;
+        background:
+            radial-gradient(circle at 30% 30%, rgba(37, 99, 235, 0.35), transparent 45%),
+            linear-gradient(135deg, #172641, #101827);
+        border: 1px solid rgba(214, 183, 122, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .detail-visual span {
+        font-size: 75px;
+        font-weight: 800;
+        color: var(--gold);
+    }
+
+    .detail-content .detail-number {
+        color: var(--gold);
+        font-size: 13px;
+        font-weight: 800;
+        letter-spacing: 3px;
+    }
+
+    .detail-content h3 {
+        font-size: 30px;
+        margin: 12px 0;
+    }
+
+    .detail-content p {
+        color: var(--muted);
+        font-size: 14px;
+        margin-bottom: 17px;
+    }
+
+    .detail-content ul {
+        list-style: none;
+        display: grid;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .detail-content li {
+        color: #D7DFEB;
+        font-size: 13px;
+    }
+
+    .detail-content li::before {
+        content: "✓";
+        color: var(--gold);
+        font-weight: 800;
+        margin-right: 12px;
+    }
+
+    /* =========================
+       WHY OUR PROCESS
+    ========================= */
+
+    .why-section {
+        background: var(--navy-light);
+    }
+
+    .why-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+    }
+
+    .why-card {
+        padding: 32px 27px;
+        background: var(--navy);
+        border: 1px solid rgba(214, 183, 122, 0.15);
+        border-radius: 15px;
+        transition: 0.3s;
+    }
+
+    .why-card:hover {
+        border-color: var(--gold);
+        transform: translateY(-6px);
+    }
+
+    .why-icon {
+        color: var(--gold);
+        font-size: 32px;
+        margin-bottom: 18px;
+    }
+
+    .why-card h3 {
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .why-card p {
+        color: var(--muted);
+        font-size: 13px;
+    }
+
+    /* =========================
+       WORKFLOW SECTION
+    ========================= */
+
+    .workflow-section {
+        background: var(--navy);
+    }
+
+    .workflow-box {
+        padding: 50px;
+        border: 1px solid rgba(214, 183, 122, 0.25);
+        border-radius: 20px;
+        background:
+            radial-gradient(circle at 100% 0%, rgba(37, 99, 235, 0.18), transparent 40%),
+            #101827;
+        text-align: center;
+    }
+
+    .workflow-box h2 {
+        font-size: clamp(28px, 4vw, 40px);
+        margin-bottom: 15px;
+    }
+
+    .workflow-box h2 span {
+        color: var(--gold);
+    }
+
+    .workflow-box p {
+        color: var(--muted);
+        font-size: 14px;
+        max-width: 700px;
+        margin: auto;
+    }
+
+    /* =========================
+       CTA SECTION
+    ========================= */
+
+    .process-cta {
+        padding: 85px 0;
+        text-align: center;
+        background: linear-gradient(120deg, #13294B, #101827);
+    }
+
+    .process-cta h2 {
+        font-size: clamp(30px, 4vw, 43px);
+        line-height: 1.2;
+        margin-bottom: 18px;
+    }
+
+    .process-cta h2 span {
+        color: var(--gold);
+    }
+
+    .process-cta p {
+        max-width: 650px;
+        margin: 0 auto 30px;
+        color: var(--muted);
+        font-size: 15px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 15px 27px;
+        border-radius: 35px;
+        background: var(--gold);
+        color: var(--navy);
+        font-size: 14px;
+        font-weight: 800;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: var(--gold-light);
+        transform: translateY(-3px);
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer {
+        background: #070D19;
+        padding: 65px 0 25px;
+        border-top: 1px solid rgba(214, 183, 122, 0.15);
+    }
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 45px;
+        margin-bottom: 45px;
+    }
+
+    .footer-brand h3 {
+        font-size: 24px;
+        color: var(--gold);
+        margin-bottom: 12px;
+    }
+
+    .footer-brand p {
+        color: var(--muted);
+        max-width: 350px;
+        font-size: 14px;
+    }
+
+    .footer h4 {
+        color: #FFFFFF;
+        margin-bottom: 18px;
+    }
+
+    .footer-links {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-links a {
+        color: var(--muted);
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-links a:hover {
+        color: var(--gold);
+    }
+
+    .footer-bottom {
+        border-top: 1px solid rgba(255,255,255,0.1);
+        padding-top: 22px;
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        flex-wrap: wrap;
+        color: #8792A5;
+        font-size: 12px;
+    }
+
+    /* =========================
+       RESPONSIVE DESIGN
+    ========================= */
+
+    @media (max-width: 1000px) {
+
+        .steps-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .why-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+    }
+
+    @media (max-width: 768px) {
+
+        .header-container {
+            width: 92%;
+            min-height: 70px;
+        }
+
+        .brand-logo {
+            display: flex !important;
+            width: 165px;
+            max-width: 65%;
+        }
+
+        .brand-logo img {
+            height: 55px;
+        }
+
+        .menu-toggle {
+            display: block;
+        }
+
+        .navigation {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            padding: 25px 5%;
+            background: #0A1020;
+            border-top: 1px solid rgba(214, 183, 122, 0.2);
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 22px;
+        }
+
+        .navigation.active {
+            display: flex;
+        }
+
+        .detail-row {
+            grid-template-columns: 1fr;
+            gap: 25px;
+        }
+
+        .detail-visual {
+            min-height: 210px;
+        }
+
+        .footer-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .workflow-box {
+            padding: 35px 25px;
+        }
+
+    }
+
+    @media (max-width: 550px) {
+
+        .section {
+            padding: 65px 0;
+        }
+
+        .process-hero {
+            min-height: 320px;
+        }
+
+        .process-hero h1 {
+            font-size: 37px;
+        }
+
+        .steps-grid,
+        .why-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .step-card {
+            padding: 27px;
+        }
+
+        .detail-content h3 {
+            font-size: 25px;
+        }
+
+        .footer-grid {
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        .footer-bottom {
+            flex-direction: column;
+        }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        html {
+            scroll-behavior: auto;
+        }
+
+        .hero-video {
+            display: none;
+        }
+
+        * {
+            transition-duration: 0.01ms !important;
+        }
+
+    }
+
+    </style>
 </head>
 
 <body>
 
-<!-- =========================
-     NAVIGATION
-========================= -->
+    <!-- =========================
+         HEADER
+    ========================= -->
 
-<header class="header">
+    <header class="site-header">
 
-<div class="container nav">
+        <div class="header-container">
 
-<a href="index.html" class="brand">
+            <a href="index.html" class="brand-logo">
 
-<div class="brand-icon">D</div>
+                <img
+                    src="./images/digital-depth-logo.png"
+                    alt="Digital Depth Logo"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                >
 
-<div>
-<div class="brand-name">Digital Depth</div>
-<span class="brand-tag">GROW BEYOND DIGITAL</span>
-</div>
+                <span class="logo-fallback">
+                    DIGITAL <span>DEPTH</span>
+                </span>
 
-</a>
+            </a>
 
-<button
-class="menu-toggle"
-aria-label="Open navigation menu"
-aria-expanded="false"
->
-☰
-</button>
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
 
-<nav class="nav-links">
+            <nav class="navigation" id="navLinks">
 
-<a href="index.html">Home</a>
+                <a href="index.html">Home</a>
 
-<a href="services.html">Services</a>
+                <a href="services.html">Services</a>
 
-<a href="about.html">About</a>
+                <a href="about.html">About</a>
 
-<a href="process.html" class="active">Our Process</a>
+                <a href="process.html" class="active">Process</a>
 
-<a href="contact.html" class="btn btn-gold">
-Let's Talk ↗
-</a>
+                <a href="contact.html" class="header-btn">
+                    Let's Talk ↗
+                </a>
 
-</nav>
+            </nav>
 
-</div>
+        </div>
 
-</header>
-<a href="index.html" class="brand-logo">
-    <img src="images/digital-depth-logo.png"
-         alt="Digital Depth Logo">
-</a>
-  
+    </header>
 
-<main>
 
-<!-- =========================
-     HERO
-========================= -->
+    <!-- =========================
+         HERO SECTION
+    ========================= -->
 
-<section class="hero">
+    <section class="process-hero">
 
-<div class="container hero-content">
+        <video class="hero-video"
+               autoplay
+               muted
+               loop
+               playsinline
+               preload="metadata"
+               aria-hidden="true">
 
-<span class="eyebrow">
-HOW WE WORK
-</span>
+            <source src="videos/digital-marketing-bg.mp4" type="video/mp4">
 
-<h1>
-A Clear Process.
-<br>
-A <span class="gold">Smarter Digital</span> Direction.
-</h1>
+        </video>
 
-<p>
-Great digital marketing starts with a clear understanding
-of your business. At Digital Depth, every project follows
-a thoughtful process built around your goals, audience
-and opportunities.
-</p>
+        <div class="hero-content">
 
-<div class="hero-buttons">
+            <span class="hero-label">HOW WE WORK</span>
 
-<a href="#steps" class="btn btn-gold">
-Explore Our Process ↓
-</a>
+            <h1>
+                A Clear Process.
+                <span>Meaningful Progress.</span>
+            </h1>
 
-<a href="contact.html" class="btn btn-outline">
-Start a Project ↗
-</a>
+            <p>
+                Every successful digital project needs a clear direction.
+                Explore our four-step approach to understanding your goals,
+                planning solutions and improving your digital presence.
+            </p>
 
-</div>
+        </div>
 
-<div class="breadcrumb">
-<a href="index.html">Home</a> / Our Process
-</div>
+    </section>
 
-</div>
 
-</section>
+    <!-- =========================
+         INTRO SECTION
+    ========================= -->
 
-<!-- =========================
-     INTRO
-========================= -->
+    <section class="section intro-section">
 
-<section class="intro">
+        <div class="container">
 
-<div class="container intro-box reveal">
+            <span class="eyebrow">OUR APPROACH</span>
 
-<span class="eyebrow">
-OUR APPROACH
-</span>
+            <h2>
+                From Your Idea to a
+                <span>Digital Experience.</span>
+            </h2>
 
-<h2>
-From Business Ideas to
-<span class="gold">Digital Opportunities.</span>
-</h2>
+            <p>
+                We believe good digital work starts with listening,
+                continues with thoughtful planning and develops through
+                execution and continuous improvement. Our process is
+                designed to keep every stage clear and focused.
+            </p>
 
-<p>
-We keep the process simple, transparent and focused.
-Four carefully planned stages help us understand your
-business, build the right strategy, execute the work
-and continuously improve the approach.
-</p>
+        </div>
 
-</div>
+    </section>
 
-</section>
 
-<!-- =========================
-     FOUR STEPS
-========================= -->
+    <!-- =========================
+         FOUR PROCESS STEPS
+    ========================= -->
 
-<section class="process" id="steps">
+    <section class="section steps-section">
 
-<div class="container">
+        <div class="container">
 
-<div class="section-heading reveal">
+            <div class="section-heading">
 
-<span class="eyebrow">
-THE FOUR-STEP JOURNEY
-</span>
+                <span>OUR FOUR-STEP PROCESS</span>
 
-<h2>
-How We Make
-<span class="gold">Things Happen.</span>
-</h2>
+                <h2>How We Bring Ideas to Life</h2>
 
-<p>
-Every successful project begins with understanding
-and develops through strategic execution.
-</p>
+                <p>
+                    A structured approach helps us understand your needs
+                    and work towards the right digital solution.
+                </p>
 
-</div>
+            </div>
 
-<div class="process-grid">
 
-<!-- STEP 1 -->
+            <div class="steps-grid">
 
-<article class="process-card reveal">
 
-<div class="step-number">01</div>
+                <!-- STEP 01 -->
 
-<div class="step-icon">⌕</div>
+                <div class="step-card">
 
-<h3>Discover</h3>
+                    <div class="step-number">01</div>
 
-<p>
-We begin by understanding your business, target
-audience, objectives, current digital presence
-and the challenges you want to solve.
-</p>
+                    <div class="step-icon">◎</div>
 
-<span class="step-tag">UNDERSTAND</span>
+                    <h3>Discover</h3>
 
-</article>
+                    <p>
+                        We begin by understanding your business,
+                        audience, goals, challenges and expectations.
+                    </p>
 
-<!-- STEP 2 -->
+                    <span class="step-tag">UNDERSTAND</span>
 
-<article class="process-card reveal">
+                </div>
 
-<div class="step-number">02</div>
 
-<div class="step-icon">✧</div>
+                <!-- STEP 02 -->
 
-<h3>Strategize</h3>
+                <div class="step-card">
 
-<p>
-We develop a customized marketing direction based
-on your business goals, audience insights, suitable
-platforms and available opportunities.
-</p>
+                    <div class="step-number">02</div>
 
-<span class="step-tag">PLAN</span>
+                    <div class="step-icon">✧</div>
 
-</article>
+                    <h3>Strategize</h3>
 
-<!-- STEP 3 -->
+                    <p>
+                        We plan the direction, identify opportunities
+                        and outline a suitable digital approach.
+                    </p>
 
-<article class="process-card reveal">
+                    <span class="step-tag">PLAN</span>
 
-<div class="step-number">03</div>
+                </div>
 
-<div class="step-icon">↗</div>
 
-<h3>Execute</h3>
+                <!-- STEP 03 -->
 
-<p>
-We put the strategy into action through campaign
-setup, content activities, website implementation
-and the agreed digital marketing work.
-</p>
+                <div class="step-card">
 
-<span class="step-tag">IMPLEMENT</span>
+                    <div class="step-number">03</div>
 
-</article>
+                    <div class="step-icon">↗</div>
 
-<!-- STEP 4 -->
+                    <h3>Execute</h3>
 
-<article class="process-card reveal">
+                    <p>
+                        We put the plan into action through design,
+                        development, content and digital marketing work.
+                    </p>
 
-<div class="step-number">04</div>
+                    <span class="step-tag">CREATE</span>
 
-<div class="step-icon">◎</div>
+                </div>
 
-<h3>Optimize</h3>
 
-<p>
-We monitor performance, review available data,
-identify improvement opportunities and refine
-the marketing approach over time.
-</p>
+                <!-- STEP 04 -->
 
-<span class="step-tag">IMPROVE</span>
+                <div class="step-card">
 
-</article>
+                    <div class="step-number">04</div>
 
-</div>
-</div>
+                    <div class="step-icon">⌁</div>
 
-</section>
+                    <h3>Optimize</h3>
 
-<!-- =========================
-     DETAILED PROCESS
-========================= -->
+                    <p>
+                        We review the work, identify improvements
+                        and refine the approach based on available feedback.
+                    </p>
 
-<section class="details">
+                    <span class="step-tag">IMPROVE</span>
 
-<div class="container">
+                </div>
 
-<div class="section-heading reveal">
 
-<span class="eyebrow">
-A CLOSER LOOK
-</span>
+            </div>
 
-<h2>
-Every Step Has
-<span class="gold">A Purpose.</span>
-</h2>
+        </div>
 
-<p>
-A closer look at how we approach each stage
-of your digital growth journey.
-</p>
+    </section>
 
-</div>
 
-<!-- DISCOVER -->
+    <!-- =========================
+         DETAILED PROCESS
+    ========================= -->
 
-<div class="detail-row">
+    <section class="section details-section">
 
-<div class="detail-image reveal">
+        <div class="container">
 
-<img
-src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1100&q=85"
-alt="Business planning and discovery discussion"
-loading="lazy"
->
+            <div class="section-heading">
 
-</div>
+                <span>THE DETAILS</span>
 
-<div class="detail-content reveal">
+                <h2>Every Step Has a Purpose</h2>
 
-<span class="step-label">STEP 01 — DISCOVER</span>
+                <p>
+                    Here's what each stage involves and how it
+                    contributes to a more considered digital project.
+                </p>
 
-<h3>
-Understand Before
-<span class="gold">You Grow.</span>
-</h3>
+            </div>
 
-<p>
-Before recommending any marketing solution, we
-take time to understand what makes your business
-unique and what you want to achieve.
-</p>
 
-<ul class="detail-list">
-<li>Understand your business and offerings</li>
-<li>Identify your target audience</li>
-<li>Review your existing digital presence</li>
-<li>Discuss goals and current challenges</li>
-</ul>
+            <!-- DISCOVER -->
 
-</div>
+            <div class="detail-row">
 
-</div>
+                <div class="detail-visual">
+                    <span>01</span>
+                </div>
 
-<!-- STRATEGIZE -->
+                <div class="detail-content">
 
-<div class="detail-row reverse">
+                    <span class="detail-number">STEP 01 — DISCOVER</span>
 
-<div class="detail-image reveal">
+                    <h3>First, We Understand Your Business</h3>
 
-<img
-src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1100&q=85"
-alt="Digital marketing analytics and strategic planning"
-loading="lazy"
->
+                    <p>
+                        Before suggesting a solution, we take time to
+                        understand what you do, who you want to reach
+                        and what you want to achieve online.
+                    </p>
 
-</div>
+                    <ul>
+                        <li>Understand your business and services</li>
+                        <li>Identify your target audience</li>
+                        <li>Discuss your goals and expectations</li>
+                        <li>Understand your current digital presence</li>
+                    </ul>
 
-<div class="detail-content reveal">
+                </div>
 
-<span class="step-label">STEP 02 — STRATEGIZE</span>
+            </div>
 
-<h3>
-Build a Strategy
-<span class="gold">With Direction.</span>
-</h3>
 
-<p>
-Once we understand your business, we identify
-suitable digital channels and develop an approach
-that supports your objectives.
-</p>
+            <!-- STRATEGIZE -->
 
-<ul class="detail-list">
-<li>Select relevant marketing channels</li>
-<li>Plan campaigns and content direction</li>
-<li>Identify suitable tools and platforms</li>
-<li>Define priorities and key performance indicators</li>
-</ul>
+            <div class="detail-row">
 
-</div>
+                <div class="detail-visual">
+                    <span>02</span>
+                </div>
 
-</div>
+                <div class="detail-content">
 
-<!-- EXECUTE -->
+                    <span class="detail-number">STEP 02 — STRATEGIZE</span>
 
-<div class="detail-row">
+                    <h3>Build a Clear Digital Direction</h3>
 
-<div class="detail-image reveal">
+                    <p>
+                        Once we understand your requirements, we
+                        identify suitable opportunities and develop
+                        a practical plan for the project.
+                    </p>
 
-<img
-src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=85"
-alt="Digital development and campaign execution workspace"
-loading="lazy"
->
+                    <ul>
+                        <li>Define project priorities</li>
+                        <li>Choose suitable digital channels</li>
+                        <li>Plan website structure or content direction</li>
+                        <li>Outline the next steps and deliverables</li>
+                    </ul>
 
-</div>
+                </div>
 
-<div class="detail-content reveal">
+            </div>
 
-<span class="step-label">STEP 03 — EXECUTE</span>
 
-<h3>
-Turn Ideas Into
-<span class="gold">Action.</span>
-</h3>
+            <!-- EXECUTE -->
 
-<p>
-With the strategy in place, we begin implementing
-the agreed marketing activities with attention
-to quality, consistency and business objectives.
-</p>
+            <div class="detail-row">
 
-<ul class="detail-list">
-<li>Set up advertising campaigns</li>
-<li>Create and organize marketing content</li>
-<li>Develop or improve website pages</li>
-<li>Implement agreed digital activities</li>
-</ul>
+                <div class="detail-visual">
+                    <span>03</span>
+                </div>
 
-</div>
+                <div class="detail-content">
 
-</div>
+                    <span class="detail-number">STEP 03 — EXECUTE</span>
 
-<!-- OPTIMIZE -->
+                    <h3>Turn the Strategy into Action</h3>
 
-<div class="detail-row reverse">
+                    <p>
+                        This is where the planned work takes shape.
+                        Depending on your requirements, this stage may
+                        include website design, content development
+                        and digital marketing activities.
+                    </p>
 
-<div class="detail-image reveal">
+                    <ul>
+                        <li>Create or improve website pages</li>
+                        <li>Develop content and creative assets</li>
+                        <li>Implement agreed digital marketing activities</li>
+                        <li>Review the work and share progress</li>
+                    </ul>
 
-<img
-src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1100&q=85"
-alt="Performance analytics and campaign optimization"
-loading="lazy"
->
+                </div>
 
-</div>
+            </div>
 
-<div class="detail-content reveal">
 
-<span class="step-label">STEP 04 — OPTIMIZE</span>
+            <!-- OPTIMIZE -->
 
-<h3>
-Measure, Learn
-<span class="gold">And Improve.</span>
-</h3>
+            <div class="detail-row">
 
-<p>
-Digital marketing is an ongoing process. We
-review performance, understand what is working
-and identify opportunities to improve.
-</p>
+                <div class="detail-visual">
+                    <span>04</span>
+                </div>
 
-<ul class="detail-list">
-<li>Monitor campaign performance</li>
-<li>Review relevant marketing data</li>
-<li>Identify areas for improvement</li>
-<li>Refine strategies based on insights</li>
-</ul>
+                <div class="detail-content">
 
-</div>
+                    <span class="detail-number">STEP 04 — OPTIMIZE</span>
 
-</div>
+                    <h3>Review, Learn and Improve</h3>
 
-</div>
+                    <p>
+                        Digital work is not always finished after
+                        launch. We review the available feedback and
+                        identify opportunities to make the experience
+                        and strategy better.
+                    </p>
 
-</section>
+                    <ul>
+                        <li>Review the completed work</li>
+                        <li>Check relevant performance information where available</li>
+                        <li>Identify areas that need improvement</li>
+                        <li>Refine the next steps based on findings</li>
+                    </ul>
 
-<!-- =========================
-     WHY OUR PROCESS
-========================= -->
+                </div>
 
-<section class="why">
+            </div>
 
-<div class="container why-grid">
+        </div>
 
-<div class="why-content reveal">
+    </section>
 
-<span class="eyebrow">
-THE DIGITAL DEPTH DIFFERENCE
-</span>
 
-<h2>
-A Process Built Around
-<span class="gold">Your Business.</span>
-</h2>
+    <!-- =========================
+         WHY OUR PROCESS
+    ========================= -->
 
-<p>
-No two businesses are exactly alike. Our approach
-focuses on personalized attention, clear communication
-and practical marketing decisions instead of
-one-size-fits-all solutions.
-</p>
+    <section class="section why-section">
 
-<div class="why-list">
+        <div class="container">
 
-<div class="why-item">
-<span>✦</span> Personalized Approach
-</div>
+            <div class="section-heading">
 
-<div class="why-item">
-<span>✦</span> Clear Communication
-</div>
+                <span>WHY THIS APPROACH</span>
 
-<div class="why-item">
-<span>✦</span> Strategic Planning
-</div>
+                <h2>Built Around Clarity and Collaboration</h2>
 
-<div class="why-item">
-<span>✦</span> Data-Based Decisions
-</div>
+                <p>
+                    A thoughtful process helps keep project goals,
+                    communication and priorities aligned.
+                </p>
 
-<div class="why-item">
-<span>✦</span> Focused Execution
-</div>
+            </div>
 
-<div class="why-item">
-<span>✦</span> Continuous Improvement
-</div>
 
-</div>
+            <div class="why-grid">
 
-</div>
+                <div class="why-card">
 
-<div class="why-visual reveal">
+                    <div class="why-icon">◎</div>
 
-<img
-src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1000&q=85"
-alt="Technology and digital development"
-loading="lazy"
->
+                    <h3>Clear Understanding</h3>
 
-<div class="visual-label">
+                    <p>
+                        We start with your business requirements
+                        rather than assuming every business needs
+                        the same digital solution.
+                    </p>
 
-<strong>Digital Depth</strong>
+                </div>
 
-<span>GO BEYOND DIGITAL</span>
 
-</div>
+                <div class="why-card">
 
-</div>
+                    <div class="why-icon">✧</div>
 
-</div>
+                    <h3>Purposeful Planning</h3>
 
-</section>
+                    <p>
+                        A defined direction helps make the work
+                        more organized and keeps priorities visible.
+                    </p>
 
-</main>
+                </div>
 
-<!-- =========================
-     CALL TO ACTION
-========================= -->
 
-<section class="cta">
+                <div class="why-card">
 
-<div class="container cta-inner">
+                    <div class="why-icon">↗</div>
 
-<div>
+                    <h3>Practical Execution</h3>
 
-<span class="eyebrow">
-READY TO GET STARTED?
-</span>
+                    <p>
+                        We focus on carrying out the agreed work
+                        with attention to design, content and usability.
+                    </p>
 
-<h2>
-Your Next Step Starts
-<span class="gold">Right Here.</span>
-</h2>
+                </div>
 
-<p>
-Let's understand your goals and explore
-the right digital strategy for your business.
-</p>
 
-</div>
+                <div class="why-card">
 
-<a href="contact.html" class="btn btn-gold">
-Let's Discuss Your Project ↗
-</a>
+                    <div class="why-icon">⌁</div>
 
-</div>
+                    <h3>Continuous Learning</h3>
 
-</section>
+                    <p>
+                        Feedback and relevant information can help
+                        guide future improvements.
+                    </p>
 
-<!-- =========================
-     FOOTER
-========================= -->
+                </div>
 
-<footer class="footer">
 
-<div class="container">
+                <div class="why-card">
 
-<div class="footer-grid">
+                    <div class="why-icon">◇</div>
 
-<div class="footer-about">
+                    <h3>Open Communication</h3>
 
-<a href="index.html" class="brand">
+                    <p>
+                        We aim to keep discussions, expectations
+                        and project updates straightforward.
+                    </p>
 
-<div class="brand-icon">D</div>
+                </div>
 
-<div>
-<div class="brand-name">Digital Depth</div>
-<span class="brand-tag">GROW BEYOND DIGITAL</span>
-</div>
 
-</a>
+                <div class="why-card">
 
-<p>
-Digital Depth helps businesses build a stronger
-online presence through strategy, creativity
-and digital technology.
-</p>
+                    <div class="why-icon">✦</div>
 
-<p>Founded by Arsalan Khan.</p>
+                    <h3>Flexible Thinking</h3>
 
-</div>
+                    <p>
+                        Every project is different, so the approach
+                        can be adapted to its needs and scope.
+                    </p>
 
-<div class="footer-links">
+                </div>
 
-<h4>EXPLORE</h4>
+            </div>
 
-<a href="index.html">Home</a>
-<a href="services.html">Services</a>
-<a href="about.html">About</a>
-<a href="process.html">Our Process</a>
-<a href="contact.html">Contact</a>
+        </div>
 
-</div>
+    </section>
 
-<div class="footer-links">
 
-<h4>SERVICES</h4>
+    <!-- =========================
+         WORKFLOW SECTION
+    ========================= -->
 
-<a href="services.html#meta-ads">Meta Ads</a>
-<a href="services.html#google-ads">Google Ads</a>
-<a href="services.html#social-media">Social Media Marketing</a>
-<a href="services.html#websites">Website Development</a>
-<a href="services.html#seo">SEO</a>
+    <section class="section workflow-section">
 
-</div>
+        <div class="container">
 
-</div>
+            <div class="workflow-box">
 
-<div class="copyright">
+                <span class="eyebrow">YOUR PROJECT JOURNEY</span>
 
-© <span id="year"></span> Digital Depth.
-Created by Arsalan Khan. All Rights Reserved.
+                <h2>
+                    One Clear Direction.
+                    <span>Four Focused Steps.</span>
+                </h2>
 
-</div>
+                <p>
+                    From the first conversation to reviewing the
+                    completed work, our goal is to make the project
+                    journey understandable, collaborative and
+                    focused on your business requirements.
+                </p>
 
-</div>
+            </div>
 
-</footer>
+        </div>
 
-<!-- =========================
-     JAVASCRIPT
-========================= -->
+    </section>
 
-<script>
 
-// MOBILE NAVIGATION
+    <!-- =========================
+         CALL TO ACTION
+    ========================= -->
 
-const menuButton = document.querySelector('.menu-toggle');
-const navLinks = document.querySelector('.nav-links');
+    <section class="process-cta">
 
-menuButton.addEventListener('click', () => {
+        <div class="container">
 
-  const isOpen = navLinks.classList.toggle('open');
+            <h2>
+                Ready to Start Your
+                <span>Digital Journey?</span>
+            </h2>
 
-  menuButton.textContent = isOpen ? '×' : '☰';
+            <p>
+                Tell us about your business, your goals and the
+                digital solution you have in mind. Let's take
+                the first step together.
+            </p>
 
-  menuButton.setAttribute(
-    'aria-expanded',
-    String(isOpen)
-  );
+            <a href="contact.html" class="btn">
+                Discuss Your Project ↗
+            </a>
 
-});
+        </div>
 
-navLinks.querySelectorAll('a').forEach(link => {
+    </section>
 
-  link.addEventListener('click', () => {
 
-    navLinks.classList.remove('open');
+    <!-- =========================
+         FOOTER
+    ========================= -->
 
-    menuButton.textContent = '☰';
+    <footer class="footer">
 
-    menuButton.setAttribute(
-      'aria-expanded',
-      'false'
-    );
+        <div class="container">
 
-  });
+            <div class="footer-grid">
 
-});
+                <div class="footer-brand">
 
-// AUTOMATIC COPYRIGHT YEAR
+                    <h3>DIGITAL DEPTH</h3>
 
-document.getElementById('year').textContent =
-  new Date().getFullYear();
+                    <p>
+                        Go Beyond Digital. Grow Your Business.
+                        Creative digital marketing and website solutions
+                        for businesses looking to build their online presence.
+                    </p>
 
-// SCROLL REVEAL ANIMATION
+                </div>
 
-if ('IntersectionObserver' in window) {
 
-  const observer = new IntersectionObserver(
-    entries => {
+                <div>
 
-      entries.forEach(entry => {
+                    <h4>Quick Links</h4>
 
-        if (entry.isIntersecting) {
+                    <div class="footer-links">
 
-          entry.target.classList.add('visible');
+                        <a href="index.html">Home</a>
 
-          observer.unobserve(entry.target);
+                        <a href="services.html">Services</a>
+
+                        <a href="about.html">About Us</a>
+
+                        <a href="process.html">Our Process</a>
+
+                        <a href="contact.html">Contact</a>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <h4>Contact Details</h4>
+
+                    <div class="footer-links">
+
+                        <a href="tel:+917016988220">
+                            +91 7016988220
+                        </a>
+
+                        <a href="mailto:arsalankhandarwin@gmail.com">
+                            arsalankhandarwin@gmail.com
+                        </a>
+
+                        <a href="https://wa.me/917016988220"
+                           target="_blank"
+                           rel="noopener">
+                            WhatsApp Us ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © <span id="currentYear"></span>
+                    Digital Depth. All Rights Reserved.
+                </p>
+
+                <p>
+                    Designed with purpose by Arsalan Khan.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        // MOBILE NAVIGATION
+
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        if (menuToggle && navLinks) {
+
+            menuToggle.addEventListener("click", function() {
+
+                navLinks.classList.toggle("active");
+
+                const isOpen = navLinks.classList.contains("active");
+
+                menuToggle.setAttribute("aria-expanded", isOpen);
+
+                menuToggle.innerHTML = isOpen ? "&times;" : "☰";
+
+            });
+
+            navLinks.querySelectorAll("a").forEach(function(link) {
+
+                link.addEventListener("click", function() {
+
+                    navLinks.classList.remove("active");
+
+                    menuToggle.setAttribute("aria-expanded", "false");
+
+                    menuToggle.innerHTML = "☰";
+
+                });
+
+            });
 
         }
 
-      });
 
-    },
-    { threshold: 0.12 }
-  );
+        // COPYRIGHT YEAR
 
-  document.querySelectorAll('.reveal').forEach(element => {
-    observer.observe(element);
-  });
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
 
-} else {
-
-  document.querySelectorAll('.reveal').forEach(element => {
-    element.classList.add('visible');
-  });
-
-}
-
-</script>
+    </script>
 
 </body>
 </html>
-
