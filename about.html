@@ -247,7 +247,7 @@
       overflow: hidden;
       border: 1px solid var(--border);
       box-shadow: var(--shadow);
-      aspect-ratio: 4 / 5; /* Adjusted slightly for the new image shape */
+      aspect-ratio: 4 / 5; 
       background: linear-gradient(160deg, #0f172a, #131c31);
     }
 
@@ -263,7 +263,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center top; /* Keeps your face in frame */
+      object-position: center 20%; /* Adjusted so your face is perfectly in the frame */
     }
 
     .founder-photo .photo-tag {
@@ -732,9 +732,11 @@
           <div class="founder-media-wrap reveal">
             <div class="founder-photo">
               
-              <!-- 👇 YOUR IMAGE IS LOADED HERE 👇 -->
-              <!-- Make sure your file is named EXACTLY arsalan-khan.webp -->
-              <img src="image/arsalan-khan.webp" alt="Arsalan Khan" loading="eager" />
+              <!-- 👇 HERE IS YOUR DIRECT IMAGE URL 👇 -->
+              <img
+                src="https://arsalankhan6262.github.io/DigitalDepth/image/arsalan-khan.webp"
+                alt="Arsalan Khan, Founder of Digital Depth"
+                loading="eager" />
 
               <div class="photo-tag">
                 <div class="avatar-ring">AK</div>
