@@ -1,1642 +1,997 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Digital Depth</title>
+  <meta name="description" content="Digital Depth offers Meta Ads, Google Ads, Social Media Marketing, Lead Generation, Website Development, and SEO — all built around your business goals." />
 
-    <title>Our Services | Digital Depth</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-    <meta name="description" content="Explore Digital Depth services including website design, SEO, social media marketing, content creation, branding and digital marketing solutions.">
+  <script>document.documentElement.classList.add('js');</script>
 
-    <meta name="theme-color" content="#0A1020">
-
-    <!-- GOOGLE ANALYTICS -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLCLWMZMRZ"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-NLCLWMZMRZ');
-    </script>
-
-    <!-- GOOGLE FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <style>
-
-    /* =========================
-       GLOBAL SETTINGS
-    ========================= */
-
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-soft: #0b1120;
+      --surface: #0f172a;
+      --surface-2: #131c31;
+      --border: rgba(148, 163, 184, 0.14);
+      --text: #e6edf7;
+      --muted: #94a3b8;
+      --primary: #22d3ee;
+      --primary-2: #6366f1;
+      --gradient: linear-gradient(135deg, #22d3ee, #6366f1);
+      --radius: 16px;
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.55);
+      --container: 1160px;
     }
 
-    html {
-        scroll-behavior: smooth;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
     body {
-        font-family: 'Manrope', sans-serif;
-        background: #0A1020;
-        color: #FFFFFF;
-        line-height: 1.7;
-        overflow-x: hidden;
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
-    :root {
-        --navy: #0A1020;
-        --navy-light: #101827;
-        --gold: #D6B77A;
-        --gold-light: #F2D9A2;
-        --muted: #AAB4C5;
-        --white: #FFFFFF;
-        --blue: #2563EB;
-        --cyan: #06B6D4;
-    }
-
-    a {
-        text-decoration: none;
-    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
 
     .container {
-        width: 90%;
-        max-width: 1200px;
-        margin: auto;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
     }
 
-    .section {
-        padding: 95px 0;
-    }
+    section { padding: 96px 0; }
 
-    /* =========================
-       HEADER
-    ========================= */
-
+    /* ============ HEADER ============ */
     .site-header {
-        width: 100%;
-        background: rgba(10, 16, 32, 0.97);
-        border-bottom: 1px solid rgba(214, 183, 122, 0.2);
-        position: sticky;
-        top: 0;
-        z-index: 9999;
-        backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 11, 20, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
     }
 
-    .header-container {
-        width: 90%;
-        max-width: 1250px;
-        min-height: 78px;
-        margin: auto;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 20px;
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
     }
 
-    .brand-logo {
-        display: flex;
-        align-items: center;
-        flex-shrink: 0;
-        width: 220px;
-        max-width: 55%;
+    .logo { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.5px; }
+    .logo span {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
     }
 
-    .brand-logo img {
-        display: block;
-        width: 100%;
-        height: 65px;
-        object-fit: contain;
-        object-position: left center;
+    .nav-links { display: flex; align-items: center; gap: 30px; }
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.2s ease;
+      position: relative;
     }
-
-    .logo-fallback {
-        display: none;
-        color: #FFFFFF;
-        font-size: 23px;
-        font-weight: 800;
-        letter-spacing: 1px;
-        white-space: nowrap;
+    .nav-links a:hover { color: var(--text); }
+    .nav-links a.active { color: var(--primary); }
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 100%;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--gradient);
     }
-
-    .logo-fallback span {
-        color: var(--gold);
+    .nav-links .btn-nav {
+      background: var(--gradient);
+      color: #04121a;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 999px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-
-    .navigation {
-        display: flex;
-        align-items: center;
-        gap: 30px;
-    }
-
-    .navigation a {
-        color: #FFFFFF;
-        font-size: 14px;
-        font-weight: 700;
-        transition: 0.3s;
-    }
-
-    .navigation a:hover,
-    .navigation a.active {
-        color: var(--gold);
-    }
-
-    .navigation .header-btn {
-        border: 1px solid var(--gold);
-        border-radius: 30px;
-        padding: 12px 22px;
-        color: var(--gold-light);
-    }
-
-    .navigation .header-btn:hover {
-        background: var(--gold);
-        color: var(--navy);
+    .nav-links .btn-nav:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(34, 211, 238, 0.3);
     }
 
     .menu-toggle {
-        display: none;
-        border: 1px solid var(--gold);
-        background: transparent;
-        color: var(--gold);
-        font-size: 25px;
-        padding: 4px 12px;
-        border-radius: 6px;
-        cursor: pointer;
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-size: 1.15rem;
+      padding: 6px 12px;
+      cursor: pointer;
     }
 
-    /* =========================
-       HERO SECTION
-    ========================= */
-
-    .services-hero {
-        position: relative;
-        isolation: isolate;
-        min-height: 430px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-        overflow: hidden;
-        background: linear-gradient(135deg, #14294B, #0A1020);
-    }
-
-    .hero-video {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        z-index: 0;
-        pointer-events: none;
-    }
-
-    .services-hero::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        background: rgba(5, 12, 27, 0.84);
-        z-index: 1;
-        pointer-events: none;
-    }
-
-    .hero-content {
-        position: relative;
-        z-index: 2;
-        width: 90%;
-        max-width: 900px;
-        padding: 80px 0;
-    }
-
-    .hero-label {
-        color: var(--gold);
-        font-size: 13px;
-        font-weight: 800;
-        letter-spacing: 3px;
-        text-transform: uppercase;
-    }
-
-    .services-hero h1 {
-        font-size: clamp(38px, 6vw, 62px);
-        line-height: 1.2;
-        margin: 18px 0;
-    }
-
-    .services-hero h1 span {
-        color: var(--gold);
-    }
-
-    .services-hero p {
-        color: #D0D7E4;
-        font-size: 16px;
-        max-width: 700px;
-        margin: auto;
-    }
-
-    .hero-buttons {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 15px;
-        margin-top: 30px;
-    }
-
+    /* ============ BUTTONS ============ */
     .btn {
-        display: inline-block;
-        padding: 14px 26px;
-        border-radius: 35px;
-        background: var(--gold);
-        color: var(--navy);
-        font-size: 14px;
-        font-weight: 800;
-        transition: 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 14px 26px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--gradient);
+      color: #04121a;
+      box-shadow: 0 10px 30px rgba(34, 211, 238, 0.22);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px rgba(34, 211, 238, 0.32);
+    }
+    .btn-ghost {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: rgba(15, 23, 42, 0.5);
+    }
+    .btn-ghost:hover {
+      border-color: rgba(34, 211, 238, 0.5);
+      transform: translateY(-2px);
+    }
+    .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+    /* ============ PAGE HERO ============ */
+    .page-hero {
+      padding: 88px 0 64px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-soft);
+    }
+    .page-hero::before {
+      content: "";
+      position: absolute;
+      width: 460px; height: 460px;
+      border-radius: 50%;
+      background: #0e7490;
+      filter: blur(120px);
+      opacity: 0.28;
+      top: -180px; right: -100px;
+      pointer-events: none;
+    }
+    .page-hero::after {
+      content: "";
+      position: absolute;
+      width: 380px; height: 380px;
+      border-radius: 50%;
+      background: #4338ca;
+      filter: blur(120px);
+      opacity: 0.2;
+      bottom: -180px; left: -120px;
+      pointer-events: none;
+    }
+    .page-hero .container { position: relative; z-index: 1; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 15px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.7);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .badge .dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--primary);
+      box-shadow: 0 0 0 4px rgba(34, 211, 238, 0.15);
     }
 
-    .btn:hover {
-        background: var(--gold-light);
-        transform: translateY(-3px);
+    .page-hero h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.14;
+      letter-spacing: -1.6px;
+      margin-bottom: 18px;
+      max-width: 22ch;
+    }
+    .page-hero h1 .grad {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .page-hero p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 60ch;
     }
 
-    .btn-outline {
-        display: inline-block;
-        padding: 13px 25px;
-        border-radius: 35px;
-        border: 1px solid var(--gold);
-        color: var(--gold-light);
-        font-size: 14px;
-        font-weight: 800;
-        transition: 0.3s;
+    /* ============ QUICK JUMP ============ */
+    .quick-jump {
+      padding: 32px 0;
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 72px;
+      z-index: 50;
+    }
+    .jump-inner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .jump-inner a {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.5);
+      transition: all 0.2s ease;
+    }
+    .jump-inner a:hover {
+      color: var(--text);
+      border-color: rgba(34, 211, 238, 0.5);
+      background: rgba(34, 211, 238, 0.08);
     }
 
-    .btn-outline:hover {
-        background: var(--gold);
-        color: var(--navy);
+    /* ============ SERVICE DETAIL SECTIONS ============ */
+    .service-detail { padding: 90px 0; }
+    .service-detail.alt { background: var(--bg-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+
+    .service-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .service-row.reverse .service-media { order: 2; }
+    .service-row.reverse .service-copy { order: 1; }
+
+    .service-media {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      aspect-ratio: 4 / 3.2;
+    }
+    .service-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .service-media:hover img { transform: scale(1.04); }
+    .service-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(160deg, rgba(34, 211, 238, 0.1), transparent 55%, rgba(99, 102, 241, 0.12));
+      pointer-events: none;
     }
 
-    /* =========================
-       INTRO SECTION
-    ========================= */
-
-    .intro-section {
-        background: var(--navy);
-        text-align: center;
+    .service-num {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2.4px;
+      color: var(--primary);
+      margin-bottom: 12px;
     }
 
-    .eyebrow {
-        color: var(--gold);
-        font-size: 13px;
-        font-weight: 800;
-        letter-spacing: 3px;
-        text-transform: uppercase;
+    .service-copy h2 {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.2;
+      margin-bottom: 16px;
     }
 
-    .intro-section h2 {
-        font-size: clamp(30px, 4vw, 43px);
-        line-height: 1.2;
-        margin: 18px 0;
+    .service-copy > p {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 24px;
+      max-width: 52ch;
     }
 
-    .intro-section h2 span {
-        color: var(--gold);
+    .service-features {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+    .service-features li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .service-features li::before {
+      content: "";
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      border-radius: 6px;
+      margin-top: 3px;
+      background: rgba(34, 211, 238, 0.15);
+      border: 1px solid rgba(34, 211, 238, 0.4);
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2322d3ee' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><polyline points='20 6 9 17 4 12'/></svg>");
+      background-size: 11px;
+      background-position: center;
+      background-repeat: no-repeat;
     }
 
-    .intro-section p {
-        color: var(--muted);
-        max-width: 780px;
-        margin: auto;
-        font-size: 15px;
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 30px;
+    }
+    .service-tags span {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(99, 102, 241, 0.1);
+      color: #a5b4fc;
+      border: 1px solid rgba(99, 102, 241, 0.25);
     }
 
-    /* =========================
-       SERVICES GRID
-    ========================= */
-
-    .services-section {
-        background: var(--navy-light);
+    /* ============ TRUST STRIP ============ */
+    .trust-strip {
+      padding: 56px 0;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+    .trust-strip h3 {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .trust-strip .trust-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 16px 40px;
+    }
+    .trust-strip .trust-items span {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      opacity: 0.75;
     }
 
-    .section-heading {
-        text-align: center;
-        max-width: 760px;
-        margin: 0 auto 55px;
+    /* ============ PROCESS TEASER ============ */
+    .process-teaser {
+      padding: 96px 0;
     }
-
-    .section-heading span {
-        color: var(--gold);
-        font-size: 13px;
-        font-weight: 800;
-        letter-spacing: 3px;
-    }
-
-    .section-heading h2 {
-        font-size: clamp(30px, 4vw, 43px);
-        line-height: 1.2;
-        margin: 15px 0;
-    }
-
-    .section-heading p {
-        color: var(--muted);
-        font-size: 15px;
-    }
-
-    .services-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 23px;
-    }
-
-    .service-card {
-        padding: 32px 27px;
-        background: var(--navy);
-        border: 1px solid rgba(214, 183, 122, 0.18);
-        border-radius: 17px;
-        transition: 0.3s;
-        display: flex;
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .service-card:hover {
-        border-color: var(--gold);
-        transform: translateY(-7px);
-        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
-    }
-
-    .service-icon {
-        width: 60px;
-        height: 60px;
-        display: grid;
-        place-items: center;
-        border-radius: 15px;
-        background: rgba(214, 183, 122, 0.12);
-        color: var(--gold);
-        font-size: 27px;
-        margin-bottom: 23px;
-    }
-
-    .service-card h3 {
-        font-size: 20px;
-        margin-bottom: 13px;
-    }
-
-    .service-card p {
-        color: var(--muted);
-        font-size: 13px;
-        margin-bottom: 20px;
-    }
-
-    .service-card ul {
-        list-style: none;
-        display: grid;
-        gap: 9px;
-        margin-bottom: 25px;
-    }
-
-    .service-card li {
-        color: #D7DFEB;
-        font-size: 12px;
-    }
-
-    .service-card li::before {
-        content: "✓";
-        color: var(--gold);
-        font-weight: 800;
-        margin-right: 9px;
-    }
-
-    .service-link {
-        margin-top: auto;
-        color: var(--gold-light);
-        font-size: 13px;
-        font-weight: 800;
-    }
-
-    .service-link:hover {
-        color: var(--white);
-    }
-
-    /* =========================
-       FEATURED SERVICE
-    ========================= */
-
-    .featured-section {
-        background: var(--navy);
-    }
-
-    .featured-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        align-items: center;
-        gap: 60px;
-    }
-
-    .featured-visual {
-        min-height: 390px;
-        border-radius: 20px;
-        border: 1px solid rgba(214, 183, 122, 0.25);
-        background:
-            radial-gradient(circle at 25% 25%, rgba(37, 99, 235, 0.4), transparent 45%),
-            linear-gradient(135deg, #172641, #101827);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 30px;
-    }
-
-    .visual-content {
-        text-align: center;
-    }
-
-    .visual-content strong {
-        display: block;
-        font-size: 85px;
-        color: var(--gold);
-        line-height: 1.2;
-    }
-
-    .visual-content span {
-        font-size: 13px;
-        letter-spacing: 4px;
-        color: #FFFFFF;
-    }
-
-    .featured-content h2 {
-        font-size: clamp(30px, 4vw, 43px);
-        line-height: 1.2;
-        margin: 17px 0;
-    }
-
-    .featured-content h2 span {
-        color: var(--gold);
-    }
-
-    .featured-content p {
-        color: var(--muted);
-        font-size: 14px;
-        margin-bottom: 18px;
-    }
-
-    .featured-content ul {
-        list-style: none;
-        display: grid;
-        gap: 11px;
-        margin: 22px 0 28px;
-    }
-
-    .featured-content li {
-        color: #D7DFEB;
-        font-size: 13px;
-    }
-
-    .featured-content li::before {
-        content: "✓";
-        color: var(--gold);
-        font-weight: 800;
-        margin-right: 10px;
-    }
-
-    /* =========================
-       WORKING PROCESS
-    ========================= */
-
-    .process-section {
-        background: var(--navy-light);
-    }
-
     .process-grid {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 20px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 48px;
+    }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .step:hover {
+      transform: translateY(-5px);
+      border-color: rgba(99, 102, 241, 0.45);
+    }
+    .step-num {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -1px;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 14px;
+      display: block;
+    }
+    .step h3 { font-size: 1.02rem; font-weight: 700; margin-bottom: 8px; }
+    .step p { font-size: 0.86rem; color: var(--muted); }
+
+    /* ============ SECTION HEADS ============ */
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 0;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: 14px;
+    }
+    .section-head h2 {
+      font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+    .section-head p {
+      color: var(--muted);
+      font-size: 1rem;
     }
 
-    .process-card {
-        padding: 27px 22px;
-        background: var(--navy);
-        border: 1px solid rgba(214, 183, 122, 0.16);
-        border-radius: 15px;
+    /* ============ CTA ============ */
+    .cta-section { padding: 100px 0; }
+
+    .cta-card {
+      position: relative;
+      background: linear-gradient(135deg, rgba(34, 211, 238, 0.1), rgba(99, 102, 241, 0.12));
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      border-radius: 24px;
+      padding: 68px 32px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .cta-card::before {
+      content: "";
+      position: absolute;
+      width: 360px; height: 360px;
+      border-radius: 50%;
+      background: #0e7490;
+      filter: blur(120px);
+      opacity: 0.3;
+      top: -140px; right: -80px;
+      pointer-events: none;
+    }
+    .cta-card h2 {
+      font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 14px;
+      position: relative;
+    }
+    .cta-card p {
+      color: var(--muted);
+      max-width: 52ch;
+      margin: 0 auto 34px;
+      position: relative;
+    }
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      justify-content: center;
+      position: relative;
     }
 
-    .process-number {
-        color: var(--gold);
-        font-size: 36px;
-        font-weight: 800;
-        margin-bottom: 15px;
+    .btn-wa {
+      background: #22c55e;
+      color: #04140a;
+      box-shadow: 0 10px 30px rgba(34, 197, 94, 0.25);
+    }
+    .btn-wa:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px rgba(34, 197, 94, 0.35);
     }
 
-    .process-card h3 {
-        font-size: 18px;
-        margin-bottom: 10px;
+    /* ============ FOOTER ============ */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 64px 0 32px;
+      background: var(--bg-soft);
     }
-
-    .process-card p {
-        color: var(--muted);
-        font-size: 13px;
-    }
-
-    /* =========================
-       BENEFITS SECTION
-    ========================= */
-
-    .benefits-section {
-        background: var(--navy);
-    }
-
-    .benefits-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 22px;
-    }
-
-    .benefit-card {
-        padding: 30px;
-        border: 1px solid rgba(214, 183, 122, 0.16);
-        border-radius: 15px;
-        background: var(--navy-light);
-        transition: 0.3s;
-    }
-
-    .benefit-card:hover {
-        border-color: var(--gold);
-        transform: translateY(-6px);
-    }
-
-    .benefit-card h3 {
-        color: var(--gold-light);
-        font-size: 18px;
-        margin-bottom: 12px;
-    }
-
-    .benefit-card p {
-        color: var(--muted);
-        font-size: 13px;
-    }
-
-    /* =========================
-       CTA SECTION
-    ========================= */
-
-    .services-cta {
-        padding: 85px 0;
-        text-align: center;
-        background: linear-gradient(120deg, #13294B, #101827);
-    }
-
-    .services-cta h2 {
-        font-size: clamp(30px, 4vw, 43px);
-        line-height: 1.2;
-        margin-bottom: 18px;
-    }
-
-    .services-cta h2 span {
-        color: var(--gold);
-    }
-
-    .services-cta p {
-        max-width: 680px;
-        margin: 0 auto 30px;
-        color: var(--muted);
-        font-size: 15px;
-    }
-
-    /* =========================
-       FOOTER
-    ========================= */
-
-    .footer {
-        background: #070D19;
-        padding: 65px 0 25px;
-        border-top: 1px solid rgba(214, 183, 122, 0.15);
-    }
-
     .footer-grid {
-        display: grid;
-        grid-template-columns: 1.5fr 1fr 1fr;
-        gap: 45px;
-        margin-bottom: 45px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1.1fr;
+      gap: 44px;
+      margin-bottom: 48px;
     }
-
-    .footer-brand h3 {
-        font-size: 24px;
-        color: var(--gold);
-        margin-bottom: 12px;
-    }
-
     .footer-brand p {
-        color: var(--muted);
-        max-width: 350px;
-        font-size: 14px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      max-width: 34ch;
+      margin-top: 14px;
     }
-
-    .footer h4 {
-        color: #FFFFFF;
-        margin-bottom: 18px;
+    .footer-col h4 {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 18px;
     }
-
-    .footer-links {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
+    .footer-col ul { display: grid; gap: 11px; }
+    .footer-col a {
+      font-size: 0.9rem;
+      color: var(--text);
+      opacity: 0.85;
+      transition: color 0.2s ease, opacity 0.2s ease;
     }
-
-    .footer-links a {
-        color: var(--muted);
-        font-size: 14px;
-        overflow-wrap: anywhere;
+    .footer-col a:hover { color: var(--primary); opacity: 1; }
+    .footer-contact li {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 11px;
     }
-
-    .footer-links a:hover {
-        color: var(--gold);
-    }
-
     .footer-bottom {
-        border-top: 1px solid rgba(255,255,255,0.1);
-        padding-top: 22px;
-        display: flex;
-        justify-content: space-between;
-        gap: 15px;
-        flex-wrap: wrap;
-        color: #8792A5;
-        font-size: 12px;
+      border-top: 1px solid var(--border);
+      padding-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--muted);
     }
 
-    /* =========================
-       RESPONSIVE DESIGN
-    ========================= */
-
-    @media (max-width: 1000px) {
-
-        .services-grid {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        .process-grid {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
-        .benefits-grid {
-            grid-template-columns: repeat(2, 1fr);
-        }
-
+    /* ============ REVEAL ============ */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
     }
-
-    @media (max-width: 768px) {
-
-        .header-container {
-            width: 92%;
-            min-height: 70px;
-        }
-
-        .brand-logo {
-            display: flex !important;
-            width: 165px;
-            max-width: 65%;
-        }
-
-        .brand-logo img {
-            height: 55px;
-        }
-
-        .menu-toggle {
-            display: block;
-        }
-
-        .navigation {
-            display: none;
-            position: absolute;
-            top: 100%;
-            left: 0;
-            width: 100%;
-            padding: 25px 5%;
-            background: #0A1020;
-            border-top: 1px solid rgba(214, 183, 122, 0.2);
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 22px;
-        }
-
-        .navigation.active {
-            display: flex;
-        }
-
-        .featured-grid {
-            grid-template-columns: 1fr;
-            gap: 35px;
-        }
-
-        .featured-visual {
-            min-height: 300px;
-        }
-
-        .footer-grid {
-            grid-template-columns: 1fr 1fr;
-        }
-
-    }
-
-    @media (max-width: 550px) {
-
-        .section {
-            padding: 65px 0;
-        }
-
-        .services-hero {
-            min-height: 370px;
-        }
-
-        .services-hero h1 {
-            font-size: 37px;
-        }
-
-        .services-grid,
-        .process-grid,
-        .benefits-grid {
-            grid-template-columns: 1fr;
-        }
-
-        .service-card {
-            padding: 28px;
-        }
-
-        .visual-content strong {
-            font-size: 65px;
-        }
-
-        .footer-grid {
-            grid-template-columns: 1fr;
-            gap: 30px;
-        }
-
-        .footer-bottom {
-            flex-direction: column;
-        }
-
-        .hero-buttons {
-            flex-direction: column;
-            align-items: center;
-        }
-
-    }
+    .js .reveal.visible { opacity: 1; transform: none; }
 
     @media (prefers-reduced-motion: reduce) {
-
-        html {
-            scroll-behavior: auto;
-        }
-
-        .hero-video {
-            display: none;
-        }
-
-        * {
-            transition-duration: 0.01ms !important;
-        }
-
+      html { scroll-behavior: auto; }
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      * { transition: none !important; }
     }
 
-    </style>
-</head>
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 1024px) {
+      .service-row { gap: 44px; }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+    }
 
+    @media (max-width: 860px) {
+      section { padding: 72px 0; }
+      .service-detail { padding: 64px 0; }
+
+      .service-row,
+      .service-row.reverse {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .service-row.reverse .service-media,
+      .service-row.reverse .service-copy { order: initial; }
+      .service-media { max-width: 560px; width: 100%; margin: 0 auto; aspect-ratio: 4 / 3; }
+
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+
+      .menu-toggle { display: block; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        background: #0b1120;
+        border-bottom: 1px solid var(--border);
+        padding: 24px;
+        box-shadow: 0 20px 40px rgba(2, 6, 23, 0.6);
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a.active::after { bottom: -4px; width: 36px; }
+
+      .quick-jump { top: 72px; padding: 20px 0; }
+      .jump-inner { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+      .jump-inner a { flex-shrink: 0; }
+    }
+
+    @media (max-width: 640px) {
+      .process-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .page-hero { padding: 60px 0 48px; }
+      .cta-card { padding: 52px 22px; }
+      .cta-actions .btn { width: 100%; justify-content: center; }
+      .service-detail { padding: 56px 0; }
+    }
+  </style>
+</head>
 <body>
 
-    <!-- =========================
-         HEADER
-    ========================= -->
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">Digital<span>Depth</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="process.html">Process</a></li>
+        <li><a href="contact.html" class="btn-nav">Let's Connect</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <header class="site-header">
+  <main>
 
-        <div class="header-container">
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="badge"><span class="dot"></span> Our Services</span>
+        <h1>Services Built Around <span class="grad">Real Business Goals.</span></h1>
+        <p>Every service is designed to move your business forward — whether you need more qualified leads, stronger brand presence, or a website that actually converts.</p>
+      </div>
+    </section>
 
-            <a href="index.html" class="brand-logo">
+    <!-- QUICK JUMP -->
+    <div class="quick-jump">
+      <div class="container">
+        <div class="jump-inner">
+          <a href="#meta-ads">Meta Ads</a>
+          <a href="#google-ads">Google Ads</a>
+          <a href="#social-media">Social Media</a>
+          <a href="#lead-gen">Lead Generation</a>
+          <a href="#web-dev">Website Development</a>
+          <a href="#seo">SEO</a>
+        </div>
+      </div>
+    </div>
 
-                <img
-                    src="./images/digital-depth-logo.png"
-                    alt="Digital Depth Logo"
-                    onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
-                >
-
-                <span class="logo-fallback">
-                    DIGITAL <span>DEPTH</span>
-                </span>
-
+    <!-- 01 META ADS -->
+    <section class="service-detail" id="meta-ads">
+      <div class="container">
+        <div class="service-row">
+          <div class="service-media reveal">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1000&q=80"
+                 alt="Meta Ads — Facebook and Instagram advertising" loading="lazy" />
+          </div>
+          <div class="service-copy reveal">
+            <span class="service-num">SERVICE 01</span>
+            <h2>Meta Ads</h2>
+            <p>Facebook and Instagram advertising built to reach the right audience at the right time — with the right message.</p>
+            <ul class="service-features">
+              <li>Audience research and targeting strategy</li>
+              <li>Creative direction for ads that stop the scroll</li>
+              <li>Full funnel setup — awareness to conversion</li>
+              <li>Ongoing A/B testing and performance optimization</li>
+            </ul>
+            <div class="service-tags">
+              <span>Facebook</span><span>Instagram</span><span>Retargeting</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">
+              Discuss Meta Ads
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-
-            <button class="menu-toggle"
-                    id="menuToggle"
-                    aria-label="Open navigation menu"
-                    aria-expanded="false">
-                ☰
-            </button>
-
-            <nav class="navigation" id="navLinks">
-
-                <a href="index.html">Home</a>
-
-                <a href="services.html" class="active">Services</a>
-
-                <a href="about.html">About</a>
-
-                <a href="process.html">Process</a>
-
-                <a href="contact.html" class="header-btn">
-                    Let's Talk ↗
-                </a>
-
-            </nav>
-
+          </div>
         </div>
-
-    </header>
-
-
-    <!-- =========================
-         HERO SECTION
-    ========================= -->
-
-    <section class="services-hero">
-
-        <video class="hero-video"
-               autoplay
-               muted
-               loop
-               playsinline
-               preload="metadata"
-               aria-hidden="true">
-
-            <source src="videos/digital-marketing-bg.mp4" type="video/mp4">
-
-        </video>
-
-        <div class="hero-content">
-
-            <span class="hero-label">WHAT WE OFFER</span>
-
-            <h1>
-                Digital Solutions.
-                <span>Real Possibilities.</span>
-            </h1>
-
-            <p>
-                Build your online presence with thoughtful website design,
-                digital marketing and creative solutions designed around
-                your business requirements.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#all-services" class="btn">
-                    Explore Services ↓
-                </a>
-
-                <a href="contact.html" class="btn-outline">
-                    Let's Discuss ↗
-                </a>
-
-            </div>
-
-        </div>
-
+      </div>
     </section>
 
-
-    <!-- =========================
-         INTRO SECTION
-    ========================= -->
-
-    <section class="section intro-section">
-
-        <div class="container">
-
-            <span class="eyebrow">OUR EXPERTISE</span>
-
-            <h2>
-                Everything Your Brand Needs
-                <span>to Go Digital.</span>
-            </h2>
-
-            <p>
-                Every business has different goals and challenges.
-                Digital Depth offers a range of digital services that
-                can help you establish a professional online presence,
-                communicate with your audience and develop your brand.
-            </p>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         ALL SERVICES
-    ========================= -->
-
-    <section class="section services-section" id="all-services">
-
-        <div class="container">
-
-            <div class="section-heading">
-
-                <span>OUR SERVICES</span>
-
-                <h2>Explore What We Can Do</h2>
-
-                <p>
-                    Choose the services that match your business needs.
-                    The exact scope can be discussed before starting a project.
-                </p>
-
+    <!-- 02 GOOGLE ADS -->
+    <section class="service-detail alt" id="google-ads">
+      <div class="container">
+        <div class="service-row reverse">
+          <div class="service-media reveal">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80"
+                 alt="Google Ads — search advertising and analytics" loading="lazy" />
+          </div>
+          <div class="service-copy reveal">
+            <span class="service-num">SERVICE 02</span>
+            <h2>Google Ads</h2>
+            <p>Search-based advertising focused on capturing high-intent customers who are actively looking for what you offer.</p>
+            <ul class="service-features">
+              <li>Keyword research and search intent mapping</li>
+              <li>Compelling ad copy built to convert</li>
+              <li>Landing page strategy alignment</li>
+              <li>Bid management and budget optimization</li>
+            </ul>
+            <div class="service-tags">
+              <span>Search</span><span>Display</span><span>High Intent</span>
             </div>
-
-
-            <div class="services-grid">
-
-
-                <!-- WEBSITE DESIGN -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">⌘</div>
-
-                    <h3>Website Design & Development</h3>
-
-                    <p>
-                        Build a professional and responsive website
-                        that introduces your business and makes it
-                        easier for visitors to connect with you.
-                    </p>
-
-                    <ul>
-                        <li>Business website design</li>
-                        <li>Responsive mobile layouts</li>
-                        <li>Landing page design</li>
-                        <li>Website content structure</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-                <!-- SEO -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">⌕</div>
-
-                    <h3>Search Engine Optimization</h3>
-
-                    <p>
-                        Improve your website's search readiness
-                        with useful content, clear structure and
-                        foundational SEO practices.
-                    </p>
-
-                    <ul>
-                        <li>Keyword research</li>
-                        <li>On-page SEO</li>
-                        <li>Meta title and description</li>
-                        <li>SEO-friendly content structure</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-                <!-- SOCIAL MEDIA -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">◎</div>
-
-                    <h3>Social Media Marketing</h3>
-
-                    <p>
-                        Develop a consistent social media presence
-                        with content planning and platform-focused
-                        communication.
-                    </p>
-
-                    <ul>
-                        <li>Social media strategy</li>
-                        <li>Content calendar planning</li>
-                        <li>Profile optimization</li>
-                        <li>Post and campaign ideas</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-                <!-- CONTENT CREATION -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">✧</div>
-
-                    <h3>Content Creation</h3>
-
-                    <p>
-                        Communicate your brand message through
-                        useful, engaging and relevant content
-                        for your target audience.
-                    </p>
-
-                    <ul>
-                        <li>Content ideas and planning</li>
-                        <li>Social media captions</li>
-                        <li>Short-form video scripts</li>
-                        <li>Creative content direction</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-                <!-- BRANDING -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">◇</div>
-
-                    <h3>Branding & Design</h3>
-
-                    <p>
-                        Create a consistent visual identity
-                        that helps your business communicate
-                        its personality and values.
-                    </p>
-
-                    <ul>
-                        <li>Brand identity direction</li>
-                        <li>Logo concepts</li>
-                        <li>Social media creatives</li>
-                        <li>Visual consistency</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-                <!-- DIGITAL STRATEGY -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">↗</div>
-
-                    <h3>Digital Marketing Strategy</h3>
-
-                    <p>
-                        Plan your digital activities around
-                        your audience, business objectives
-                        and available marketing channels.
-                    </p>
-
-                    <ul>
-                        <li>Digital presence review</li>
-                        <li>Audience research</li>
-                        <li>Marketing channel planning</li>
-                        <li>Campaign direction</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-                <!-- PAID ADS -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">▣</div>
-
-                    <h3>Paid Advertising Support</h3>
-
-                    <p>
-                        Plan advertising campaigns with
-                        clear objectives, audience considerations
-                        and relevant creative direction.
-                    </p>
-
-                    <ul>
-                        <li>Campaign planning</li>
-                        <li>Audience targeting ideas</li>
-                        <li>Ad creative direction</li>
-                        <li>Campaign review support</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-                <!-- EMAIL MARKETING -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">✉</div>
-
-                    <h3>Email Marketing</h3>
-
-                    <p>
-                        Use thoughtful email communication
-                        to share updates, useful information
-                        and relevant offers with subscribers.
-                    </p>
-
-                    <ul>
-                        <li>Email content planning</li>
-                        <li>Newsletter ideas</li>
-                        <li>Email campaign structure</li>
-                        <li>Call-to-action planning</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-                <!-- WEBSITE AUDIT -->
-
-                <div class="service-card">
-
-                    <div class="service-icon">⌁</div>
-
-                    <h3>Website & Digital Presence Review</h3>
-
-                    <p>
-                        Review your existing online presence
-                        and identify practical opportunities
-                        for improvement.
-                    </p>
-
-                    <ul>
-                        <li>Website usability review</li>
-                        <li>Mobile experience review</li>
-                        <li>Content and structure review</li>
-                        <li>Improvement suggestions</li>
-                    </ul>
-
-                    <a href="contact.html" class="service-link">
-                        Discuss This Service ↗
-                    </a>
-
-                </div>
-
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         FEATURED SERVICE
-    ========================= -->
-
-    <section class="section featured-section">
-
-        <div class="container">
-
-            <div class="featured-grid">
-
-                <div class="featured-visual">
-
-                    <div class="visual-content">
-                        <strong>360°</strong>
-                        <span>DIGITAL PRESENCE</span>
-                    </div>
-
-                </div>
-
-
-                <div class="featured-content">
-
-                    <span class="eyebrow">A STRONG DIGITAL FOUNDATION</span>
-
-                    <h2>
-                        Your Website Is More Than
-                        <span>Just a Page.</span>
-                    </h2>
-
-                    <p>
-                        A well-structured website can help people
-                        understand your business, explore your services
-                        and find a way to contact you.
-                    </p>
-
-                    <p>
-                        We focus on creating clear, responsive
-                        website experiences that support your
-                        business communication.
-                    </p>
-
-                    <ul>
-                        <li>Professional brand presentation</li>
-                        <li>Responsive layouts for different devices</li>
-                        <li>Clear service and contact information</li>
-                        <li>Thoughtful page structure and navigation</li>
-                    </ul>
-
-                    <a href="contact.html" class="btn">
-                        Build Your Website ↗
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         WORKING PROCESS
-    ========================= -->
-
-    <section class="section process-section">
-
-        <div class="container">
-
-            <div class="section-heading">
-
-                <span>HOW WE WORK</span>
-
-                <h2>A Simple and Clear Process</h2>
-
-                <p>
-                    We organize projects into four focused stages
-                    so that expectations and next steps remain clear.
-                </p>
-
-            </div>
-
-
-            <div class="process-grid">
-
-                <div class="process-card">
-
-                    <div class="process-number">01</div>
-
-                    <h3>Discover</h3>
-
-                    <p>
-                        Understand your business, audience,
-                        goals and project requirements.
-                    </p>
-
-                </div>
-
-
-                <div class="process-card">
-
-                    <div class="process-number">02</div>
-
-                    <h3>Strategize</h3>
-
-                    <p>
-                        Plan a suitable direction and
-                        identify the work needed.
-                    </p>
-
-                </div>
-
-
-                <div class="process-card">
-
-                    <div class="process-number">03</div>
-
-                    <h3>Execute</h3>
-
-                    <p>
-                        Carry out the agreed website design,
-                        content or marketing work.
-                    </p>
-
-                </div>
-
-
-                <div class="process-card">
-
-                    <div class="process-number">04</div>
-
-                    <h3>Optimize</h3>
-
-                    <p>
-                        Review feedback and identify
-                        opportunities for improvement.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         BENEFITS SECTION
-    ========================= -->
-
-    <section class="section benefits-section">
-
-        <div class="container">
-
-            <div class="section-heading">
-
-                <span>THE DIGITAL DEPTH APPROACH</span>
-
-                <h2>What You Can Expect</h2>
-
-                <p>
-                    A practical, collaborative approach to
-                    understanding your requirements and
-                    planning the work.
-                </p>
-
-            </div>
-
-
-            <div class="benefits-grid">
-
-                <div class="benefit-card">
-
-                    <h3>Business-Focused Solutions</h3>
-
-                    <p>
-                        We begin by understanding your business
-                        goals before discussing suitable services.
-                    </p>
-
-                </div>
-
-
-                <div class="benefit-card">
-
-                    <h3>Responsive Design Thinking</h3>
-
-                    <p>
-                        We value website experiences that are
-                        clear and usable across mobile, tablet
-                        and desktop screens.
-                    </p>
-
-                </div>
-
-
-                <div class="benefit-card">
-
-                    <h3>Clear Communication</h3>
-
-                    <p>
-                        We aim to keep project requirements,
-                        discussions and next steps understandable.
-                    </p>
-
-                </div>
-
-
-                <div class="benefit-card">
-
-                    <h3>Creative Ideas</h3>
-
-                    <p>
-                        We explore suitable creative directions
-                        for your brand and audience.
-                    </p>
-
-                </div>
-
-
-                <div class="benefit-card">
-
-                    <h3>Practical Planning</h3>
-
-                    <p>
-                        We discuss the project scope and
-                        priorities before work begins.
-                    </p>
-
-                </div>
-
-
-                <div class="benefit-card">
-
-                    <h3>Continuous Improvement</h3>
-
-                    <p>
-                        We consider feedback and relevant
-                        information when identifying improvements.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =========================
-         CALL TO ACTION
-    ========================= -->
-
-    <section class="services-cta">
-
-        <div class="container">
-
-            <h2>
-                Have a Project in Mind?
-                <span>Let's Make It Digital.</span>
-            </h2>
-
-            <p>
-                Whether you need a business website, a stronger
-                social media presence or help planning your
-                digital marketing, let's discuss your requirements.
-            </p>
-
-            <a href="contact.html" class="btn">
-                Get in Touch ↗
+            <a href="contact.html" class="btn btn-primary">
+              Discuss Google Ads
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-
-            <a href="https://wa.me/917016988220"
-               class="btn-outline"
-               target="_blank"
-               rel="noopener"
-               style="margin-left: 10px;">
-                WhatsApp Us ↗
-            </a>
-
+          </div>
         </div>
-
+      </div>
     </section>
 
-
-    <!-- =========================
-         FOOTER
-    ========================= -->
-
-    <footer class="footer">
-
-        <div class="container">
-
-            <div class="footer-grid">
-
-                <div class="footer-brand">
-
-                    <h3>DIGITAL DEPTH</h3>
-
-                    <p>
-                        Go Beyond Digital. Grow Your Business.
-                        Creative digital marketing and website solutions
-                        for businesses looking to build their online presence.
-                    </p>
-
-                </div>
-
-
-                <div>
-
-                    <h4>Quick Links</h4>
-
-                    <div class="footer-links">
-
-                        <a href="index.html">Home</a>
-
-                        <a href="services.html">Services</a>
-
-                        <a href="about.html">About Us</a>
-
-                        <a href="process.html">Our Process</a>
-
-                        <a href="contact.html">Contact</a>
-
-                    </div>
-
-                </div>
-
-
-                <div>
-
-                    <h4>Contact Details</h4>
-
-                    <div class="footer-links">
-
-                        <a href="tel:+917016988220">
-                            +91 7016988220
-                        </a>
-
-                        <a href="mailto:arsalankhandarwin@gmail.com">
-                            arsalankhandarwin@gmail.com
-                        </a>
-
-                        <a href="https://wa.me/917016988220"
-                           target="_blank"
-                           rel="noopener">
-                            WhatsApp Us ↗
-                        </a>
-
-                    </div>
-
-                </div>
-
+    <!-- 03 SOCIAL MEDIA MARKETING -->
+    <section class="service-detail" id="social-media">
+      <div class="container">
+        <div class="service-row">
+          <div class="service-media reveal">
+            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1000&q=80"
+                 alt="Social Media Marketing — content and engagement" loading="lazy" />
+          </div>
+          <div class="service-copy reveal">
+            <span class="service-num">SERVICE 03</span>
+            <h2>Social Media Marketing</h2>
+            <p>Build brand presence and community with consistent, purposeful content that reflects your business and speaks to your audience.</p>
+            <ul class="service-features">
+              <li>Content planning and monthly calendar</li>
+              <li>Visual direction and brand consistency</li>
+              <li>Caption writing and engagement strategy</li>
+              <li>Performance tracking across platforms</li>
+            </ul>
+            <div class="service-tags">
+              <span>Content</span><span>Community</span><span>Brand</span>
             </div>
+            <a href="contact.html" class="btn btn-primary">
+              Discuss Social Media
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-
-            <div class="footer-bottom">
-
-                <p>
-                    © <span id="currentYear"></span>
-                    Digital Depth. All Rights Reserved.
-                </p>
-
-                <p>
-                    Designed with purpose by Arsalan Khan.
-                </p>
-
+    <!-- 04 LEAD GENERATION -->
+    <section class="service-detail alt" id="lead-gen">
+      <div class="container">
+        <div class="service-row reverse">
+          <div class="service-media reveal">
+            <img src="https://images.unsplash.com/photo-1552581234-26160f608093?auto=format&fit=crop&w=1000&q=80"
+                 alt="Lead Generation — funnel and conversion strategy" loading="lazy" />
+          </div>
+          <div class="service-copy reveal">
+            <span class="service-num">SERVICE 04</span>
+            <h2>Lead Generation</h2>
+            <p>Targeted enquiry generation that turns attention into real business opportunities — not just clicks and impressions.</p>
+            <ul class="service-features">
+              <li>Lead magnet and offer strategy</li>
+              <li>Landing page and form optimization</li>
+              <li>Qualification and follow-up flows</li>
+              <li>Cost-per-lead monitoring and refinement</li>
+            </ul>
+            <div class="service-tags">
+              <span>Funnels</span><span>Enquiries</span><span>Conversion</span>
             </div>
+            <a href="contact.html" class="btn btn-primary">
+              Discuss Lead Gen
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- 05 WEBSITE DEVELOPMENT -->
+    <section class="service-detail" id="web-dev">
+      <div class="container">
+        <div class="service-row">
+          <div class="service-media reveal">
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=80"
+                 alt="Website Development — responsive design and development" loading="lazy" />
+          </div>
+          <div class="service-copy reveal">
+            <span class="service-num">SERVICE 05</span>
+            <h2>Website Development</h2>
+            <p>Responsive, conversion-focused websites that represent your brand professionally and turn visitors into customers.</p>
+            <ul class="service-features">
+              <li>Clean, modern design tailored to your brand</li>
+              <li>Mobile-first responsive development</li>
+              <li>Fast-loading pages with strong UX</li>
+              <li>Conversion-focused layout and CTAs</li>
+            </ul>
+            <div class="service-tags">
+              <span>Design</span><span>Responsive</span><span>Conversion</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">
+              Discuss Web Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 SEO -->
+    <section class="service-detail alt" id="seo">
+      <div class="container">
+        <div class="service-row reverse">
+          <div class="service-media reveal">
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1000&q=80"
+                 alt="SEO — organic traffic and search visibility" loading="lazy" />
+          </div>
+          <div class="service-copy reveal">
+            <span class="service-num">SERVICE 06</span>
+            <h2>Search Engine Optimization</h2>
+            <p>Grow organic traffic and visibility with SEO strategies built on real search intent — not shortcuts.</p>
+            <ul class="service-features">
+              <li>Technical SEO audit and fixes</li>
+              <li>Keyword strategy and content planning</li>
+              <li>On-page optimization and internal linking</li>
+              <li>Performance tracking and monthly reporting</li>
+            </ul>
+            <div class="service-tags">
+              <span>Technical</span><span>On-Page</span><span>Content</span>
+            </div>
+            <a href="contact.html" class="btn btn-primary">
+              Discuss SEO
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <div class="trust-strip">
+      <div class="container">
+        <h3>One Partner. Six Growth Channels.</h3>
+        <div class="trust-items">
+          <span>Meta Ads</span>
+          <span>Google Ads</span>
+          <span>Social Media</span>
+          <span>Lead Generation</span>
+          <span>Web Development</span>
+          <span>SEO</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROCESS TEASER -->
+    <section class="process-teaser">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How We Work</span>
+          <h2>A Clear, Four-Step Process</h2>
+          <p>Whichever service you choose, the workflow stays the same — simple, transparent, and outcome-focused.</p>
         </div>
 
-    </footer>
+        <div class="process-grid">
+          <article class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Discover</h3>
+            <p>Understand your business, audience, and goals before touching any channel.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-num">02</span>
+            <h3>Strategize</h3>
+            <p>A customized strategy is built around what matters most to your growth.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-num">03</span>
+            <h3>Execute</h3>
+            <p>Campaigns are launched and implementation begins with precision.</p>
+          </article>
+          <article class="step reveal">
+            <span class="step-num">04</span>
+            <h3>Optimize</h3>
+            <p>Performance is analyzed and refined continuously for better results.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card reveal">
+          <h2>Not Sure Which Service Fits?</h2>
+          <p>Tell me about your business and goals — I'll recommend the right approach and channel mix.</p>
 
-    <!-- =========================
-         JAVASCRIPT
-    ========================= -->
+          <div class="cta-actions">
+            <a class="btn btn-wa"
+               href="https://wa.me/917016988220?text=Hi%20Arsalan%2C%20I%20would%20like%20to%20discuss%20which%20service%20fits%20my%20business%20best."
+               target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0012.04 2zm0 18.15h-.01a8.2 8.2 0 01-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 012.41 5.83c0 4.54-3.69 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/>
+              </svg>
+              Chat on WhatsApp
+            </a>
+            <a href="contact.html" class="btn btn-primary">Go to Contact Page</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <script>
+  </main>
 
-        // MOBILE NAVIGATION
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Digital<span>Depth</span></a>
+          <p>Freelancer-led digital marketing helping businesses turn goals into measurable online growth.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul class="footer-contact">
+            <li>WhatsApp: +91 70169 88220</li>
+            <li>Available for new projects</li>
+            <li><a href="https://wa.me/917016988220" target="_blank" rel="noopener">Start a conversation →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Digital Depth · Arsalan Khan. All rights reserved.</span>
+        <span>Personalized strategies · Smarter marketing · Sustainable growth</span>
+      </div>
+    </div>
+  </footer>
 
-        const menuToggle = document.getElementById("menuToggle");
-        const navLinks = document.getElementById("navLinks");
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    if (toggle && navLinks) {
+      toggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', isOpen);
+        toggle.textContent = isOpen ? '✕' : '☰';
+      });
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.textContent = '☰';
+        });
+      });
+    }
 
-        if (menuToggle && navLinks) {
-
-            menuToggle.addEventListener("click", function() {
-
-                navLinks.classList.toggle("active");
-
-                const isOpen = navLinks.classList.contains("active");
-
-                menuToggle.setAttribute("aria-expanded", isOpen);
-
-                menuToggle.innerHTML = isOpen ? "&times;" : "☰";
-
-            });
-
-            navLinks.querySelectorAll("a").forEach(function(link) {
-
-                link.addEventListener("click", function() {
-
-                    navLinks.classList.remove("active");
-
-                    menuToggle.setAttribute("aria-expanded", "false");
-
-                    menuToggle.innerHTML = "☰";
-
-                });
-
-            });
-
-        }
-
-
-        // COPYRIGHT YEAR
-
-        document.getElementById("currentYear").textContent =
-            new Date().getFullYear();
-
-    </script>
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      revealEls.forEach(el => observer.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('visible'));
+    }
+  </script>
 
 </body>
 </html>
