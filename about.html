@@ -259,11 +259,12 @@
       pointer-events: none;
     }
 
+    /* ⚠️ THIS IS YOUR IMAGE SETTING */
     .founder-photo img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center top;
+      object-position: center top; /* Adjust if your face is cropped */
     }
 
     .founder-photo .photo-tag {
@@ -732,8 +733,11 @@
 
           <div class="founder-media-wrap reveal">
             <div class="founder-photo">
-             
-              
+              <!-- ⚠️ YOUR IMAGE IS LOADED HERE -->
+              <img
+                src="image/arsalan-khan.webp"
+                alt="Arsalan Khan, Founder of Digital Depth"
+                loading="eager" />
               <div class="photo-tag">
                 <div class="avatar-ring">AK</div>
                 <div>
