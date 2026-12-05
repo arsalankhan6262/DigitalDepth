@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Footer Component</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* CSS specifically for the footer */
+    .site-footer {
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      background: #0b1120; /* --bg-soft */
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+      padding: 64px 0 32px;
+      color: #e6edf7;
+      line-height: 1.6;
+    }
+
+    .site-footer * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    .site-footer .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1.1fr;
+      gap: 44px;
+      margin-bottom: 48px;
+    }
+
+    /* Logo Styling */
+    .logo { 
+      display: inline-flex; 
+      align-items: center; 
+      gap: 10px; 
+      font-size: 1.25rem; 
+      font-weight: 800; 
+      letter-spacing: -0.5px; 
+      text-decoration: none;
+      color: #e6edf7;
+    }
+    .logo span {
+      background: linear-gradient(135deg, #22d3ee, #6366f1);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .logo-img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .footer-brand p {
+      font-size: 0.88rem;
+      color: #94a3b8;
+      max-width: 34ch;
+      margin-top: 14px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin-bottom: 18px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: grid;
+      gap: 11px;
+    }
+
+    .footer-col a {
+      font-size: 0.9rem;
+      color: #e6edf7;
+      text-decoration: none;
+      opacity: 0.85;
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+
+    .footer-col a:hover {
+      color: #22d3ee;
+      opacity: 1;
+    }
+
+    .footer-contact li {
+      font-size: 0.9rem;
+      color: #94a3b8;
+      margin-bottom: 11px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+      padding-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: #94a3b8;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- FOOTER CONTENT -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <!-- YOUR NEW LOGO -->
+            <img src="image/logo.png" alt="Digital Depth Logo" class="logo-img" />
+            <span>Digital<span>Depth</span></span>
+          </a>
+          <p>Freelancer-led digital marketing helping businesses turn goals into measurable online growth.</p>
+        </div>
+
+        <!-- Explore Links -->
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="process.html">Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul class="footer-contact">
+            <li>WhatsApp: +91 70169 88220</li>
+            <li>Available for new projects</li>
+            <li style="margin-top: 15px;">
+              <a href="https://wa.me/917016988220" target="_blank" rel="noopener" style="color: #22d3ee; font-weight: 600;">
+                Start a conversation →
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <span>© 2025 Digital Depth · Arsalan Khan. All rights reserved.</span>
+        <span>Personalized strategies · Smarter marketing · Sustainable growth</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
