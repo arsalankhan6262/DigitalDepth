@@ -3,21 +3,513 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>About — Digital Depth</title>
-<meta name="description" content="Learn about Digital Depth — the agency and academy building brands and marketers with real campaigns." />
+<title>About Us — Digital Depth | Go Beyond Digital. Grow Your Business.</title>
+<meta name="description" content="Digital Depth is a digital marketing company and training platform founded by Arsalan Khan. We help businesses build a powerful online presence and train students in practical digital marketing." />
+<meta name="theme-color" content="#05030a" />
+<link rel="icon" type="image/png" href="logo.png" />
+<link rel="canonical" href="https://digitaldepth.com/about.html" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="About Digital Depth — Go Beyond Digital. Grow Your Business." />
+<meta property="og:description" content="Learn about Digital Depth, our mission, our vision and our founder Arsalan Khan — a digital marketer and web designer helping brands grow and students build real careers." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://github.com/arsalankhan6262/digitaldepth/blob/main/arsalan-khan.webp?raw=true" />
+
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="style.css" />
+
+<!-- SEO: structured data for founder -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Arsalan Khan",
+  "jobTitle": "Founder of Digital Depth — Digital Marketer & Web Designer",
+  "image": "https://github.com/arsalankhan6262/digitaldepth/blob/main/arsalan-khan.webp?raw=true",
+  "description": "Arsalan Khan is the founder of Digital Depth, a digital marketing company and training platform helping businesses grow online and students build careers in digital marketing.",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Digital Depth",
+    "slogan": "Go Beyond Digital. Grow Your Business."
+  }
+}
+</script>
+
+<style>
+/* ============================================================
+   DIGITAL DEPTH — ABOUT PAGE STYLES
+   Dark · Deep Purple · Electric Blue · Glass · Animated BG
+   ============================================================ */
+
+/* ---------- TOKENS ---------- */
+:root{
+  --bg:#05030a;
+  --bg-2:#0a0612;
+  --purple:#7c3aed;
+  --purple-2:#a855f7;
+  --blue:#3b82f6;
+  --cyan:#00d4ff;
+  --pink:#ec4899;
+  --green:#3ddc97;
+  --text:#f5f2ff;
+  --muted:#a09bb5;
+  --stroke:rgba(168,85,247,.16);
+  --stroke-2:rgba(168,85,247,.32);
+  --grad:linear-gradient(135deg,#7c3aed 0%,#3b82f6 55%,#00d4ff 100%);
+  --grad-2:linear-gradient(135deg,#a855f7,#06b6d4);
+  --grad-soft:linear-gradient(135deg,rgba(124,58,237,.20),rgba(0,212,255,.08));
+  --radius:22px;
+  --radius-sm:14px;
+  --shadow:0 30px 70px -30px rgba(0,0,0,.9);
+  --container:1200px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --font-head:'Space Grotesk',sans-serif;
+  --font-body:'Inter',sans-serif;
+}
+
+/* ---------- RESET ---------- */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--font-body);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  font-size:16px;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  position:relative;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+::selection{background:rgba(124,58,237,.5);color:#fff}
+
+/* ============================================================
+   ANIMATED BACKGROUND
+   ============================================================ */
+.bg-base{
+  position:fixed;inset:0;z-index:-5;pointer-events:none;
+  background:
+    radial-gradient(900px 700px at 15% -8%, rgba(124,58,237,.28), transparent 62%),
+    radial-gradient(800px 600px at 88% 8%, rgba(0,212,255,.16), transparent 62%),
+    radial-gradient(1000px 800px at 50% 118%, rgba(59,130,246,.20), transparent 60%);
+}
+#particles{position:fixed;inset:0;z-index:-4;pointer-events:none;opacity:.85}
+.bg-orbs{position:fixed;inset:0;z-index:-4;pointer-events:none;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);will-change:transform}
+.orb-1{width:520px;height:520px;top:-140px;left:-120px;background:radial-gradient(circle,rgba(124,58,237,.55),rgba(124,58,237,0) 70%);animation:orbFloat1 22s ease-in-out infinite}
+.orb-2{width:460px;height:460px;top:38%;right:-140px;background:radial-gradient(circle,rgba(0,212,255,.40),rgba(0,212,255,0) 70%);animation:orbFloat2 26s ease-in-out infinite}
+.orb-3{width:600px;height:600px;bottom:-180px;left:25%;background:radial-gradient(circle,rgba(168,85,247,.32),rgba(168,85,247,0) 70%);animation:orbFloat3 30s ease-in-out infinite}
+@keyframes orbFloat1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(80px,50px) scale(1.12)}}
+@keyframes orbFloat2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-70px,-40px) scale(1.10)}}
+@keyframes orbFloat3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,-60px) scale(1.08)}}
+.bg-grid{
+  position:fixed;inset:0;z-index:-3;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.028) 1px, transparent 1px);
+  background-size:70px 70px;
+  mask-image:radial-gradient(ellipse 100% 85% at 50% 0%, #000 25%, transparent 78%);
+  -webkit-mask-image:radial-gradient(ellipse 100% 85% at 50% 0%, #000 25%, transparent 78%);
+  animation:gridPulse 8s ease-in-out infinite;
+}
+@keyframes gridPulse{0%,100%{opacity:.55}50%{opacity:.9}}
+.bg-icons{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.bg-icon{position:absolute;opacity:.16;color:var(--purple-2);animation:floatUp linear infinite;will-change:transform}
+.bg-icon svg{width:100%;height:100%}
+.bg-icon.i-cyan{color:var(--cyan);opacity:.20}
+.bg-icon.i-pink{color:var(--pink);opacity:.14}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0deg)}100%{transform:translateY(-130vh) rotate(360deg)}}
+.bg-icon:nth-child(1){left:4%;bottom:-10%;width:52px;height:52px;animation-duration:38s;animation-delay:0s}
+.bg-icon:nth-child(2){left:14%;bottom:-20%;width:38px;height:38px;animation-duration:44s;animation-delay:-6s}
+.bg-icon:nth-child(3){left:26%;bottom:-15%;width:60px;height:60px;animation-duration:50s;animation-delay:-12s}
+.bg-icon:nth-child(4){left:38%;bottom:-10%;width:44px;height:44px;animation-duration:40s;animation-delay:-3s}
+.bg-icon:nth-child(5){left:52%;bottom:-18%;width:50px;height:50px;animation-duration:46s;animation-delay:-18s}
+.bg-icon:nth-child(6){left:64%;bottom:-12%;width:36px;height:36px;animation-duration:42s;animation-delay:-9s}
+.bg-icon:nth-child(7){left:74%;bottom:-20%;width:56px;height:56px;animation-duration:52s;animation-delay:-15s}
+.bg-icon:nth-child(8){left:84%;bottom:-14%;width:42px;height:42px;animation-duration:38s;animation-delay:-7s}
+.bg-icon:nth-child(9){left:92%;bottom:-16%;width:48px;height:48px;animation-duration:48s;animation-delay:-20s}
+.bg-icon:nth-child(10){left:97%;bottom:-10%;width:40px;height:40px;animation-duration:36s;animation-delay:-4s}
+
+/* ---------- TYPOGRAPHY ---------- */
+h1,h2,h3,h4,h5{font-family:var(--font-head);font-weight:700;line-height:1.12;letter-spacing:-.02em}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad-text-2{background:var(--grad-2);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- LAYOUT ---------- */
+.container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:24px;position:relative;z-index:1}
+.section{padding:clamp(60px,8vw,110px) 0;position:relative;z-index:1}
+.grid{display:grid;gap:24px}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.text-center{text-align:center}
+
+/* ---------- EYEBROW ---------- */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  color:#cfc4ff;padding:8px 16px;border-radius:99px;
+  background:var(--grad-soft);border:1px solid var(--stroke-2);
+  margin-bottom:20px;backdrop-filter:blur(10px);
+}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);display:inline-block;animation:pulseDot 2s ease-in-out infinite}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.4);opacity:.6}}
+.section-head{max-width:760px;margin-bottom:clamp(34px,5vw,56px)}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-title{font-size:clamp(1.8rem,4vw,3rem);margin-bottom:16px}
+.section-sub{color:var(--muted);font-size:clamp(.95rem,1.6vw,1.06rem)}
+
+/* ---------- BUTTONS ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 28px;border-radius:99px;font-weight:700;font-size:.92rem;
+  transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .4s var(--ease),border-color .4s var(--ease),color .4s var(--ease);
+  white-space:nowrap;border:1px solid transparent;position:relative;overflow:hidden;
+}
+.btn svg{width:17px;height:17px;transition:transform .4s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-primary{background:var(--grad);color:#04060f;box-shadow:0 16px 40px -14px rgba(124,58,237,.85)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 24px 52px -14px rgba(0,212,255,.75)}
+.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--stroke-2);color:var(--text);backdrop-filter:blur(10px)}
+.btn-ghost:hover{background:rgba(168,85,247,.12);transform:translateY(-3px);border-color:rgba(168,85,247,.6)}
+
+/* ---------- HEADER ---------- */
+.header{
+  position:sticky;top:0;z-index:100;
+  transition:background .4s var(--ease),border-color .4s var(--ease),box-shadow .4s var(--ease),backdrop-filter .4s;
+  border-bottom:1px solid transparent;
+}
+.header.scrolled{
+  background:rgba(6,4,14,.78);
+  backdrop-filter:blur(20px) saturate(160%);
+  -webkit-backdrop-filter:blur(20px) saturate(160%);
+  border-bottom-color:var(--stroke);
+  box-shadow:0 14px 40px -18px rgba(0,0,0,.9);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
+.logo{display:inline-flex;align-items:center;gap:12px;font-family:var(--font-head);font-weight:700;font-size:1.12rem;letter-spacing:-.02em;flex-shrink:0}
+.logo-img{height:46px;width:auto;max-width:64px;object-fit:contain;display:block;filter:drop-shadow(0 6px 16px rgba(124,58,237,.55));transition:transform .4s var(--ease),filter .4s var(--ease)}
+.logo:hover .logo-img{transform:scale(1.05);filter:drop-shadow(0 8px 22px rgba(0,212,255,.7))}
+.logo-mark{
+  width:44px;height:44px;border-radius:12px;background:var(--grad);
+  display:grid;place-items:center;color:#04060f;font-weight:800;font-size:.92rem;
+  box-shadow:0 10px 28px -8px rgba(124,58,237,.95);flex-shrink:0;
+}
+.logo-text small{display:block;font-family:var(--font-body);font-size:.6rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:-2px}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{position:relative;display:block;padding:9px 15px;border-radius:99px;font-size:.9rem;font-weight:600;color:#c3cce6;transition:color .3s var(--ease),background .3s var(--ease)}
+.nav-links a::after{content:"";position:absolute;left:15px;right:15px;bottom:5px;height:2px;border-radius:2px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover{color:#fff;background:rgba(168,85,247,.08)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-links a.active{color:#fff;background:rgba(168,85,247,.14)}
+.nav-links a.active::after{transform:scaleX(1)}
+.nav-actions{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.nav-actions .btn{padding:11px 20px;font-size:.85rem}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--stroke-2);background:rgba(255,255,255,.05);place-items:center;flex-direction:column;gap:5px;align-items:center;justify-content:center}
+.burger span{display:block;width:19px;height:2px;border-radius:2px;background:#fff;transition:transform .35s var(--ease),opacity .25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- PAGE HERO ---------- */
+.page-hero{padding:clamp(70px,10vw,130px) 0 clamp(40px,6vw,70px);text-align:center;position:relative}
+.page-hero h1{font-size:clamp(2.2rem,5.4vw,4rem);letter-spacing:-.04em;margin-bottom:18px;line-height:1.06}
+.page-hero p{color:var(--muted);max-width:680px;margin:0 auto;font-size:clamp(.98rem,1.7vw,1.1rem)}
+
+/* ---------- ABOUT INTRO (2-col) ---------- */
+.about-intro{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(34px,5vw,64px);align-items:center}
+.about-intro .section-title{margin-bottom:18px}
+.about-intro p{color:var(--muted);font-size:.98rem;margin-bottom:16px}
+.about-intro p:last-of-type{margin-bottom:26px}
+.about-quote{
+  border-left:3px solid transparent;border-image:var(--grad) 1;padding:4px 0 4px 20px;margin-top:8px;
+  font-style:italic;color:#d7dfff;font-size:.98rem;line-height:1.75;
+}
+.about-stats-card{padding:34px;border-radius:var(--radius);background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--stroke);backdrop-filter:blur(14px);box-shadow:var(--shadow)}
+.about-stats-card h3{font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#aab6d4;margin-bottom:22px}
+.stat-row{display:grid;gap:20px}
+.stat-item{display:flex;align-items:center;gap:16px;padding-bottom:18px;border-bottom:1px dashed rgba(255,255,255,.1)}
+.stat-item:last-child{border-bottom:none;padding-bottom:0}
+.stat-ico{width:46px;height:46px;border-radius:12px;flex-shrink:0;display:grid;place-items:center;background:var(--grad-soft);border:1px solid var(--stroke-2);color:var(--cyan)}
+.stat-ico svg{width:20px;height:20px}
+.stat-item strong{display:block;font-family:var(--font-head);font-size:1.45rem;letter-spacing:-.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.1}
+.stat-item span{display:block;font-size:.8rem;color:var(--muted);font-weight:600;margin-top:2px}
+
+/* ---------- MISSION / VISION ---------- */
+.mv-card{
+  position:relative;padding:clamp(28px,3.5vw,40px);border-radius:var(--radius);
+  background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
+  border:1px solid var(--stroke);backdrop-filter:blur(12px);overflow:hidden;
+  transition:transform .45s var(--ease),border-color .45s var(--ease),box-shadow .45s var(--ease);
+}
+.mv-card::before{
+  content:"";position:absolute;top:-80px;right:-80px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(124,58,237,.3),transparent 65%);pointer-events:none;
+}
+.mv-card:hover{transform:translateY(-6px);border-color:rgba(168,85,247,.5);box-shadow:0 28px 60px -26px rgba(124,58,237,.65)}
+.mv-ico{width:60px;height:60px;border-radius:16px;display:grid;place-items:center;margin-bottom:22px;background:var(--grad);color:#04060f;box-shadow:0 14px 34px -14px rgba(124,58,237,.95)}
+.mv-ico svg{width:28px;height:28px}
+.mv-card h3{font-size:1.35rem;margin-bottom:12px;position:relative;z-index:1}
+.mv-card p{color:var(--muted);font-size:.95rem;line-height:1.8;position:relative;z-index:1}
+
+/* ---------- FOUNDER ---------- */
+.founder-wrap{
+  display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,5vw,68px);align-items:center;
+  padding:clamp(30px,4vw,50px);border-radius:28px;
+  background:linear-gradient(150deg,rgba(124,58,237,.14),rgba(0,212,255,.05) 60%,rgba(255,255,255,.02));
+  border:1px solid var(--stroke-2);box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.founder-wrap::before{
+  content:"";position:absolute;width:460px;height:460px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,212,255,.16),transparent 65%);
+  bottom:-180px;left:-140px;pointer-events:none;
+}
+.founder-photo{
+  position:relative;z-index:1;
+  padding:8px;border-radius:24px;
+  background:linear-gradient(135deg,rgba(124,58,237,.8),rgba(0,212,255,.65));
+  box-shadow:0 30px 70px -30px rgba(124,58,237,.9);
+  max-width:440px;margin-inline:auto;width:100%;
+}
+.founder-photo-inner{
+  position:relative;border-radius:18px;overflow:hidden;background:#0d0817;
+  aspect-ratio:1/1.05;
+}
+.founder-photo-inner img{
+  width:100%;height:100%;object-fit:cover;object-position:center top;
+  display:block;transition:transform .8s var(--ease);
+}
+.founder-photo:hover .founder-photo-inner img{transform:scale(1.04)}
+.founder-fallback{
+  position:absolute;inset:0;display:none;place-items:center;
+  font-family:var(--font-head);font-size:4rem;font-weight:800;
+  background:var(--grad);color:#04060f;
+}
+.founder-badge{
+  position:absolute;bottom:22px;left:22px;right:22px;z-index:2;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:12px 18px;border-radius:14px;
+  background:rgba(6,4,14,.82);backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,.12);
+  font-size:.78rem;font-weight:700;color:#e3eaff;
+}
+.founder-badge svg{width:16px;height:16px;color:var(--cyan);flex-shrink:0}
+.founder-badge .fb-left{display:flex;align-items:center;gap:9px}
+
+.founder-info{position:relative;z-index:1}
+.founder-info h2{font-size:clamp(1.7rem,3.2vw,2.4rem);margin-bottom:6px}
+.founder-role{color:var(--cyan);font-weight:700;font-size:.92rem;letter-spacing:.02em;margin-bottom:20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.founder-role i{width:5px;height:5px;border-radius:50%;background:var(--purple-2);display:inline-block;opacity:.8}
+.founder-info p{color:var(--muted);font-size:.95rem;margin-bottom:14px;line-height:1.8}
+.founder-info p strong{color:#e3eaff;font-weight:600}
+.founder-highlights{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.founder-highlights span{
+  font-size:.74rem;font-weight:700;padding:6px 13px;border-radius:99px;
+  background:rgba(168,85,247,.1);border:1px solid rgba(168,85,247,.22);color:#c4b5fd;
+}
+.founder-cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* ---------- WHAT WE DO ---------- */
+.svc-card{
+  position:relative;padding:clamp(22px,3vw,30px);border-radius:var(--radius);
+  background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.015));
+  border:1px solid var(--stroke);backdrop-filter:blur(12px);
+  transition:transform .45s var(--ease),border-color .45s var(--ease),box-shadow .45s var(--ease);
+  overflow:hidden;
+}
+.svc-card::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%), rgba(124,58,237,.18), transparent 65%);
+  opacity:0;transition:opacity .45s var(--ease);pointer-events:none;
+}
+.svc-card:hover{transform:translateY(-7px);border-color:rgba(168,85,247,.5);box-shadow:0 30px 64px -26px rgba(124,58,237,.65)}
+.svc-card:hover::before{opacity:1}
+.svc-ico{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;background:var(--grad-soft);border:1px solid var(--stroke-2);color:var(--cyan);transition:transform .45s var(--ease),background .45s var(--ease),color .45s var(--ease)}
+.svc-ico svg{width:24px;height:24px}
+.svc-card:hover .svc-ico{transform:scale(1.08) rotate(-4deg);background:var(--grad);color:#04060f}
+.svc-card h3{font-size:1.06rem;margin-bottom:9px}
+.svc-card p{color:var(--muted);font-size:.87rem}
+
+/* Training highlight banner */
+.training-banner{
+  margin-top:24px;padding:clamp(28px,4vw,44px);border-radius:var(--radius);
+  background:linear-gradient(130deg,rgba(124,58,237,.28),rgba(0,212,255,.14));
+  border:1px solid var(--stroke-2);
+  display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;
+  position:relative;overflow:hidden;
+}
+.training-banner::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(0,212,255,.3),transparent 65%);pointer-events:none;
+}
+.training-banner-text{flex:1;min-width:260px;position:relative;z-index:1}
+.training-banner h3{font-size:clamp(1.2rem,2.2vw,1.55rem);margin-bottom:8px}
+.training-banner p{color:#cfd6ea;font-size:.93rem;max-width:560px}
+.training-banner .btn{position:relative;z-index:1}
+
+/* ---------- WHY CHOOSE ---------- */
+.why-card{
+  position:relative;padding:clamp(24px,3vw,32px);border-radius:var(--radius);
+  background:rgba(255,255,255,.03);border:1px solid var(--stroke);
+  transition:.4s var(--ease);overflow:hidden;
+}
+.why-card:hover{background:rgba(168,85,247,.07);border-color:rgba(168,85,247,.45);transform:translateY(-6px)}
+.why-num{
+  font-family:var(--font-head);font-weight:800;font-size:1.05rem;
+  width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--grad);color:#04060f;margin-bottom:16px;
+  box-shadow:0 10px 26px -12px rgba(124,58,237,.95);
+}
+.why-card h3{font-size:1.02rem;margin-bottom:8px}
+.why-card p{font-size:.87rem;color:var(--muted)}
+
+/* ---------- CTA BAND ---------- */
+.cta-band{
+  position:relative;overflow:hidden;border-radius:32px;
+  padding:clamp(44px,6vw,80px) clamp(24px,5vw,64px);text-align:center;
+  background:linear-gradient(130deg,#7c3aed 0%,#4a35c9 45%,#00a3c4 100%);
+  box-shadow:0 44px 100px -44px rgba(124,58,237,.95);
+}
+.cta-band::before{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;
+  mask-image:radial-gradient(ellipse at center,#000,transparent 72%);
+}
+.cta-band > *{position:relative;z-index:1}
+.cta-band h2{font-size:clamp(1.7rem,4vw,2.9rem);margin-bottom:14px;color:#fff}
+.cta-band p{color:rgba(255,255,255,.88);max-width:620px;margin:0 auto 30px;font-size:clamp(.94rem,1.6vw,1.05rem)}
+.cta-band .btn-primary{background:#05030a;color:#fff;box-shadow:0 20px 46px -16px rgba(0,0,0,.9)}
+.cta-band .btn-primary:hover{background:#110a1c}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45);color:#fff}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* ---------- FOOTER ---------- */
+.footer{margin-top:clamp(60px,8vw,100px);border-top:1px solid var(--stroke);background:linear-gradient(180deg,rgba(255,255,255,.022),transparent);padding-top:clamp(48px,6vw,76px);position:relative;z-index:1}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.4fr;gap:clamp(28px,4vw,50px);padding-bottom:54px}
+.footer h5{font-family:var(--font-head);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#e3eaff;margin-bottom:18px;font-weight:700}
+.footer p{font-size:.88rem;color:var(--muted);max-width:320px}
+.footer-tagline{color:#c4b5fd !important;font-weight:600;font-size:.88rem;margin-top:14px !important}
+.footer-links{display:grid;gap:11px}
+.footer-links a{font-size:.88rem;color:var(--muted);transition:color .3s var(--ease),transform .3s var(--ease);display:inline-block}
+.footer-links a:hover{color:#fff;transform:translateX(4px)}
+.newsletter{display:flex;gap:9px;margin-top:16px;flex-wrap:wrap}
+.newsletter input{flex:1;min-width:170px;padding:13px 17px;border-radius:99px;background:rgba(255,255,255,.05);border:1px solid var(--stroke-2);color:var(--text);font-size:.86rem;outline:none;transition:.3s var(--ease);font-family:inherit}
+.newsletter input::placeholder{color:#6f7c99}
+.newsletter input:focus{border-color:rgba(168,85,247,.8);background:rgba(124,58,237,.08);box-shadow:0 0 0 4px rgba(124,58,237,.14)}
+.newsletter button{padding:13px 22px;border-radius:99px;background:var(--grad);color:#04060f;font-weight:800;font-size:.84rem;transition:.35s var(--ease)}
+.newsletter button:hover{transform:translateY(-2px);box-shadow:0 16px 34px -14px rgba(124,58,237,.9)}
+.socials{display:flex;gap:10px;margin-top:22px}
+.socials a{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1px solid var(--stroke);color:#a9b6d4;transition:.35s var(--ease)}
+.socials a:hover{background:var(--grad);color:#04060f;transform:translateY(-3px);border-color:transparent}
+.socials svg{width:17px;height:17px}
+.footer-contact{display:grid;gap:10px;margin-top:16px}
+.footer-contact a{display:flex;align-items:center;gap:10px;font-size:.86rem;color:var(--muted);transition:color .3s}
+.footer-contact a:hover{color:#fff}
+.footer-contact svg{width:15px;height:15px;color:var(--cyan);flex-shrink:0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding:22px 0 30px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8rem;color:#6f7c99}
+.footer-bottom nav{display:flex;gap:20px;flex-wrap:wrap}
+.footer-bottom a:hover{color:#cfd9f2}
+
+/* ---------- REVEAL ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-intro{grid-template-columns:1fr;gap:36px}
+  .about-stats-card{max-width:520px}
+  .founder-wrap{grid-template-columns:1fr;gap:44px}
+  .founder-photo{max-width:380px}
+}
+@media (max-width:900px){
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:4px;
+    padding:16px 24px 26px;background:rgba(7,4,15,.98);
+    backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);
+    border-bottom:1px solid var(--stroke);box-shadow:0 30px 60px -24px rgba(0,0,0,.95);
+    opacity:0;visibility:hidden;transform:translateY(-14px);
+    transition:opacity .35s var(--ease),transform .35s var(--ease),visibility .35s;
+  }
+  .nav-links.open{opacity:1;visibility:visible;transform:translateY(0)}
+  .nav-links a{padding:13px 16px;border-radius:12px;font-size:.95rem}
+  .nav-links a::after{display:none}
+  .nav-actions .btn-ghost{display:none}
+}
+@media (max-width:640px){
+  .nav{height:72px}
+  .logo{font-size:1rem}
+  .logo-img{height:38px;max-width:52px}
+  .logo-mark{width:38px;height:38px;font-size:.82rem}
+  .logo-text small{font-size:.55rem}
+  .nav-actions .btn{padding:10px 16px;font-size:.78rem}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center;justify-content:center}
+  .cta-band .btn{width:100%}
+  .cta-actions .btn{width:100%}
+  .founder-cta .btn{width:100%}
+  .training-banner{flex-direction:column;align-items:flex-start}
+  .training-banner .btn{width:100%}
+  .about-stats-card{padding:26px}
+  .founder-wrap{padding:22px}
+  .founder-badge{left:14px;right:14px;bottom:14px;padding:10px 14px;font-size:.72rem}
+}
+@media (max-width:400px){
+  .container{padding-inline:16px}
+}
+
+/* ---------- REDUCED MOTION ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .reveal{opacity:1;transform:none}
+  #particles,.bg-orbs,.bg-icons{display:none}
+}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:6px}
+</style>
 </head>
+
 <body>
 
+<!-- ═══════════════ ANIMATED BACKGROUND ═══════════════ -->
+<div class="bg-base"></div>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="bg-orbs" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+<div class="bg-grid" aria-hidden="true"></div>
+
+<div class="bg-icons" aria-hidden="true">
+  <div class="bg-icon i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+  <div class="bg-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+  <div class="bg-icon i-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-8v18L3 13v-2Z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div>
+  <div class="bg-icon i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+  <div class="bg-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 3 7.07 16.97 2.51-7.39 7.39-2.51L3 3Z"/></svg></div>
+  <div class="bg-icon i-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg></div>
+  <div class="bg-icon i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
+  <div class="bg-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
+  <div class="bg-icon i-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1.5"/><circle cx="20" cy="21" r="1.5"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg></div>
+  <div class="bg-icon i-cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div>
+</div>
+
+<!-- ═══════════════ HEADER ═══════════════ -->
 <header class="header" id="header">
   <div class="container nav">
-    <a href="index.html" class="logo"><span class="logo-mark">DD</span><span class="logo-text">Digital Depth<small>Agency &amp; Academy</small></span></a>
+    <a href="index.html" class="logo" aria-label="Digital Depth home">
+      <img src="logo.png" alt="Digital Depth Logo" class="logo-img"
+           onerror="this.outerHTML='&lt;span class=&quot;logo-mark&quot;&gt;DD&lt;/span&gt;'" />
+      <span class="logo-text">Digital Depth<small>Agency &amp; Academy</small></span>
+    </a>
     <nav class="nav-links" id="navLinks">
       <a href="index.html">Home</a>
-      <a href="about.html" class="active">About</a>
+      <a href="about.html" class="active" aria-current="page">About</a>
       <a href="services.html">Services</a>
       <a href="courses.html">Courses</a>
       <a href="results.html">Results</a>
@@ -26,111 +518,316 @@
     </nav>
     <div class="nav-actions">
       <a href="contact.html" class="btn btn-ghost">Free Audit</a>
-      <a href="contact.html" class="btn btn-primary">Book a Call</a>
-      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      <a href="contact.html" class="btn btn-primary">Book a Call
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </div>
 </header>
 
 <main>
+
+  <!-- ═══════════════ PAGE HERO ═══════════════ -->
   <section class="page-hero">
     <div class="container">
       <span class="eyebrow reveal"><i></i> About Digital Depth</span>
-      <h1 class="reveal">We grow brands. We build <span class="grad-text">marketers.</span></h1>
-      <p class="reveal">Founded in 2018, Digital Depth is a performance-driven digital marketing agency and academy. Everything we teach comes from campaigns we actually run.</p>
+      <h1 class="reveal">
+        Go Beyond Digital.<br>
+        <span class="grad-text">Grow Your Business.</span>
+      </h1>
+      <p class="reveal">We're a digital marketing company and a training platform — built to help businesses win online and help people build real careers in digital marketing.</p>
     </div>
   </section>
 
-  <section class="section" style="padding-top:0">
+  <!-- ═══════════════ ABOUT DIGITAL DEPTH ═══════════════ -->
+  <section class="section" style="padding-top:clamp(20px,3vw,40px)">
     <div class="container">
-      <div class="grid grid-2" style="align-items:center;gap:48px">
+      <div class="about-intro">
         <div class="reveal">
-          <span class="eyebrow"><i></i> Our story</span>
-          <h2 class="section-title">From one ad account to <span class="grad-text">250+ brands</span></h2>
-          <p class="section-sub" style="margin-bottom:16px">Digital Depth started as a two-person performance team running ads for local businesses. We kept seeing the same problem: agencies that charged premium rates but didn't understand the business behind the click.</p>
-          <p class="section-sub" style="margin-bottom:16px">So we built the opposite — a data-first agency where every campaign is accountable to revenue, not vanity metrics. Then we opened the Academy so marketers could learn from live campaigns instead of stale slide decks.</p>
-          <p class="section-sub">Today we run performance campaigns for D2C, SaaS and service brands across India, and train 3,500+ students through live cohort programs.</p>
+          <span class="eyebrow"><i></i> Who we are</span>
+          <h2 class="section-title">A digital partner that <span class="grad-text">actually delivers</span></h2>
+          <p><strong style="color:#e3eaff">Digital Depth</strong> is a digital marketing company and training platform built on one belief — real growth comes from strategy, execution, and honest measurement. We help businesses establish a powerful online presence, and we help students develop the practical digital marketing skills that employers and clients actually pay for.</p>
+          <p>From website design and SEO to paid ads and social media, every service we offer is designed around business outcomes — not vanity metrics. And because the best learning happens on live campaigns, we run an academy where students learn directly from the work we do every day.</p>
+          <p>Whether you're a brand looking to scale or a learner looking to build a career, Digital Depth gives you the strategy, the execution, and the depth to get there.</p>
+          <blockquote class="about-quote">"We don't just teach digital marketing. We practice it, prove it, and then teach it — in that order."</blockquote>
         </div>
-        <div class="card reveal" style="padding:34px">
-          <div class="grid" style="gap:22px">
-            <div><strong style="display:block;font-family:var(--font-head);font-size:2rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">2018</strong><span style="font-size:.86rem;color:var(--muted);font-weight:600">Founded as a performance agency</span></div>
-            <div><strong style="display:block;font-family:var(--font-head);font-size:2rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">250+</strong><span style="font-size:.86rem;color:var(--muted);font-weight:600">Brands scaled across 9 industries</span></div>
-            <div><strong style="display:block;font-family:var(--font-head);font-size:2rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">3,500+</strong><span style="font-size:.86rem;color:var(--muted);font-weight:600">Marketers trained through the Academy</span></div>
-            <div><strong style="display:block;font-family:var(--font-head);font-size:2rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">92%</strong><span style="font-size:.86rem;color:var(--muted);font-weight:600">Student placement rate in 2024</span></div>
+
+        <div class="about-stats-card reveal">
+          <h3>Digital Depth in numbers</h3>
+          <div class="stat-row">
+            <div class="stat-item">
+              <div class="stat-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+              </div>
+              <div>
+                <strong><span data-count="250">0</span>+</strong>
+                <span>Brands &amp; businesses grown</span>
+              </div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg>
+              </div>
+              <div>
+                <strong><span data-count="3500">0</span>+</strong>
+                <span>Students trained in digital marketing</span>
+              </div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-ico">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div>
+                <strong><span data-count="6">0</span>+</strong>
+                <span>Years of hands-on experience</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ═══════════════ MISSION & VISION ═══════════════ -->
   <section class="section">
     <div class="container">
       <div class="section-head center reveal">
-        <span class="eyebrow"><i></i> What we stand for</span>
-        <h2 class="section-title">Values that shape every <span class="grad-text">campaign</span></h2>
+        <span class="eyebrow"><i></i> Our purpose</span>
+        <h2 class="section-title">Mission &amp; <span class="grad-text">Vision</span></h2>
+        <p class="section-sub">Two commitments that shape everything we do — for our clients and for our students.</p>
       </div>
+
+      <div class="grid grid-2">
+        <!-- Mission -->
+        <div class="mv-card reveal">
+          <div class="mv-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Our Mission</h3>
+          <p>To empower businesses with effective digital strategies that drive real, measurable growth — and to help individuals build successful careers in digital marketing through practical, hands-on training.</p>
+        </div>
+
+        <!-- Vision -->
+        <div class="mv-card reveal">
+          <div class="mv-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Our Vision</h3>
+          <p>To become a trusted digital growth partner for businesses and a respected digital marketing learning platform for aspiring marketers — known for depth, honesty, and measurable results.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ MEET OUR FOUNDER ═══════════════ -->
+  <section class="section" id="founder">
+    <div class="container">
+      <div class="founder-wrap reveal">
+
+        <!-- Founder photo -->
+        <div class="founder-photo">
+          <div class="founder-photo-inner">
+            <img
+              src="https://github.com/arsalankhan6262/digitaldepth/blob/main/arsalan-khan.webp?raw=true"
+              alt="Arsalan Khan — Founder of Digital Depth, Digital Marketer and Web Designer"
+              loading="eager"
+              referrerpolicy="no-referrer"
+              onerror="this.style.display='none';document.getElementById('founderFallback').style.display='grid';"
+            />
+            <div class="founder-fallback" id="founderFallback">AK</div>
+          </div>
+          <div class="founder-badge">
+            <span class="fb-left">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              Founder &amp; Lead Strategist
+            </span>
+          </div>
+        </div>
+
+        <!-- Founder info -->
+        <div class="founder-info">
+          <span class="eyebrow"><i></i> Meet the founder</span>
+          <h2>Arsalan Khan</h2>
+          <div class="founder-role">
+            Founder of Digital Depth <i></i> Digital Marketer <i></i> Web Designer
+          </div>
+
+          <p>Hi, I'm <strong>Arsalan Khan</strong> — the founder of Digital Depth. I started this company with a simple frustration: too many businesses were paying for "digital marketing" and getting nothing but reports filled with vanity metrics. I wanted to build something different — a place where every campaign is accountable to real business growth.</p>
+          <p>Over the years, I've helped brands build websites that actually convert, run Google and Meta ad campaigns that pay for themselves, and turn scattered digital efforts into a clear, repeatable growth system. Website development, SEO, paid ads, branding, content — I've worked across the full stack of digital, and I bring that depth to every project we take on.</p>
+          <p>I'm also passionate about <strong>teaching</strong>. Digital Depth Academy exists because the best way to learn marketing is on live campaigns, not on old slides. I personally mentor students through real projects, real budgets, and real feedback — so they walk out with a portfolio, not just a certificate.</p>
+
+          <div class="founder-highlights">
+            <span>6+ Years Experience</span>
+            <span>250+ Projects Delivered</span>
+            <span>3,500+ Students Mentored</span>
+            <span>Google &amp; Meta Certified</span>
+          </div>
+
+          <div class="founder-cta">
+            <a href="contact.html" class="btn btn-primary">Work With Arsalan
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="courses.html" class="btn btn-ghost">Learn From Him</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ WHAT WE DO ═══════════════ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow"><i></i> What we do</span>
+        <h2 class="section-title">A complete digital <span class="grad-text">growth stack</span></h2>
+        <p class="section-sub">Everything a modern brand needs to build presence, attract customers and scale — under one roof.</p>
+      </div>
+
       <div class="grid grid-3">
-        <article class="card reveal"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div><h3>Depth over hype</h3><p>We'd rather run one channel brilliantly than five channels badly. Strategy first, tools second.</p></article>
-        <article class="card reveal"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>Proof over promises</h3><p>Every claim we make is backed by a dashboard you can log into. No black boxes, no spin.</p></article>
-        <article class="card reveal"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Teach as we grow</h3><p>Our Academy keeps us sharp. Teaching forces us to explain — and explaining exposes what doesn't work.</p></article>
-        <article class="card reveal"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Speed with care</h3><p>We move fast on tests, but we never scale a campaign we can't explain on one slide.</p></article>
-        <article class="card reveal"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg></div><h3>Client-first always</h3><p>We turn down work that isn't a fit. Long-term trust beats short-term revenue, every time.</p></article>
-        <article class="card reveal"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3 6.5 7 1-5 5 1.2 7L12 18l-6.2 3.5L7 14.5l-5-5 7-1L12 2Z"/></svg></div><h3>Real craft</h3><p>Copy, creative and code all matter. We sweat the details because the details compound.</p></article>
-      </div>
-    </div>
-  </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="section-head center reveal">
-        <span class="eyebrow"><i></i> Our journey</span>
-        <h2 class="section-title">Milestones along the <span class="grad-text">way</span></h2>
-      </div>
-      <div class="timeline reveal">
-        <div class="tl-item"><div class="tl-year">2018</div><div><h3>Digital Depth founded</h3><p>Started as a two-person performance marketing team running Google Ads for local businesses.</p></div></div>
-        <div class="tl-item"><div class="tl-year">2020</div><div><h3>First Academy cohort</h3><p>Opened our first live digital marketing cohort with 24 students — 80% placed within 90 days.</p></div></div>
-        <div class="tl-item"><div class="tl-year">2022</div><div><h3>₹5 Cr ad spend milestone</h3><p>Crossed ₹5 crore in managed ad spend with an average client ROAS of 4.2x.</p></div></div>
-        <div class="tl-item"><div class="tl-year">2024</div><div><h3>250 brands &amp; 3,500 students</h3><p>Scaled to 250+ brands served and 3,500+ students trained, with a dedicated placement cell.</p></div></div>
-        <div class="tl-item"><div class="tl-year">2025</div><div><h3>Going deeper</h3><p>Launched advanced performance bootcamps and expanded into full-funnel creative &amp; CRO services.</p></div></div>
-      </div>
-    </div>
-  </section>
+        <article class="svc-card reveal">
+          <div class="svc-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M8 21h8M12 18v3"/></svg>
+          </div>
+          <h3>Website Design &amp; Development</h3>
+          <p>Fast, modern, conversion-focused websites — built to look premium and turn visitors into customers.</p>
+        </article>
 
-  <section class="section">
-    <div class="container">
-      <div class="section-head center reveal">
-        <span class="eyebrow"><i></i> The team</span>
-        <h2 class="section-title">Practitioners, not <span class="grad-text">preachers</span></h2>
-        <p class="section-sub">Every mentor and strategist on the team runs live campaigns today.</p>
-      </div>
-      <div class="grid grid-4">
-        <div class="card member reveal"><div class="ava">AS</div><h3>Arjun S.</h3><span>Founder &amp; Performance Lead</span><p>9 years in paid media. Managed ₹12 Cr+ in ad spend across D2C &amp; SaaS.</p></div>
-        <div class="card member reveal"><div class="ava">NK</div><h3>Neha K.</h3><span>Head of SEO &amp; Content</span><p>Grew 60+ sites to page-one rankings. Obsessed with topical authority.</p></div>
-        <div class="card member reveal"><div class="ava">RV</div><h3>Rohit V.</h3><span>Creative Director</span><p>Designs ad creatives that stop the scroll. 500+ winning creatives shipped.</p></div>
-        <div class="card member reveal"><div class="ava">SM</div><h3>Sara M.</h3><span>Academy Lead</span><p>Built our placement cell. 92% student placement rate in 2024.</p></div>
-      </div>
-    </div>
-  </section>
+        <article class="svc-card reveal">
+          <div class="svc-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>Full-funnel strategy and execution — the right channel, budget and message at every stage of the journey.</p>
+        </article>
 
-  <section class="section" style="padding-top:0">
-    <div class="container">
-      <div class="cta-band reveal">
-        <h2>Let's build something deep.</h2>
-        <p>Whether you're scaling a brand or starting your marketing career, we'd love to talk.</p>
-        <a href="contact.html" class="btn btn-primary">Get in Touch
+        <article class="svc-card reveal">
+          <div class="svc-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </div>
+          <h3>SEO</h3>
+          <p>Technical SEO, content strategy and authority building that compounds organic traffic over time.</p>
+        </article>
+
+        <article class="svc-card reveal">
+          <div class="svc-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a3 3 0 1 0-6 0v8a3 3 0 1 1-6 0"/><circle cx="6" cy="8" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          </div>
+          <h3>Social Media Marketing</h3>
+          <p>Content systems, reels and community management that turn followers into loyal paying customers.</p>
+        </article>
+
+        <article class="svc-card reveal">
+          <div class="svc-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Google &amp; Meta Ads</h3>
+          <p>Profitable paid campaigns engineered for ROAS — with creative testing and transparent reporting.</p>
+        </article>
+
+        <article class="svc-card reveal">
+          <div class="svc-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4.5"/></svg>
+          </div>
+          <h3>Branding &amp; Content Creation</h3>
+          <p>Identity, ad creatives and content that make your brand impossible to ignore on any feed.</p>
+        </article>
+
+      </div>
+
+      <!-- Training highlight -->
+      <div class="training-banner reveal">
+        <div class="training-banner-text">
+          <h3>Digital Marketing Training</h3>
+          <p>Live cohort classes, real client projects, lifetime recordings and placement support — taught by the same team that runs our agency campaigns.</p>
+        </div>
+        <a href="courses.html" class="btn btn-primary">Explore Courses
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
     </div>
   </section>
+
+  <!-- ═══════════════ WHY CHOOSE US ═══════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow"><i></i> Why choose us</span>
+        <h2 class="section-title">What sets Digital Depth <span class="grad-text">apart</span></h2>
+        <p class="section-sub">We're not just another agency or another course. Here's what you actually get when you work with us.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="why-card reveal">
+          <div class="why-num">01</div>
+          <h3>Practical Strategies</h3>
+          <p>No fluff, no theory dumps. Every strategy is designed to be executed and measured — from day one.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-num">02</div>
+          <h3>Creative Thinking</h3>
+          <p>We treat creative as a growth lever — testing hooks, angles and formats that actually move the needle.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-num">03</div>
+          <h3>Modern Technology</h3>
+          <p>Fast websites, clean analytics and the right tools for the job — never tech for the sake of tech.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-num">04</div>
+          <h3>Business-Focused Solutions</h3>
+          <p>Every decision ties back to revenue, leads and real outcomes — not vanity metrics on a dashboard.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-num">05</div>
+          <h3>Practical Learning</h3>
+          <p>Students learn on live campaigns with real budgets — the closest thing to a job before you get the job.</p>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-num">06</div>
+          <h3>Transparent Communication</h3>
+          <p>Weekly updates, live dashboards and honest reporting. If something isn't working, we say so first.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CTA ═══════════════ -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band reveal">
+        <h2>Let's Build Something Powerful Together.</h2>
+        <p>Whether you're scaling a business or starting your marketing career — we'd love to be part of your next chapter.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-primary">Work With Us
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="courses.html" class="btn btn-ghost">Start Learning</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
+<!-- ═══════════════ FOOTER ═══════════════ -->
 <footer class="footer">
   <div class="container">
     <div class="footer-grid">
+
+      <!-- Brand -->
       <div>
-        <a href="index.html" class="logo"><span class="logo-mark">DD</span><span class="logo-text">Digital Depth<small>Agency &amp; Academy</small></span></a>
-        <p style="margin-top:18px">A performance-first digital marketing agency and academy. We grow brands with data — and teach marketers with real campaigns.</p>
+        <a href="index.html" class="logo">
+          <img src="logo.png" alt="Digital Depth Logo" class="logo-img"
+               onerror="this.outerHTML='&lt;span class=&quot;logo-mark&quot;&gt;DD&lt;/span&gt;'" />
+          <span class="logo-text">Digital Depth<small>Agency &amp; Academy</small></span>
+        </a>
+        <p style="margin-top:18px">A digital marketing company and training platform — helping brands grow online and helping people build real careers in digital marketing.</p>
+        <p class="footer-tagline">Go Beyond Digital. Grow Your Business.</p>
         <div class="socials">
           <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
           <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
@@ -138,14 +835,262 @@
           <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
         </div>
       </div>
-      <div><h5>Company</h5><div class="footer-links"><a href="about.html">About Us</a><a href="results.html">Results</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div></div>
-      <div><h5>Explore</h5><div class="footer-links"><a href="services.html">Services</a><a href="courses.html">Courses</a><a href="services.html">Free SEO Audit</a><a href="contact.html">Book a Call</a></div></div>
-      <div><h5>Stay in the loop</h5><p>Marketing breakdowns, case studies and course drops — once a week, no spam.</p><form class="newsletter"><input type="email" placeholder="you@email.com" required aria-label="Email" /><button type="submit">Subscribe</button></form></div>
+
+      <!-- Quick links -->
+      <div>
+        <h5>Quick Links</h5>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="results.html">Results</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h5>Services</h5>
+        <div class="footer-links">
+          <a href="services.html">Web Design &amp; Development</a>
+          <a href="services.html">Digital Marketing</a>
+          <a href="services.html">SEO</a>
+          <a href="services.html">Google &amp; Meta Ads</a>
+          <a href="courses.html">Digital Marketing Training</a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h5>Get in Touch</h5>
+        <p>Have a project or a question? We reply within one business day.</p>
+        <div class="footer-contact">
+          <a href="mailto:hello@digitaldepth.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
+            hello@digitaldepth.com
+          </a>
+          <a href="tel:+919876543210">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            +91 98765 43210
+          </a>
+          <a href="contact.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Bengaluru, India
+          </a>
+        </div>
+
+        <form class="newsletter" id="newsletterForm">
+          <input type="email" placeholder="you@email.com" required aria-label="Email" />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
     </div>
-    <div class="footer-bottom"><span>© <span id="year">2025</span> Digital Depth. All rights reserved.</span><nav><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></nav></div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2025</span> Digital Depth. All rights reserved.</span>
+      <nav>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<!-- ═══════════════ JAVASCRIPT ═══════════════ -->
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 1. PARTICLE BACKGROUND ---------- */
+  const canvas = document.getElementById('particles');
+  const ctx = canvas ? canvas.getContext('2d') : null;
+  let particles = [];
+  let animationId;
+
+  function resizeCanvas() {
+    if (!canvas) return;
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+
+  class Particle {
+    constructor() {
+      this.x = Math.random() * canvas.width;
+      this.y = Math.random() * canvas.height;
+      this.vx = (Math.random() - 0.5) * 0.35;
+      this.vy = (Math.random() - 0.5) * 0.35;
+      this.radius = Math.random() * 1.6 + 0.6;
+      const colors = [
+        'rgba(168, 85, 247, 0.7)',
+        'rgba(0, 212, 255, 0.65)',
+        'rgba(124, 58, 237, 0.7)'
+      ];
+      this.color = colors[Math.floor(Math.random() * colors.length)];
+    }
+    update() {
+      this.x += this.vx;
+      this.y += this.vy;
+      if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
+      if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
+    }
+    draw() {
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+      ctx.fillStyle = this.color;
+      ctx.fill();
+    }
+  }
+
+  function initParticles() {
+    if (!canvas) return;
+    particles = [];
+    const count = Math.min(90, Math.floor((window.innerWidth * window.innerHeight) / 18000));
+    for (let i = 0; i < count; i++) particles.push(new Particle());
+  }
+
+  function connectParticles() {
+    for (let i = 0; i < particles.length; i++) {
+      for (let j = i + 1; j < particles.length; j++) {
+        const dx = particles[i].x - particles[j].x;
+        const dy = particles[i].y - particles[j].y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < 130) {
+          const alpha = 0.16 * (1 - dist / 130);
+          ctx.beginPath();
+          ctx.moveTo(particles[i].x, particles[i].y);
+          ctx.lineTo(particles[j].x, particles[j].y);
+          ctx.strokeStyle = 'rgba(124, 58, 237, ' + alpha + ')';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+      }
+    }
+  }
+
+  function animateParticles() {
+    if (!canvas) return;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (const p of particles) { p.update(); p.draw(); }
+    connectParticles();
+    animationId = requestAnimationFrame(animateParticles);
+  }
+
+  if (canvas && ctx) {
+    resizeCanvas();
+    initParticles();
+    animateParticles();
+    window.addEventListener('resize', () => {
+      cancelAnimationFrame(animationId);
+      resizeCanvas();
+      initParticles();
+      animateParticles();
+    });
+  }
+
+  /* ---------- 2. MOBILE MENU ---------- */
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  if (burger && navLinks) {
+    burger.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.querySelectorAll('a').forEach(l => l.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        navLinks.classList.remove('open');
+        burger.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  /* ---------- 3. STICKY HEADER ---------- */
+  const header = document.getElementById('header');
+  if (header) {
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 12);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
+  /* ---------- 4. SCROLL REVEAL ---------- */
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries, obs) => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        en.target.classList.add('in');
+        obs.unobserve(en.target);
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    revealEls.forEach((el, i) => {
+      el.style.transitionDelay = (i % 3) * 80 + 'ms';
+      io.observe(el);
+    });
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+
+  /* ---------- 5. ANIMATED COUNTERS ---------- */
+  const counters = document.querySelectorAll('[data-count]');
+  function animateCount(el) {
+    const target = parseFloat(el.dataset.count);
+    const dur = 1700;
+    const start = performance.now();
+    function tick(now) {
+      const p = Math.min((now - start) / dur, 1);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased).toLocaleString('en-IN');
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+  if ('IntersectionObserver' in window && counters.length) {
+    const cio = new IntersectionObserver((entries, obs) => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        animateCount(en.target);
+        obs.unobserve(en.target);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(c => cio.observe(c));
+  } else {
+    counters.forEach(animateCount);
+  }
+
+  /* ---------- 6. SERVICE CARD SPOTLIGHT ---------- */
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.svc-card').forEach(card => {
+      card.addEventListener('pointermove', e => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    });
+  }
+
+  /* ---------- 7. NEWSLETTER ---------- */
+  const nf = document.getElementById('newsletterForm');
+  if (nf) {
+    nf.addEventListener('submit', e => {
+      e.preventDefault();
+      nf.reset();
+      alert('Thanks for subscribing to Digital Depth!');
+    });
+  }
+
+  /* ---------- 8. CURRENT YEAR ---------- */
+  const y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+
+})();
+</script>
+
 </body>
 </html>
