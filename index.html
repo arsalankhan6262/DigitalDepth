@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Digital Depth — Go Beyond Digital. Grow Your Business.</title>
+<meta name="description" content="Digital Depth is a premium digital marketing agency and training institute. Performance marketing, SEO, social, funnels, AI automation — plus world-class certification courses." />
+<meta name="theme-color" content="#04020a" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   DIGITAL DEPTH — Design System
+   ============================================================ */
+:root{
+  --black:        #04020a;
+  --ink:          #08040f;
+  --ink-2:        #0c0618;
+
+  --violet:       #8b5cf6;
+  --violet-deep:  #6d28d9;
+  --magenta:      #a855f7;
+  --blue:         #3b82f6;
+  --blue-electric:#2ea8ff;
+  --cyan:         #22d3ee;
+
+  --text:         #ece9f8;
+  --muted:        #a49fc2;
+  --muted-2:      #7d789c;
+
+  --glass:        rgba(255,255,255,.045);
+  --glass-2:      rgba(255,255,255,.025);
+  --stroke:       rgba(255,255,255,.09);
+  --stroke-hi:    rgba(255,255,255,.18);
+
+  --grad-main:    linear-gradient(100deg,#8b5cf6 0%,#3b82f6 48%,#22d3ee 100%);
+  --grad-soft:    linear-gradient(140deg,rgba(139,92,246,.22),rgba(34,211,238,.10));
+
+  --r-lg: 26px;
+  --r-md: 18px;
+  --r-sm: 12px;
+
+  --shadow-glow:  0 30px 80px -40px rgba(124,58,237,.9);
+  --ease: cubic-bezier(.22,.72,.28,1);
+}
+
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+
+html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+
+body{
+  font-family:'Space Grotesk', system-ui, -apple-system, sans-serif;
+  background:var(--black);
+  color:var(--text);
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+h1,h2,h3,h4,h5{
+  font-family:'Sora', sans-serif;
+  font-weight:700;
+  letter-spacing:-.03em;
+  line-height:1.08;
+}
+
+a{ color:inherit; text-decoration:none; }
+img,svg{ display:block; max-width:100%; }
+button{ font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+::selection{ background:rgba(139,92,246,.45); color:#fff; }
+
+/* ------------------------------------------------------------
+   Ambient background layers
+   ------------------------------------------------------------ */
+.bg{
+  position:fixed; inset:0; z-index:-3; overflow:hidden;
+  background:
+    radial-gradient(1200px 820px at 12% -12%, #1c0b3f 0%, transparent 62%),
+    radial-gradient(1000px 760px at 92% 4%,  #051a35 0%, transparent 58%),
+    radial-gradient(1100px 900px at 50% 118%,#20063c 0%, transparent 62%),
+    var(--black);
+}
+.orb{
+  position:absolute; border-radius:50%;
+  filter:blur(100px); opacity:.5;
+  animation:float 22s ease-in-out infinite;
+  will-change:transform;
+}
+.orb--a{ width:540px; height:540px; background:#7c3aed; top:-160px; left:-140px; }
+.orb--b{ width:480px; height:480px; background:#1d4ed8; top:14%; right:-160px; animation-delay:-7s; opacity:.42; }
+.orb--c{ width:620px; height:620px; background:#a21caf; bottom:-260px; left:26%; animation-delay:-14s; opacity:.3; }
+
+@keyframes float{
+  0%,100%{ transform:translate3d(0,0,0) scale(1); }
+  33%    { transform:translate3d(40px,-50px,0) scale(1.08); }
+  66%    { transform:translate3d(-35px,35px,0) scale(.95); }
+}
+
+/* grid overlay */
+.grid-lines{
+  position:fixed; inset:0; z-index:-2; pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size:68px 68px;
+  -webkit-mask-image:radial-gradient(ellipse 100% 65% at 50% 0%, #000 0%, transparent 78%);
+          mask-image:radial-gradient(ellipse 100% 65% at 50% 0%, #000 0%, transparent 78%);
+}
+
+/* grain */
+.grain{
+  position:fixed; inset:0; z-index:-1; pointer-events:none; opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* cursor glow */
+.cursor-glow{
+  position:fixed; top:0; left:0; width:620px; height:620px;
+  border-radius:50%; pointer-events:none; z-index:1;
+  background:radial-gradient(circle, rgba(124,58,237,.16) 0%, rgba(34,211,238,.06) 38%, transparent 64%);
+  transform:translate(-50%,-50%);
+  transition:opacity .4s ease;
+  opacity:0;
+}
+@media (pointer:fine){ .cursor-glow{ opacity:1; } }
+
+/* ------------------------------------------------------------
+   Layout helpers
+   ------------------------------------------------------------ */
+.container{ width:100%; max-width:1240px; margin-inline:auto; padding-inline:26px; }
+.section{ position:relative; padding:120px 0; }
+.section--tight{ padding:90px 0; }
+
+.eyebrow{
+  display:inline-flex; align-items:center; gap:10px;
+  padding:8px 16px; border-radius:999px;
+  font-size:.72rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase;
+  color:#d6cfff;
+  background:rgba(139,92,246,.10);
+  border:1px solid rgba(139,92,246,.30);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+}
+.eyebrow .dot{
+  width:6px; height:6px; border-radius:50%; background:var(--cyan);
+  box-shadow:0 0 12px var(--cyan);
+  animation:pulse 2.2s ease-in-out infinite;
+}
+@keyframes pulse{ 0%,100%{ opacity:1; transform:scale(1);} 50%{ opacity:.35; transform:scale(.7);} }
+
+.grad{
+  background:linear-gradient(100deg,#c4b5fd 0%,#60a5fa 34%,#22d3ee 62%,#a855f7 100%);
+  background-size:220% auto;
+  -webkit-background-clip:text; background-clip:text;
+  color:transparent;
+  animation:shine 9s linear infinite;
+}
+@keyframes shine{ to{ background-position:220% center; } }
+
+.section-head{ max-width:700px; margin-bottom:56px; }
+.section-head--center{ margin-inline:auto; text-align:center; }
+.section-head h2{
+  font-size:clamp(2rem, 4.2vw, 3.15rem);
+  margin:22px 0 18px;
+}
+.section-head p{ color:var(--muted); font-size:1.05rem; max-width:600px; }
+.section-head--center p{ margin-inline:auto; }
+
+/* ------------------------------------------------------------
+   Buttons
+   ------------------------------------------------------------ */
+.btn{
+  position:relative; display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  padding:15px 30px; border-radius:999px;
+  font-size:.94rem; font-weight:600; letter-spacing:.01em;
+  white-space:nowrap; overflow:hidden;
+  transition:transform .4s var(--ease), box-shadow .4s var(--ease), background .4s, border-color .4s;
+  border:1px solid transparent;
+}
+.btn svg{ transition:transform .4s var(--ease); }
+.btn:hover svg{ transform:translateX(4px); }
+
+.btn--primary{
+  background:var(--grad-main);
+  background-size:180% auto;
+  color:#fff;
+  box-shadow:0 14px 36px -14px rgba(124,58,237,.95), inset 0 0 0 1px rgba(255,255,255,.14);
+}
+.btn--primary::after{
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(100deg, transparent 20%, rgba(255,255,255,.42) 50%, transparent 80%);
+  transform:translateX(-130%);
+  transition:transform .8s var(--ease);
+}
+.btn--primary:hover::after{ transform:translateX(130%); }
+.btn--primary:hover{
+  transform:translateY(-3px);
+  box-shadow:0 24px 54px -16px rgba(59,130,246,.95), inset 0 0 0 1px rgba(255,255,255,.22);
+}
+
+.btn--ghost{
+  background:rgba(255,255,255,.045);
+  border-color:var(--stroke-hi);
+  color:#fff;
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.btn--ghost:hover{
+  transform:translateY(-3px);
+  background:rgba(255,255,255,.09);
+  border-color:rgba(139,92,246,.6);
+  box-shadow:0 18px 40px -22px rgba(139,92,246,.9);
+}
+
+.btn--sm{ padding:11px 22px; font-size:.85rem; }
+
+/* ------------------------------------------------------------
+   Header / Navigation
+   ------------------------------------------------------------ */
+header{
+  position:fixed; top:0; left:0; right:0; z-index:120;
+  transition:background .45s var(--ease), border-color .45s, backdrop-filter .45s, padding .45s;
+  border-bottom:1px solid transparent;
+}
+header.scrolled{
+  background:rgba(6,3,14,.72);
+  backdrop-filter:blur(22px) saturate(150%);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);
+  border-bottom-color:rgba(255,255,255,.08);
+}
+.nav-inner{
+  max-width:1240px; margin-inline:auto; padding:18px 26px;
+  display:flex; align-items:center; justify-content:space-between; gap:26px;
+}
+
+/* logo */
+.logo{ display:flex; align-items:center; gap:12px; flex-shrink:0; }
+.logo-mark{
+  position:relative; width:40px; height:40px; border-radius:12px;
+  background:var(--grad-main);
+  box-shadow:0 8px 26px -8px rgba(124,58,237,.95), inset 0 1px 0 rgba(255,255,255,.35);
+  display:grid; place-items:center;
+}
+.logo-mark::before{
+  content:''; position:absolute; inset:3px; border-radius:9px;
+  background:rgba(4,2,10,.86);
+}
+.logo-mark span{
+  position:relative; z-index:1;
+  font-family:'Sora',sans-serif; font-weight:800; font-size:.95rem;
+  background:var(--grad-main);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+  letter-spacing:-.04em;
+}
+.logo-text{ display:flex; flex-direction:column; line-height:1.1; }
+.logo-text b{
+  font-family:'Sora',sans-serif; font-weight:800; font-size:1.02rem;
+  letter-spacing:.10em;
+}
+.logo-text small{
+  font-size:.6rem; letter-spacing:.32em; text-transform:uppercase;
+  color:var(--muted-2); margin-top:3px;
+}
+
+/* links */
+.nav-links{ display:flex; align-items:center; gap:6px; }
+.nav-links a{
+  position:relative;
+  padding:10px 16px; border-radius:999px;
+  font-size:.9rem; font-weight:500; color:var(--muted);
+  transition:color .3s, background .3s;
+}
+.nav-links a::after{
+  content:''; position:absolute; left:50%; bottom:4px;
+  width:0; height:2px; border-radius:2px;
+  background:var(--grad-main);
+  transform:translateX(-50%);
+  transition:width .35s var(--ease);
+  box-shadow:0 0 10px rgba(139,92,246,.9);
+}
+.nav-links a:hover{ color:#fff; background:rgba(255,255,255,.05); }
+.nav-links a:hover::after{ width:22px; }
+
+.nav-actions{ display:flex; align-items:center; gap:12px; }
+
+/* burger */
+.burger{
+  display:none; width:44px; height:44px; border-radius:12px;
+  border:1px solid var(--stroke);
+  background:rgba(255,255,255,.045);
+  position:relative; z-index:130;
+}
+.burger i{
+  position:absolute; left:12px; width:20px; height:2px; border-radius:2px;
+  background:#fff; transition:transform .4s var(--ease), opacity .3s;
+}
+.burger i:nth-child(1){ top:16px; }
+.burger i:nth-child(2){ top:22px; }
+.burger i:nth-child(3){ top:28px; }
+body.menu-open .burger i:nth-child(1){ transform:translateY(6px) rotate(45deg); }
+body.menu-open .burger i:nth-child(2){ opacity:0; }
+body.menu-open .burger i:nth-child(3){ transform:translateY(-6px) rotate(-45deg); }
+
+/* mobile panel */
+.mobile-panel{
+  position:fixed; inset:0; z-index:115;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px;
+  background:rgba(4,2,10,.96);
+  backdrop-filter:blur(26px);
+  -webkit-backdrop-filter:blur(26px);
+  opacity:0; visibility:hidden; transition:opacity .4s var(--ease), visibility .4s;
+}
+body.menu-open .mobile-panel{ opacity:1; visibility:visible; }
+.mobile-panel a{
+  font-family:'Sora',sans-serif; font-size:1.6rem; font-weight:600;
+  padding:12px 22px; color:var(--muted);
+  transition:color .3s, transform .3s;
+}
+.mobile-panel a:hover{ color:#fff; transform:translateX(6px); }
+.mobile-panel .btn{ margin-top:22px; font-size:1rem; }
+
+/* ------------------------------------------------------------
+   HERO
+   ------------------------------------------------------------ */
+.hero{
+  position:relative;
+  padding:190px 0 110px;
+  overflow:hidden;
+}
+.hero-grid{
+  display:grid; grid-template-columns:1.05fr .95fr;
+  gap:70px; align-items:center;
+}
+
+.hero h1{
+  font-size:clamp(2.5rem, 5.4vw, 4.35rem);
+  margin:26px 0 24px;
+  letter-spacing:-.045em;
+}
+.hero p.lead{
+  font-size:clamp(1rem, 1.35vw, 1.14rem);
+  color:var(--muted); max-width:540px;
+}
+.hero-cta{ display:flex; flex-wrap:wrap; gap:14px; margin-top:38px; }
+
+.hero-trust{
+  display:flex; align-items:center; gap:16px; flex-wrap:wrap;
+  margin-top:46px; padding-top:30px;
+  border-top:1px solid rgba(255,255,255,.08);
+}
+.avatars{ display:flex; }
+.avatars span{
+  width:38px; height:38px; border-radius:50%;
+  display:grid; place-items:center;
+  font-size:.74rem; font-weight:700; color:#fff;
+  border:2px solid #0a0514; margin-left:-11px;
+  background:var(--grad-main);
+}
+.avatars span:first-child{ margin-left:0; }
+.avatars span:nth-child(2){ background:linear-gradient(135deg,#6d28d9,#a855f7); }
+.avatars span:nth-child(3){ background:linear-gradient(135deg,#1d4ed8,#22d3ee); }
+.avatars span:nth-child(4){ background:linear-gradient(135deg,#a21caf,#3b82f6); }
+.trust-copy{ font-size:.86rem; color:var(--muted); line-height:1.4; }
+.trust-copy b{ color:#fff; font-weight:600; }
+.stars{ color:#fbbf24; letter-spacing:2px; font-size:.8rem; }
+
+/* hero visual */
+.hero-visual{ position:relative; min-height:460px; display:grid; place-items:center; }
+
+.ring{
+  position:absolute; border-radius:50%;
+  border:1px solid rgba(139,92,246,.20);
+  animation:spin 26s linear infinite;
+}
+.ring--1{ width:110%; aspect-ratio:1; border-style:dashed; border-color:rgba(34,211,238,.18); }
+.ring--2{ width:84%;  aspect-ratio:1; animation-direction:reverse; animation-duration:34s; }
+@keyframes spin{ to{ transform:rotate(360deg); } }
+
+.dash{
+  position:relative; z-index:2; width:100%; max-width:430px;
+  padding:26px; border-radius:var(--r-lg);
+  background:linear-gradient(155deg, rgba(255,255,255,.075), rgba(255,255,255,.02));
+  border:1px solid var(--stroke);
+  backdrop-filter:blur(24px) saturate(150%);
+  -webkit-backdrop-filter:blur(24px) saturate(150%);
+  box-shadow:0 40px 100px -40px rgba(0,0,0,.95), inset 0 1px 0 rgba(255,255,255,.10);
+  animation:bob 7s ease-in-out infinite;
+}
+@keyframes bob{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-14px);} }
+
+.dash-top{ display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; }
+.dash-label{
+  font-size:.68rem; letter-spacing:.18em; text-transform:uppercase; color:var(--muted-2);
+}
+.live{
+  display:inline-flex; align-items:center; gap:7px;
+  font-size:.68rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase;
+  color:#5eead4;
+  padding:5px 11px; border-radius:999px;
+  background:rgba(34,211,238,.10); border:1px solid rgba(34,211,238,.28);
+}
+.live i{ width:6px; height:6px; border-radius:50%; background:#5eead4; box-shadow:0 0 10px #5eead4; animation:pulse 1.8s infinite; }
+
+.dash-metric{ display:flex; align-items:baseline; gap:10px; margin-bottom:4px; }
+.dash-metric b{
+  font-family:'Sora',sans-serif; font-size:2.5rem; font-weight:800; letter-spacing:-.04em;
+  background:linear-gradient(100deg,#fff,#a5b4fc 60%,#22d3ee);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.dash-metric em{
+  font-style:normal; font-size:.8rem; font-weight:600; color:#5eead4;
+  padding:3px 9px; border-radius:999px; background:rgba(94,234,212,.10);
+}
+.dash-sub{ font-size:.78rem; color:var(--muted-2); margin-bottom:14px; }
+
+.chart{ width:100%; height:120px; }
+.chart .line{
+  stroke-dasharray:640; stroke-dashoffset:640;
+  animation:draw 2.6s var(--ease) forwards .5s;
+  filter:drop-shadow(0 4px 14px rgba(59,130,246,.7));
+}
+@keyframes draw{ to{ stroke-dashoffset:0; } }
+
+.bars{ display:flex; align-items:flex-end; gap:8px; height:64px; margin-top:16px; }
+.bars i{
+  flex:1; border-radius:6px 6px 3px 3px;
+  background:linear-gradient(180deg, rgba(139,92,246,.95), rgba(34,211,238,.35));
+  transform-origin:bottom; transform:scaleY(0);
+  animation:grow 1s var(--ease) forwards;
+  box-shadow:0 0 18px -4px rgba(139,92,246,.8);
+}
+.bars i:nth-child(1){ height:38%; animation-delay:.7s; }
+.bars i:nth-child(2){ height:58%; animation-delay:.8s; }
+.bars i:nth-child(3){ height:46%; animation-delay:.9s; }
+.bars i:nth-child(4){ height:78%; animation-delay:1s; }
+.bars i:nth-child(5){ height:62%; animation-delay:1.1s; }
+.bars i:nth-child(6){ height:96%; animation-delay:1.2s; background:linear-gradient(180deg,#22d3ee,#3b82f6); }
+@keyframes grow{ to{ transform:scaleY(1); } }
+
+/* floating chips */
+.chip{
+  position:absolute; z-index:3;
+  display:flex; align-items:center; gap:11px;
+  padding:12px 17px; border-radius:16px;
+  background:rgba(12,6,24,.80);
+  border:1px solid var(--stroke-hi);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  box-shadow:0 22px 50px -22px rgba(0,0,0,.95);
+  font-size:.8rem; font-weight:600;
+  animation:bob 6s ease-in-out infinite;
+}
+.chip small{ display:block; font-size:.66rem; font-weight:500; color:var(--muted-2); letter-spacing:.04em; }
+.chip .ic{
+  width:34px; height:34px; border-radius:11px; display:grid; place-items:center;
+  background:var(--grad-main); flex-shrink:0;
+  box-shadow:0 8px 20px -8px rgba(139,92,246,.95);
+}
+.chip--1{ top:6%; left:-6%; animation-delay:-1.5s; }
+.chip--2{ bottom:8%; right:-6%; animation-delay:-3.4s; }
+
+/* ------------------------------------------------------------
+   Marquee
+   ------------------------------------------------------------ */
+.marquee{
+  position:relative; overflow:hidden;
+  padding:20px 0;
+  border-top:1px solid rgba(255,255,255,.07);
+  border-bottom:1px solid rgba(255,255,255,.07);
+  background:rgba(255,255,255,.018);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+          mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+}
+.marquee-track{
+  display:flex; gap:52px; width:max-content;
+  animation:scroll 34s linear infinite;
+}
+.marquee:hover .marquee-track{ animation-play-state:paused; }
+.marquee-track span{
+  display:inline-flex; align-items:center; gap:14px;
+  font-family:'Sora',sans-serif; font-size:.95rem; font-weight:600;
+  letter-spacing:.16em; text-transform:uppercase; color:var(--muted-2);
+  white-space:nowrap;
+}
+.marquee-track span::after{
+  content:''; width:6px; height:6px; border-radius:50%;
+  background:var(--violet); box-shadow:0 0 12px var(--violet);
+}
+@keyframes scroll{ to{ transform:translateX(-50%); } }
+
+/* ------------------------------------------------------------
+   Glass card base
+   ------------------------------------------------------------ */
+.card{
+  position:relative; border-radius:var(--r-lg);
+  padding:34px;
+  background:linear-gradient(158deg, rgba(255,255,255,.062), rgba(255,255,255,.018));
+  border:1px solid var(--stroke);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  overflow:hidden;
+  transition:transform .5s var(--ease), border-color .5s, box-shadow .5s;
+}
+.card::before{
+  content:''; position:absolute; inset:0; border-radius:inherit; padding:1px;
+  background:linear-gradient(145deg, rgba(139,92,246,.75), transparent 42%, transparent 58%, rgba(34,211,238,.6));
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+          mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor; mask-composite:exclude;
+  opacity:0; transition:opacity .5s var(--ease); pointer-events:none;
+}
+.card::after{
+  content:''; position:absolute; width:280px; height:280px; border-radius:50%;
+  top:-140px; right:-140px; pointer-events:none;
+  background:radial-gradient(circle, rgba(139,92,246,.30), transparent 68%);
+  opacity:0; transition:opacity .5s var(--ease);
+}
+.card:hover{ transform:translateY(-9px); box-shadow:var(--shadow-glow); border-color:rgba(255,255,255,.14); }
+.card:hover::before, .card:hover::after{ opacity:1; }
+
+/* ------------------------------------------------------------
+   Services
+   ------------------------------------------------------------ */
+.services-grid{
+  display:grid; grid-template-columns:repeat(3, 1fr); gap:22px;
+}
+.svc .num{
+  position:absolute; top:26px; right:30px;
+  font-family:'Sora',sans-serif; font-size:2.6rem; font-weight:800;
+  letter-spacing:-.05em;
+  color:transparent;
+  -webkit-text-stroke:1px rgba(255,255,255,.13);
+  transition:color .5s, -webkit-text-stroke-color .5s;
+  pointer-events:none;
+}
+.svc:hover .num{ -webkit-text-stroke-color:rgba(139,92,246,.75); }
+
+.svc .icon{
+  width:56px; height:56px; border-radius:17px;
+  display:grid; place-items:center; margin-bottom:24px;
+  background:linear-gradient(150deg, rgba(139,92,246,.28), rgba(34,211,238,.12));
+  border:1px solid rgba(139,92,246,.38);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16), 0 14px 32px -18px rgba(139,92,246,.95);
+  transition:transform .5s var(--ease), box-shadow .5s;
+}
+.svc:hover .icon{ transform:translateY(-3px) scale(1.06); box-shadow:0 0 34px -6px rgba(139,92,246,.9); }
+.svc h3{ font-size:1.2rem; margin-bottom:12px; letter-spacing:-.02em; }
+.svc p{ font-size:.92rem; color:var(--muted); }
+.svc .tags{ display:flex; flex-wrap:wrap; gap:7px; margin-top:20px; }
+.svc .tags b{
+  font-size:.68rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase;
+  padding:5px 11px; border-radius:999px;
+  color:#c3bdf0; background:rgba(139,92,246,.11);
+  border:1px solid rgba(139,92,246,.22);
+}
+
+/* ------------------------------------------------------------
+   Academy
+   ------------------------------------------------------------ */
+.academy{ position:relative; overflow:hidden; }
+.academy-grid{
+  display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center;
+}
+.checklist{ list-style:none; display:grid; gap:16px; margin:32px 0 38px; }
+.checklist li{
+  display:flex; align-items:flex-start; gap:14px;
+  font-size:.98rem; color:var(--muted);
+}
+.checklist li b{ color:var(--text); font-weight:600; }
+.check{
+  flex-shrink:0; width:26px; height:26px; border-radius:9px;
+  display:grid; place-items:center; margin-top:2px;
+  background:linear-gradient(150deg, rgba(139,92,246,.35), rgba(34,211,238,.18));
+  border:1px solid rgba(139,92,246,.45);
+  box-shadow:0 0 18px -6px rgba(139,92,246,.95);
+}
+
+.cohort{ padding:32px; }
+.cohort-head{
+  display:flex; align-items:center; justify-content:space-between;
+  padding-bottom:20px; margin-bottom:8px;
+  border-bottom:1px solid rgba(255,255,255,.09);
+}
+.cohort-head h4{ font-size:1rem; letter-spacing:.02em; }
+.course{
+  display:flex; align-items:center; gap:16px;
+  padding:17px 14px; border-radius:16px;
+  border:1px solid transparent;
+  transition:background .4s, border-color .4s, transform .4s var(--ease);
+  cursor:pointer;
+}
+.course:hover{
+  background:rgba(255,255,255,.05);
+  border-color:rgba(139,92,246,.32);
+  transform:translateX(5px);
+}
+.course .n{
+  width:38px; height:38px; flex-shrink:0; border-radius:12px;
+  display:grid; place-items:center;
+  font-family:'Sora',sans-serif; font-size:.82rem; font-weight:700;
+  color:#c9c2ff;
+  background:rgba(139,92,246,.14);
+  border:1px solid rgba(139,92,246,.3);
+}
+.course h5{ font-size:.96rem; font-weight:600; letter-spacing:-.01em; }
+.course p{ font-size:.76rem; color:var(--muted-2); margin-top:2px; }
+.course .arrow{
+  margin-left:auto; color:var(--muted-2);
+  transition:transform .4s var(--ease), color .4s;
+}
+.course:hover .arrow{ transform:translateX(4px); color:var(--cyan); }
+
+/* ------------------------------------------------------------
+   Stats
+   ------------------------------------------------------------ */
+.stats{
+  display:grid; grid-template-columns:repeat(4,1fr);
+  gap:1px;
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  background:rgba(255,255,255,.09);
+  border:1px solid var(--stroke);
+}
+.stat{
+  padding:44px 28px; text-align:center;
+  background:linear-gradient(165deg, rgba(14,8,28,.92), rgba(8,4,16,.92));
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  transition:background .5s;
+}
+.stat:hover{ background:linear-gradient(165deg, rgba(30,14,58,.95), rgba(12,6,24,.95)); }
+.stat b{
+  display:block;
+  font-family:'Sora',sans-serif; font-size:clamp(1.9rem, 3.6vw, 2.75rem); font-weight:800;
+  letter-spacing:-.045em; line-height:1;
+  background:linear-gradient(100deg,#fff 0%,#a5b4fc 55%,#22d3ee 100%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.stat span{
+  display:block; margin-top:12px;
+  font-size:.76rem; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--muted-2);
+}
+
+/* ------------------------------------------------------------
+   Process
+   ------------------------------------------------------------ */
+.process{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; position:relative; }
+.process::before{
+  content:''; position:absolute; top:52px; left:8%; right:8%; height:1px;
+  background:linear-gradient(90deg, transparent, rgba(139,92,246,.55), rgba(34,211,238,.55), transparent);
+}
+.step{ position:relative; text-align:left; }
+.step .badge{
+  position:relative; z-index:1;
+  width:56px; height:56px; border-radius:50%;
+  display:grid; place-items:center; margin-bottom:26px;
+  font-family:'Sora',sans-serif; font-weight:800; font-size:.95rem;
+  color:#fff;
+  background:linear-gradient(150deg, #1a0f33, #0b0618);
+  border:1px solid rgba(139,92,246,.45);
+  box-shadow:0 0 0 6px rgba(139,92,246,.07), 0 0 30px -8px rgba(139,92,246,.9);
+  transition:transform .5s var(--ease), box-shadow .5s;
+}
+.step:hover .badge{ transform:scale(1.08); box-shadow:0 0 0 8px rgba(34,211,238,.09), 0 0 42px -6px rgba(34,211,238,.95); }
+.step h4{ font-size:1.06rem; margin-bottom:10px; }
+.step p{ font-size:.9rem; color:var(--muted); }
+
+/* ------------------------------------------------------------
+   Testimonials
+   ------------------------------------------------------------ */
+.quotes{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+.quote .stars{ font-size:.85rem; letter-spacing:3px; margin-bottom:18px; }
+.quote p{
+  font-size:.98rem; color:#d6d2ea; line-height:1.75;
+  margin-bottom:26px;
+}
+.quote .who{ display:flex; align-items:center; gap:13px; }
+.quote .who .av{
+  width:44px; height:44px; border-radius:50%;
+  display:grid; place-items:center;
+  font-size:.82rem; font-weight:700; color:#fff;
+  background:var(--grad-main);
+  box-shadow:0 10px 24px -12px rgba(139,92,246,.95);
+}
+.quote .who b{ display:block; font-size:.9rem; }
+.quote .who small{ color:var(--muted-2); font-size:.76rem; }
+
+/* ------------------------------------------------------------
+   CTA
+   ------------------------------------------------------------ */
+.cta-wrap{ position:relative; }
+.cta{
+  position:relative; overflow:hidden;
+  padding:78px 56px; border-radius:34px; text-align:center;
+  background:
+    radial-gradient(700px 340px at 50% -10%, rgba(139,92,246,.30), transparent 70%),
+    linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.015));
+  border:1px solid rgba(255,255,255,.12);
+  backdrop-filter:blur(22px);
+  -webkit-backdrop-filter:blur(22px);
+  box-shadow:0 60px 140px -60px rgba(124,58,237,.9), inset 0 1px 0 rgba(255,255,255,.10);
+}
+.cta::before{
+  content:''; position:absolute; inset:-1px; border-radius:inherit; padding:1px;
+  background:linear-gradient(120deg, rgba(139,92,246,.9), transparent 35%, transparent 65%, rgba(34,211,238,.85));
+  -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+          mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor; mask-composite:exclude;
+  pointer-events:none;
+}
+.cta h2{ font-size:clamp(2rem, 4.4vw, 3.2rem); margin:20px 0 18px; }
+.cta p{ color:var(--muted); max-width:560px; margin-inline:auto; font-size:1.05rem; }
+.cta .hero-cta{ justify-content:center; }
+
+/* ------------------------------------------------------------
+   Footer
+   ------------------------------------------------------------ */
+footer{
+  position:relative; margin-top:40px;
+  border-top:1px solid rgba(255,255,255,.08);
+  background:linear-gradient(180deg, rgba(10,5,20,.5), rgba(4,2,10,.95));
+  padding:72px 0 34px;
+}
+.foot-grid{
+  display:grid; grid-template-columns:1.6fr 1fr 1fr 1.4fr; gap:48px;
+}
+.foot-brand p{
+  font-size:.9rem; color:var(--muted); margin:20px 0 24px; max-width:300px;
+}
+.socials{ display:flex; gap:10px; }
+.socials a{
+  width:40px; height:40px; border-radius:12px;
+  display:grid; place-items:center;
+  background:rgba(255,255,255,.045);
+  border:1px solid var(--stroke);
+  color:var(--muted);
+  transition:.4s var(--ease);
+}
+.socials a:hover{
+  color:#fff; transform:translateY(-3px);
+  border-color:rgba(139,92,246,.6);
+  box-shadow:0 14px 30px -16px rgba(139,92,246,.95);
+  background:rgba(139,92,246,.14);
+}
+.foot-col h5{
+  font-size:.72rem; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--muted-2); margin-bottom:20px; font-weight:600;
+}
+.foot-col a{
+  display:block; font-size:.9rem; color:var(--muted);
+  padding:6px 0; transition:color .3s, transform .3s;
+}
+.foot-col a:hover{ color:#fff; transform:translateX(4px); }
+
+.newsletter p{ font-size:.88rem; color:var(--muted); margin-bottom:16px; }
+.nl-form{ display:flex; gap:8px; }
+.nl-form input{
+  flex:1; min-width:0;
+  padding:13px 16px; border-radius:12px;
+  background:rgba(255,255,255,.05);
+  border:1px solid var(--stroke);
+  color:#fff; font-family:inherit; font-size:.88rem;
+  transition:border-color .3s, box-shadow .3s;
+}
+.nl-form input::placeholder{ color:var(--muted-2); }
+.nl-form input:focus{
+  outline:none;
+  border-color:rgba(139,92,246,.7);
+  box-shadow:0 0 0 3px rgba(139,92,246,.16);
+}
+.nl-form button{
+  padding:13px 20px; border-radius:12px;
+  font-weight:600; font-size:.86rem; color:#fff;
+  background:var(--grad-main);
+  transition:transform .35s var(--ease), box-shadow .35s;
+  box-shadow:0 12px 30px -14px rgba(124,58,237,.95);
+}
+.nl-form button:hover{ transform:translateY(-2px); box-shadow:0 18px 40px -16px rgba(59,130,246,.95); }
+
+.foot-bottom{
+  margin-top:56px; padding-top:26px;
+  border-top:1px solid rgba(255,255,255,.07);
+  display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;
+  font-size:.82rem; color:var(--muted-2);
+}
+.foot-bottom a:hover{ color:#fff; }
+
+/* ------------------------------------------------------------
+   Scroll reveal
+   ------------------------------------------------------------ */
+.reveal{
+  opacity:0; transform:translateY(30px);
+  transition:opacity .85s var(--ease), transform .85s var(--ease);
+  will-change:opacity, transform;
+}
+.reveal.in{ opacity:1; transform:none; }
+
+/* ------------------------------------------------------------
+   Responsive
+   ------------------------------------------------------------ */
+@media (max-width:1080px){
+  .hero-grid{ grid-template-columns:1fr; gap:64px; }
+  .hero-visual{ min-height:400px; max-width:460px; margin-inline:auto; width:100%; }
+  .services-grid{ grid-template-columns:repeat(2,1fr); }
+  .academy-grid{ grid-template-columns:1fr; gap:48px; }
+  .process{ grid-template-columns:repeat(2,1fr); }
+  .process::before{ display:none; }
+  .quotes{ grid-template-columns:1fr; }
+  .foot-grid{ grid-template-columns:1fr 1fr; gap:40px; }
+}
+
+@media (max-width:880px){
+  .nav-links, .nav-actions .btn{ display:none; }
+  .burger{ display:block; }
+  .section{ padding:88px 0; }
+  .hero{ padding:150px 0 80px; }
+  .stats{ grid-template-columns:repeat(2,1fr); }
+  .cta{ padding:56px 26px; border-radius:26px; }
+  .chip--1{ left:0; top:0; }
+  .chip--2{ right:0; bottom:0; }
+}
+
+@media (max-width:640px){
+  .container{ padding-inline:20px; }
+  .nav-inner{ padding:14px 20px; }
+  .services-grid{ grid-template-columns:1fr; }
+  .process{ grid-template-columns:1fr; }
+  .foot-grid{ grid-template-columns:1fr; gap:34px; }
+  .card{ padding:26px; }
+  .hero-trust{ gap:12px; }
+  .btn{ padding:14px 24px; font-size:.9rem; }
+  .hero-cta .btn{ flex:1 1 100%; }
+  .dash{ padding:22px; }
+  .stat{ padding:32px 18px; }
+  .foot-bottom{ flex-direction:column; align-items:flex-start; }
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+  }
+  html{ scroll-behavior:auto; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= BACKGROUND LAYERS ================= -->
+<div class="bg">
+  <div class="orb orb--a"></div>
+  <div class="orb orb--b"></div>
+  <div class="orb orb--c"></div>
+</div>
+<div class="grid-lines"></div>
+<div class="grain"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ================= HEADER ================= -->
+<header id="header">
+  <div class="nav-inner">
+    <a href="#" class="logo" aria-label="Digital Depth home">
+      <span class="logo-mark"><span>DD</span></span>
+      <span class="logo-text">
+        <b>DIGITAL DEPTH</b>
+        <small>Go Beyond Digital</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#academy">Academy</a>
+      <a href="#results">Results</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn--primary btn--sm">
+        Enroll Now
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<div class="mobile-panel" id="mobilePanel">
+  <a href="#services">Services</a>
+  <a href="#academy">Academy</a>
+  <a href="#results">Results</a>
+  <a href="#process">Process</a>
+  <a href="#contact">Contact</a>
+  <a href="#contact" class="btn btn--primary">Book a Free Strategy Call</a>
+</div>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+        <div class="hero-copy">
+          <span class="eyebrow reveal"><span class="dot"></span> Agency &amp; Training Institute</span>
+
+          <h1 class="reveal">
+            Go Beyond Digital.<br>
+            <span class="grad">Grow Your Business.</span>
+          </h1>
+
+          <p class="lead reveal">
+            Digital Depth is where performance marketing meets world-class education.
+            We engineer data-driven growth for ambitious brands — and train the next
+            generation of digital marketers to do the same.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#contact" class="btn btn--primary">
+              Book a Free Strategy Call
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#academy" class="btn btn--ghost">
+              Explore Courses
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-trust reveal">
+            <div class="avatars" aria-hidden="true">
+              <span>AK</span><span>RS</span><span>MP</span><span>+</span>
+            </div>
+            <div class="trust-copy">
+              <div class="stars">★★★★★</div>
+              Trusted by <b>250+ brands</b> &amp; <b>12,000+ students</b> worldwide
+            </div>
+          </div>
+        </div>
+
+        <!-- hero visual -->
+        <div class="hero-visual reveal">
+          <div class="ring ring--1"></div>
+          <div class="ring ring--2"></div>
+
+          <div class="chip chip--1">
+            <span class="ic">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg>
+            </span>
+            <div>
+              <div>12,480+</div>
+              <small>Students trained</small>
+            </div>
+          </div>
+
+          <div class="chip chip--2">
+            <span class="ic">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 7-7"/><path d="M17 8h4v4"/></svg>
+            </span>
+            <div>
+              <div>+312% ROAS</div>
+              <small>Avg. client growth</small>
+            </div>
+          </div>
+
+          <div class="dash">
+            <div class="dash-top">
+              <span class="dash-label">Campaign Performance</span>
+              <span class="live"><i></i> Live</span>
+            </div>
+
+            <div class="dash-metric">
+              <b>4.8×</b>
+              <em>▲ 128%</em>
+            </div>
+            <div class="dash-sub">Return on ad spend · last 90 days</div>
+
+            <svg class="chart" viewBox="0 0 360 140" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#8b5cf6"/>
+                  <stop offset="55%" stop-color="#3b82f6"/>
+                  <stop offset="100%" stop-color="#22d3ee"/>
+                </linearGradient>
+                <linearGradient id="fillGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#3b82f6" stop-opacity=".35"/>
+                  <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path fill="url(#fillGrad)" d="M0,112 C40,102 55,80 90,84 C125,88 140,58 180,52 C220,46 235,66 270,40 C305,14 330,26 360,12 L360,120 L0,120 Z"/>
+              <path class="line" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+                    d="M0,112 C40,102 55,80 90,84 C125,88 140,58 180,52 C220,46 235,66 270,40 C305,14 330,26 360,12"/>
+            </svg>
+
+            <div class="bars" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Performance Marketing</span><span>SEO &amp; Content</span><span>Social Media</span>
+      <span>Paid Ads</span><span>Brand Strategy</span><span>AI Automation</span>
+      <span>Funnel Design</span><span>Analytics</span>
+      <span>Performance Marketing</span><span>SEO &amp; Content</span><span>Social Media</span>
+      <span>Paid Ads</span><span>Brand Strategy</span><span>AI Automation</span>
+      <span>Funnel Design</span><span>Analytics</span>
+    </div>
+  </div>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow"><span class="dot"></span> What We Do</span>
+        <h2>Full-stack growth, <span class="grad">engineered with depth</span></h2>
+        <p>From the first impression to the final conversion — we build marketing systems that compound, not campaigns that expire.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="card svc reveal">
+          <span class="num">01</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg>
+          </span>
+          <h3>Performance Marketing</h3>
+          <p>Precision-targeted paid campaigns across Google, Meta and LinkedIn — optimised daily for revenue, not vanity metrics.</p>
+          <div class="tags"><b>Google Ads</b><b>Meta Ads</b><b>ROAS</b></div>
+        </article>
+
+        <article class="card svc reveal">
+          <span class="num">02</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#93c5fd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          </span>
+          <h3>SEO &amp; Content Engine</h3>
+          <p>Technical SEO, topical authority clusters and editorial content that ranks — and keeps ranking for years.</p>
+          <div class="tags"><b>Technical SEO</b><b>Content</b><b>Link Building</b></div>
+        </article>
+
+        <article class="card svc reveal">
+          <span class="num">03</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a5b4fc" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+          </span>
+          <h3>Social Media &amp; Brand</h3>
+          <p>Scroll-stopping creative, community building and influencer partnerships that turn followers into advocates.</p>
+          <div class="tags"><b>Instagram</b><b>LinkedIn</b><b>Creators</b></div>
+        </article>
+
+        <article class="card svc reveal">
+          <span class="num">04</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#67e8f9" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M7 10h4M7 14h7"/></svg>
+          </span>
+          <h3>Web &amp; Funnel Design</h3>
+          <p>High-converting landing pages, sales funnels and websites engineered around user psychology and speed.</p>
+          <div class="tags"><b>CRO</b><b>Landing Pages</b><b>UX</b></div>
+        </article>
+
+        <article class="card svc reveal">
+          <span class="num">05</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c084fc" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg>
+          </span>
+          <h3>AI &amp; Marketing Automation</h3>
+          <p>CRM pipelines, email flows and AI-assisted workflows that nurture leads 24/7 without adding headcount.</p>
+          <div class="tags"><b>Automation</b><b>CRM</b><b>AI Ops</b></div>
+        </article>
+
+        <article class="card svc reveal">
+          <span class="num">06</span>
+          <span class="icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7dd3fc" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L12 16.9 6.4 20.1l1.4-6.3L3 9.5l6.4-.6z"/></svg>
+          </span>
+          <h3>Branding &amp; Creative Studio</h3>
+          <p>Identity systems, motion graphics and ad creative that make your brand impossible to scroll past.</p>
+          <div class="tags"><b>Identity</b><b>Motion</b><b>Ad Creative</b></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACADEMY ================= -->
+  <section class="section academy" id="academy">
+    <div class="container">
+      <div class="academy-grid">
+
+        <div class="reveal">
+          <span class="eyebrow"><span class="dot"></span> The Depth Academy</span>
+          <h2 style="font-size:clamp(2rem,4.2vw,3.1rem); margin:22px 0 20px;">
+            Learn the craft from the people <span class="grad">actually doing it</span>
+          </h2>
+          <p style="color:var(--muted); font-size:1.03rem; max-width:520px;">
+            Our training institute is built on live client campaigns — not recycled slideshows.
+            Every cohort learns directly from senior strategists working on real budgets.
+          </p>
+
+          <ul class="checklist">
+            <li>
+              <span class="check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+              <span><b>Live mentor-led cohorts</b> — small batches, direct feedback, zero pre-recorded filler.</span>
+            </li>
+            <li>
+              <span class="check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+              <span><b>Industry-recognised certification</b> you can attach to your résumé and LinkedIn.</span>
+            </li>
+            <li>
+              <span class="check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+              <span><b>Placement &amp; portfolio support</b> — real case studies, interview prep and referrals.</span>
+            </li>
+          </ul>
+
+          <a href="#contact" class="btn btn--primary">
+            Reserve Your Seat
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="card cohort reveal">
+          <div class="cohort-head">
+            <h4>Programmes &amp; Cohorts</h4>
+            <span class="live"><i></i> Enrolling</span>
+          </div>
+
+          <div class="course">
+            <span class="n">01</span>
+            <div>
+              <h5>Digital Marketing Masterclass</h5>
+              <p>12 weeks · Beginner → Job-ready</p>
+            </div>
+            <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+
+          <div class="course">
+            <span class="n">02</span>
+            <div>
+              <h5>Performance Ads Pro</h5>
+              <p>6 weeks · Google &amp; Meta scaling</p>
+            </div>
+            <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+
+          <div class="course">
+            <span class="n">03</span>
+            <div>
+              <h5>SEO &amp; Content Engine</h5>
+              <p>8 weeks · Organic growth systems</p>
+            </div>
+            <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+
+          <div class="course">
+            <span class="n">04</span>
+            <div>
+              <h5>AI Marketing Automation</h5>
+              <p>4 weeks · Tools, flows &amp; AI ops</p>
+            </div>
+            <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+
+          <div class="course">
+            <span class="n">05</span>
+            <div>
+              <h5>Freelance &amp; Agency Launchpad</h5>
+              <p>5 weeks · Client acquisition playbook</p>
+            </div>
+            <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STATS ================= -->
+  <section class="section section--tight" id="results">
+    <div class="container">
+      <div class="stats reveal">
+        <div class="stat">
+          <b data-count="250" data-suffix="+">0</b>
+          <span>Brands Scaled</span>
+        </div>
+        <div class="stat">
+          <b data-count="12000" data-suffix="+">0</b>
+          <span>Students Trained</span>
+        </div>
+        <div class="stat">
+          <b data-count="4.8" data-decimals="1" data-suffix="×">0</b>
+          <span>Average ROAS</span>
+        </div>
+        <div class="stat">
+          <b data-count="97" data-suffix="%">0</b>
+          <span>Client Retention</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow"><span class="dot"></span> How We Work</span>
+        <h2>Four phases. <span class="grad">One compounding system.</span></h2>
+        <p>A repeatable growth framework refined across hundreds of campaigns and thousands of students.</p>
+      </div>
+
+      <div class="process">
+        <div class="step reveal">
+          <span class="badge">01</span>
+          <h4>Discover &amp; Audit</h4>
+          <p>We map your funnel, market and competitors to find the invisible leaks costing you revenue.</p>
+        </div>
+        <div class="step reveal">
+          <span class="badge">02</span>
+          <h4>Strategise</h4>
+          <p>Channel mix, messaging and budget allocation built around your actual growth targets.</p>
+        </div>
+        <div class="step reveal">
+          <span class="badge">03</span>
+          <h4>Execute</h4>
+          <p>Creative, copy, media buying and automation shipped fast — then tested relentlessly.</p>
+        </div>
+        <div class="step reveal">
+          <span class="badge">04</span>
+          <h4>Scale</h4>
+          <p>Double down on what converts, cut what doesn't, and compound results month over month.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head--center reveal">
+        <span class="eyebrow"><span class="dot"></span> Proof, Not Promises</span>
+        <h2>What our clients &amp; <span class="grad">students say</span></h2>
+      </div>
+
+      <div class="quotes">
+        <article class="card quote reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Digital Depth rebuilt our entire acquisition engine. We went from inconsistent leads to a predictable 4× return in under three months — and finally understood <em>why</em> it worked.”</p>
+          <div class="who">
+            <span class="av">AK</span>
+            <div>
+              <b>Aarav Kapoor</b>
+              <small>Founder · NovaCart</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card quote reveal">
+          <div class="stars">★★★★★</div>
+          <p>“The Masterclass was genuinely different. Live campaigns, real budgets, brutal feedback. I landed a performance marketing role six weeks after graduating.”</p>
+          <div class="who">
+            <span class="av">RS</span>
+            <div>
+              <b>Riya Sharma</b>
+              <small>Performance Marketer · Growth Labs</small>
+            </div>
+          </div>
+        </article>
+
+        <article class="card quote reveal">
+          <div class="stars">★★★★★</div>
+          <p>“We've worked with four agencies. None matched this level of thinking. Their automation stack alone saved our team twenty hours a week.”</p>
+          <div class="who">
+            <span class="av">MP</span>
+            <div>
+              <b>Manav Patel</b>
+              <small>CMO · Zenith Interiors</small>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section" id="contact">
+    <div class="container cta-wrap">
+      <div class="cta reveal">
+        <span class="eyebrow"><span class="dot"></span> Let's Go Deeper</span>
+        <h2>Ready to grow <span class="grad">beyond digital?</span></h2>
+        <p>Whether you're scaling a brand or starting your marketing career — the next step starts with a conversation.</p>
+        <div class="hero-cta">
+          <a href="mailto:hello@digitaldepth.com" class="btn btn--primary">
+            Book a Free Strategy Call
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#academy" class="btn btn--ghost">View Course Catalogue</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+
+      <div class="foot-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark"><span>DD</span></span>
+          <span class="logo-text">
+            <b>DIGITAL DEPTH</b>
+            <small>Go Beyond Digital</small>
+          </span>
+        </a>
+        <p>A digital marketing agency and training institute helping brands and people grow with depth, not noise.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="X">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l16 16M20 4L4 20"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h5>Agency</h5>
+        <a href="#services">Performance Marketing</a>
+        <a href="#services">SEO &amp; Content</a>
+        <a href="#services">Social Media</a>
+        <a href="#services">Web &amp; Funnels</a>
+        <a href="#services">AI Automation</a>
+      </div>
+
+      <div class="foot-col">
+        <h5>Academy</h5>
+        <a href="#academy">Masterclass</a>
+        <a href="#academy">Performance Ads Pro</a>
+        <a href="#academy">SEO Engine</a>
+        <a href="#academy">AI Automation</a>
+        <a href="#academy">Launchpad</a>
+      </div>
+
+      <div class="foot-col newsletter">
+        <h5>Stay in the loop</h5>
+        <p>Growth playbooks, course drops and campaign teardowns — once a week, no fluff.</p>
+        <form class="nl-form" onsubmit="event.preventDefault(); this.reset(); this.querySelector('button').textContent='Subscribed ✓';">
+          <input type="email" placeholder="your@email.com" aria-label="Email address" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Digital Depth. All rights reserved.</span>
+      <span style="display:flex; gap:22px; flex-wrap:wrap;">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#contact">Contact</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   DIGITAL DEPTH — Interactions
+   ============================================================ */
+
+/* ---------- 1. Sticky header state ---------- */
+const header = document.getElementById('header');
+const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 24);
+onScroll();
+window.addEventListener('scroll', onScroll, { passive: true });
+
+/* ---------- 2. Mobile menu ---------- */
+const burger = document.getElementById('burger');
+const mobilePanel = document.getElementById('mobilePanel');
+
+burger.addEventListener('click', () => {
+  const open = document.body.classList.toggle('menu-open');
+  burger.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+
+mobilePanel.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.body.classList.remove('menu-open');
+    burger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  });
+});
+
+/* ---------- 3. Scroll reveal with stagger ---------- */
+const revealEls = document.querySelectorAll('.reveal');
+
+revealEls.forEach(el => {
+  const siblings = [...el.parentElement.children].filter(c => c.classList.contains('reveal'));
+  const i = siblings.indexOf(el);
+  if (i > 0) el.style.transitionDelay = (i * 90) + 'ms';
+});
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+revealEls.forEach(el => revealObserver.observe(el));
+
+/* ---------- 4. Animated counters ---------- */
+const counters = document.querySelectorAll('[data-count]');
+
+const animateCounter = (el) => {
+  const target   = parseFloat(el.dataset.count);
+  const decimals = parseInt(el.dataset.decimals || '0', 10);
+  const suffix   = el.dataset.suffix || '';
+  const duration = 1800;
+  const start    = performance.now();
+
+  const tick = (now) => {
+    const p = Math.min((now - start) / duration, 1);
+    const eased = 1 - Math.pow(1 - p, 3);          // easeOutCubic
+    const value = target * eased;
+
+    const formatted = decimals > 0
+      ? value.toFixed(decimals)
+      : Math.round(value).toLocaleString('en-US');
+
+    el.textContent = formatted + suffix;
+
+    if (p < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+};
+
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCounter(entry.target);
+      counterObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+counters.forEach(c => counterObserver.observe(c));
+
+/* ---------- 5. Cursor glow (desktop only) ---------- */
+const glow = document.getElementById('cursorGlow');
+let mx = window.innerWidth / 2, my = window.innerHeight / 2;
+let gx = mx, gy = my;
+
+if (window.matchMedia('(pointer:fine)').matches) {
+  window.addEventListener('mousemove', (e) => { mx = e.clientX; my = e.clientY; });
+
+  const loop = () => {
+    gx += (mx - gx) * 0.10;
+    gy += (my - gy) * 0.10;
+    glow.style.transform = `translate(${gx}px, ${gy}px) translate(-50%, -50%)`;
+    requestAnimationFrame(loop);
+  };
+  loop();
+} else {
+  glow.style.display = 'none';
+}
+
+/* ---------- 6. Footer year ---------- */
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ---------- 7. Smooth anchor offset for fixed header ---------- */
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', (e) => {
+    const id = anchor.getAttribute('href');
+    if (id === '#' || id.length < 2) return;
+    const target = document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    const top = target.getBoundingClientRect().top + window.scrollY - 84;
+    window.scrollTo({ top, behavior: 'smooth' });
+  });
+});
+</script>
+
+</body>
+</html>
